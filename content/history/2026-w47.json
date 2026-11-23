@@ -1,0 +1,777 @@
+{
+  "plan": {
+    "id": "2026-w47",
+    "title": "Week 47",
+    "start": "2026-11-16",
+    "notes": "Two days per dish: cook once, eat leftovers the next day. All new recipes from the books."
+  },
+  "takenAt": "2026-11-23T12:41:51.249Z",
+  "meals": [
+    {
+      "date": "2026-11-16",
+      "meal": "Dinner",
+      "title": "Pasta salad with shrimp and Asian chilli-garlic sauce",
+      "note": "Doubled to cover Tuesday. Keep the sauce and avocado separate and add them fresh each day",
+      "leftoversFrom": null,
+      "servings": 4,
+      "batches": null,
+      "factor": 2,
+      "recipe": {
+        "id": "shrimp-pasta-salad",
+        "title": "Pasta salad with shrimp and Asian chilli-garlic sauce",
+        "category": "Mains",
+        "tags": [
+          "pasta",
+          "seafood",
+          "quick"
+        ],
+        "status": "needs-review",
+        "yield": "2 portions",
+        "kcalPerPortion": 796,
+        "version": "26782ab737"
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "meal": "Dinner",
+      "title": null,
+      "note": "Maybe; if not, halve Monday's amounts",
+      "leftoversFrom": "2026-11-16-dinner",
+      "servings": null,
+      "batches": null,
+      "factor": null,
+      "recipe": null
+    },
+    {
+      "date": "2026-11-18",
+      "meal": "Dinner",
+      "title": "Potato and leek soup with smoked salmon",
+      "note": "Doubled to cover Thursday. Make the salmon roses fresh each day",
+      "leftoversFrom": null,
+      "servings": 4,
+      "batches": null,
+      "factor": 2,
+      "recipe": {
+        "id": "potato-leek-soup",
+        "title": "Potato and leek soup with smoked salmon",
+        "category": "Soups & stews",
+        "tags": [
+          "potato",
+          "fish",
+          "quick"
+        ],
+        "status": "cooked",
+        "yield": "2 portions",
+        "kcalPerPortion": 487,
+        "version": "798bbfa7b4"
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "meal": "Dinner",
+      "title": null,
+      "note": null,
+      "leftoversFrom": "2026-11-18-dinner",
+      "servings": null,
+      "batches": null,
+      "factor": null,
+      "recipe": null
+    },
+    {
+      "date": "2026-11-20",
+      "meal": "Dinner",
+      "title": "Carrot soup with garlic croûtons",
+      "note": "Original is spicy; use sweet paprika instead of chilli powder for a mild soup",
+      "leftoversFrom": null,
+      "servings": null,
+      "batches": 1,
+      "factor": 1,
+      "recipe": {
+        "id": "spicy-carrot-soup",
+        "title": "Carrot soup with garlic croûtons",
+        "category": "Soups & stews",
+        "tags": [
+          "vegetarian"
+        ],
+        "status": "needs-review",
+        "yield": "6 portions",
+        "kcalPerPortion": 86,
+        "version": "fa1276d631"
+      }
+    }
+  ],
+  "extras": [],
+  "warnings": [
+    "Pasta salad with shrimp and Asian chilli-garlic sauce: check recipe notes before shopping."
+  ],
+  "shopping": [
+    {
+      "ingredient": "avocado",
+      "name": "avocados",
+      "quantity": 2,
+      "max": 2,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Avokado; buy a few days ahead or pick ones marked moden",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "carrot",
+      "name": "carrots",
+      "quantity": 675,
+      "max": 675,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gulrøtter; Norwegian carrots are sweet and cheap from late summer through winter",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 675,
+      "neededMax": 675,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "cherry-tomatoes",
+      "name": "cherry tomatoes",
+      "quantity": 40,
+      "max": 40,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Cherrytomater; Norwegian ones in summer, otherwise the most flavourful option in winter",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 40,
+      "neededMax": 40,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "fresh-chilli",
+      "name": "fresh chilli",
+      "quantity": 16,
+      "max": 16,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Rød chili, fresh herbs and vegetables",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 16,
+      "neededMax": 16,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "chives",
+      "name": "fresh chives",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gressløk; a pot keeps for weeks on the windowsill",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [
+        "½ pot"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "coriander",
+      "name": "fresh coriander",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Koriander, fresh herbs; bigger, cheaper bunches at innvandrerbutikker",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [
+        "To garnish"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "garlic",
+      "name": "garlic",
+      "quantity": 12,
+      "max": 12,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Hvitløk; buy firm whole heads, not peeled garlic in jars",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 12,
+      "neededMax": 12,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "garlic",
+      "name": "garlic",
+      "quantity": 2,
+      "max": 2,
+      "unit": "clove",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Hvitløk; buy firm whole heads, not peeled garlic in jars",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "leek",
+      "name": "leeks",
+      "quantity": 300,
+      "max": 300,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Purre",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 300,
+      "neededMax": 300,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "lime-juice",
+      "name": "lime juice",
+      "quantity": 60,
+      "max": 60,
+      "unit": "ml",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Squeeze fresh lime (about 30 ml per lime)",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 60,
+      "neededMax": 60,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "onion",
+      "name": "onions",
+      "quantity": 2,
+      "max": 2,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gul løk",
+      "recipes": [
+        "Potato and leek soup with smoked salmon",
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "potato",
+      "name": "potatoes",
+      "quantity": 400,
+      "max": 400,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Floury (melen) for mash and roasting: Kerr's Pink, Beate or Pimpernel. Firm (fast) for soups, slices and stews: Folva, Asterix or Innova. Bakepotet means large, not a type",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [
+        "Mandelpoteter; any small waxy potato works"
+      ],
+      "have": 0,
+      "needed": 400,
+      "neededMax": 400,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "shallot",
+      "name": "shallots",
+      "quantity": 40,
+      "max": 40,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Sjalottløk",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 40,
+      "neededMax": 40,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "spring-onion",
+      "name": "spring onions",
+      "quantity": 8,
+      "max": 8,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Vårløk",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 8,
+      "neededMax": 8,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "peeled-shrimp",
+      "name": "peeled cooked shrimp",
+      "quantity": 400,
+      "max": 400,
+      "unit": "g",
+      "category": "Meat & fish",
+      "optional": false,
+      "staple": false,
+      "norway": "Ferske reker to peel yourself, or håndpillede reker i lake in a jar",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [
+        "Or hand-peeled shrimp from a jar"
+      ],
+      "have": 0,
+      "needed": 400,
+      "neededMax": 400,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "smoked-salmon",
+      "name": "smoked salmon",
+      "quantity": 400,
+      "max": 400,
+      "unit": "g",
+      "category": "Meat & fish",
+      "optional": false,
+      "staple": false,
+      "norway": "Røkelaks, sliced packs in the fish fridge",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 400,
+      "neededMax": 400,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "butter",
+      "name": "butter",
+      "quantity": 28,
+      "max": 28,
+      "unit": "g",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Smør (Tine Meierismør is lightly salted)",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 28,
+      "neededMax": 28,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "heavy-cream",
+      "name": "heavy cream",
+      "quantity": 200,
+      "max": 200,
+      "unit": "ml",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Kremfløte (Tine, 37% fat)",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 200,
+      "neededMax": 200,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "white-bread",
+      "name": "white bread",
+      "quantity": 4,
+      "max": 4,
+      "unit": "slice",
+      "category": "Bakery",
+      "optional": false,
+      "staple": false,
+      "norway": "Loff or a day-old fint brød",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 4,
+      "neededMax": 4,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "chicken-bouillon",
+      "name": "chicken stock cubes",
+      "quantity": 2,
+      "max": 2,
+      "unit": "piece",
+      "category": "Dry goods",
+      "optional": false,
+      "staple": false,
+      "norway": "Kyllingbuljong terninger (Toro, Maggi or Knorr)",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "short-pasta",
+      "name": "short pasta",
+      "quantity": 400,
+      "max": 400,
+      "unit": "g",
+      "category": "Dry goods",
+      "optional": false,
+      "staple": false,
+      "norway": "Skruer (fusilli), skjell or penne",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 400,
+      "neededMax": 400,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "name": "vegetable stock",
+      "quantity": 900,
+      "max": 900,
+      "unit": "ml",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Grønnsakskraft, or grønnsaksbuljong (Maggi, Knorr or Toro) dissolved in water",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 900,
+      "neededMax": 900,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "fish-sauce",
+      "name": "fish sauce",
+      "quantity": 30,
+      "max": 30,
+      "unit": "ml",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Fiskesaus, Asian shelf",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 30,
+      "neededMax": 30,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "honey",
+      "name": "honey",
+      "quantity": 170,
+      "max": 170,
+      "unit": "g",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Honning; Norwegian honey from Honningcentralen or local producers",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 170,
+      "neededMax": 170,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "olive-oil",
+      "name": "olive oil",
+      "quantity": 45,
+      "max": 45,
+      "unit": "ml",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Olivenolje; ekstra virgin for finishing and dressing, a cheaper mild one for frying",
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce",
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 45,
+      "neededMax": 45,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "olive-oil",
+      "name": "olive oil",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Olivenolje; ekstra virgin for finishing and dressing, a cheaper mild one for frying",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [
+        "A little"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "black-pepper",
+      "name": "black pepper",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "norway": "Sort pepper; whole peppercorns in a grinder taste much better than ground",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [
+        "To taste"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "chilli-powder",
+      "name": "chilli powder",
+      "quantity": 3,
+      "max": 3,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": true,
+      "staple": false,
+      "norway": "Chilipulver; for Indian dishes Kashmiri chilli from an innvandrerbutikk is milder and redder",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [
+        "In the original; this is what makes it spicy"
+      ],
+      "have": 0,
+      "needed": 3,
+      "neededMax": 3,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "ground-coriander",
+      "name": "ground coriander",
+      "quantity": 2,
+      "max": 2,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Koriander (malt), spice shelf. Not fresh koriander",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "ground-cumin",
+      "name": "ground cumin",
+      "quantity": 2,
+      "max": 2,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Spisskummen (malt), spice shelf. Not karve, which is caraway",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "salt",
+      "name": "salt",
+      "quantity": 36,
+      "max": 36,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "recipes": [
+        "Pasta salad with shrimp and Asian chilli-garlic sauce"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 36,
+      "neededMax": 36,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "salt",
+      "name": "salt",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "recipes": [
+        "Potato and leek soup with smoked salmon",
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [
+        "To taste at the end, if needed at all. The book says 6 g, but with the stock cube and the smoked salmon that was too salty",
+        "To taste"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "sweet-paprika",
+      "name": "sweet paprika",
+      "quantity": 3,
+      "max": 3,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": true,
+      "staple": false,
+      "norway": "Paprikapulver (søt or mild), spice shelf; Hungarian paprika at innvandrerbutikker for paprikash",
+      "recipes": [
+        "Carrot soup with garlic croûtons"
+      ],
+      "notes": [
+        "Mild swap for the chilli powder: same colour and warmth, no heat"
+      ],
+      "have": 0,
+      "needed": 3,
+      "neededMax": 3,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "white-pepper",
+      "name": "white pepper",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Hvit pepper (malt), spice shelf",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [
+        "3 grinds"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    }
+  ]
+}
