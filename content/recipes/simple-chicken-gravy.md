@@ -17,7 +17,7 @@ groups:
       - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste }
       - { id: salt, ingredient: salt, name: salt, note: "To taste, only at the end: the stock is already salty" }
 steps:
-  - { id: deglaze, title: Deglaze, duration: 1 min, text: "Use the pan you cooked chicken in, with its juices and browned bits; take out any burnt garlic. Pour in the {{stock}} and {{water}} and bring to a simmer, scraping the bottom of the pan. No chicken pan? Melt the {{butter}} in a clean pan first and add it at the start instead of the end." }
+  - { id: deglaze, title: Deglaze, duration: 1 min, text: "Use the pan you cooked the chicken in, with its juices and browned bits; the handle may still be hot from the oven. Take out the thyme and any burnt garlic. Pour in the {{stock}} and {{water}} and bring to a simmer, scraping the bottom of the pan." }
   - { id: thicken, title: Thicken, duration: 2 min, text: "Stir the {{cornflour}} into the {{cold-water}} until smooth. Pour it into the sauce while whisking, then turn up the heat until it boils with visible bubbles and keep whisking for 1 to 2 minutes. It only thickens once it boils: if it's still thin, it isn't hot enough yet." }
   - { id: finish, title: Finish, text: "Turn off the heat and stir in the {{butter}} for a glossy finish (it doesn't thicken). Season with {{pepper}}, and {{salt}} only if it needs it." }
 sources: []
@@ -26,6 +26,8 @@ adaptations:
   - "Own recipe, made with crispy skin chicken breast and mashed potatoes."
   - "Cooked and tested: 16 g of cornflour was too thin; 24 g with 250 ml stock, 250 ml water and 20 g butter was right. It only thickens once it boils."
 ---
+
+**No chicken pan?** Melt the butter in a clean pan, then carry on from the first step and leave it out at the end.
 
 **Richer version:** replace 100 ml of the water with cooking cream (matfløte).
 

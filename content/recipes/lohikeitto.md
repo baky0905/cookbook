@@ -4,7 +4,7 @@ originalName: { name: Lohikeitto, lang: fi }
 description: A lighter take on Finnish salmon soup. Leeks, potatoes and allspice in a herb-infused broth, a little cream, and salmon gently poached until just cooked through.
 category: Soups & stews
 tags: [finnish, fish, potato, one-pot, weeknight]
-status: needs-review
+status: cooked
 yield: { label: 4 portions, amount: 4, unit: portions, scalable: true }
 cover: { src: lohikeitto/cover.webp, alt: "A bowl of creamy salmon soup with dill", caption: "An example of the dish, not from this recipe", credit: "Marty B · CC BY-SA 2.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Salmon_soup_at_L%C3%B6yly,_Helsinki_(52890138067).jpg" }
 time: { total: about 1 hour, active: 25 min }

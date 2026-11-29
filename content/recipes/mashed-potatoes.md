@@ -1,6 +1,6 @@
 ---
 title: Creamy Mashed Potatoes
-description: "Simple, buttery mash: boiled until falling apart, dried off in the pot, then mashed by hand with butter and warm milk."
+description: "Simple, buttery mash: gently simmered until tender, dried off in the pot, then mashed by hand with butter and warm milk."
 category: Sides
 tags: [potato, vegetarian, quick, weeknight]
 aliases: [mashed-potatos]
@@ -25,7 +25,7 @@ groups:
       - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste, optional: true }
       - { id: chives, ingredient: chives, name: chives or parsley, prep: Chopped, optional: true }
 steps:
-  - { id: boil, title: Boil, duration: 20 min, text: "Put the {{potatoes}} in a large pot with the {{cooking-salt}} and cover with cold water by about 10 cm. Starting cold cooks them evenly, so the outsides don't go mushy before the middles are done. Bring to the boil, then turn down to a gentle simmer: a hard boil breaks floury potatoes up so they soak up water. Cook until a knife slides into the middle of the biggest chunk with no resistance, about 15 to 20 minutes." }
+  - { id: boil, title: Boil, duration: 15–20 min, text: "Put the {{potatoes}} in a large pot with the {{cooking-salt}} and cover with cold water by about 10 cm. Starting cold cooks them evenly, so the outsides don't go mushy before the middles are done. Bring to the boil, then turn down to a gentle simmer: a hard boil breaks floury potatoes up so they soak up water. Cook until a knife slides into the middle of the biggest chunk with no resistance, about 15 to 20 minutes." }
   - { id: milk, title: Warm the milk, text: "While the potatoes cook, warm the {{milk}} in a small pan with the {{garlic}} and {{bay-leaf}} until steaming, without boiling. Take it off the heat and leave it to infuse. Fish out the garlic and bay leaf before using." }
   - { id: dry, title: Dry off, duration: 2 min, text: "Drain well and return to the pot over the lowest heat. Leave for 1 to 2 minutes, shaking now and then, until the surfaces look dry and floury and the steam dies down." }
   - { id: mash, title: Mash, text: "Add the {{butter}} and {{salt}} and mash until the butter has melted in, then add the warm {{milk}} a little at a time until it's as loose as you like. Adding the butter first keeps the mash fluffy. A potato ricer gives the smoothest result, but a hand masher is fine. Don't use a blender, stick blender or food processor: the mash turns gluey." }
@@ -34,12 +34,10 @@ sources:
   - { title: "Creamy Buttery Mashed Potato · RecipeTin Eats", url: "https://www.recipetineats.com/mashed-potato/", accessed: "2026-10-25" }
 issues: []
 adaptations:
-  - "Converted to grams: cooking salt to 18 g, seasoning salt to 3 g; milk to 120 ml (since raised to 160 ml)."
-  - "Kept the butter moderate (60 g, about 10 g per portion) for everyday eating. More milk (160 ml whole milk), optional garlic and bay leaf in the milk, and proper seasoning add flavour instead of extra fat. Dropped the melted-butter drizzle."
-  - "Bigger 5 cm chunks and a gentle simmer (instead of 2.5 cm cubes at a brisk boil) so the potatoes take on less water; drying on low heat."
-  - "Cooked and tested: mash salt raised from 3 g to 7 g; bakepotet, quartered, worked really well."
-  - "Cold-water start, butter before milk, Norwegian potato advice (Kerr's Pink)."
-  - "Method rewritten in my own words. Replaces an unfinished entry that only had a video link (Epicurious 101)."
+  - "Butter kept moderate (60 g, about 10 g per portion) for everyday eating. Flavour comes from more whole milk (160 ml), optional garlic and bay leaf in the milk, and proper seasoning instead. Dropped the melted-butter drizzle."
+  - "Bigger 5 cm chunks, a cold-water start and a gentle simmer (instead of 2.5 cm cubes at a brisk boil) so the potatoes take on less water; dried on low heat; butter before milk."
+  - "Cooked and tested: 7 g salt in the mash (the converted original had 3 g); bakepotet, quartered, worked really well."
+  - "Added Norwegian potato advice (Kerr's Pink). Method rewritten in my own words; replaces an unfinished entry that only had a video link (Epicurious 101)."
 legacyPath: side_dishes/mashed_potatos/
 ---
 
