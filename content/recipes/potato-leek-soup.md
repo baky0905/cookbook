@@ -11,7 +11,7 @@ cover: { src: potato-leek-soup/cover.webp, alt: "Pale blended potato and leek so
 groups:
   - name: Soup
     items:
-      - { id: potatoes, ingredient: potato, name: almond potatoes, quantity: 200, unit: g, prep: Peeled and thinly sliced, note: "Mandelpoteter; any small waxy potato works" }
+      - { id: potatoes, ingredient: potato, name: almond potatoes, quantity: 200, unit: g, prep: Peeled and thinly sliced, note: "Mandelpoteter in the book. The soup is blended, so any potato works: floury ones like Kerr's Pink make it a little thicker and soften faster" }
       - { id: leek, ingredient: leek, name: "leek, white part only", quantity: 150, unit: g, prep: Cleaned and sliced }
       - { id: onion, ingredient: onion, name: onion, quantity: 0.5, unit: piece, prep: Chopped }
       - { id: butter, ingredient: butter, name: butter, quantity: 14, unit: g, spoon: 1 tablespoon }
