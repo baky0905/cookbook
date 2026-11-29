@@ -5,7 +5,7 @@ description: Croatian cauliflower bake with a golden cheese crust and an egg-and
 category: Mains
 tags: [croatian, cauliflower, cheese, vegetarian, oven-baked]
 language: en
-status: reviewed
+status: cooked
 yield:
   label: 4 portions
   amount: 4

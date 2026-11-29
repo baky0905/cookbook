@@ -1,0 +1,12 @@
+id: 2026-w49
+title: Week 49
+start: '2026-11-30'
+notes: 'Two days per dish: cook once, eat leftovers the next day. Two adults and a child, planned as 3 portions a day so there is a little extra if someone is hungry.'
+meals:
+  - { date: '2026-11-30', meal: Dinner, recipe: potato-leek-soup, servings: 6, note: "3 portions a day, covering Tuesday too. Taste before salting, especially for the child. Make the salmon roses fresh each day, a smaller one for the child" }
+  - { date: '2026-12-01', meal: Dinner, leftoversFrom: 2026-11-30-dinner }
+  - { date: '2026-12-02', meal: Dinner, recipe: ground-meat-bowl, servings: 6, note: "3 portions a day, covering Thursday too" }
+  - { date: '2026-12-03', meal: Dinner, leftoversFrom: 2026-12-02-dinner }
+  - { date: '2026-12-04', meal: Dinner, recipe: squash-patties, servings: 10, note: "Light end of the week: 10 fritters, 3 each for the adults, 2 for the child and 2 extra. Serve with Greek yoghurt and a big salad; add a fried egg or some feta to make it more filling" }
+# Extra shopping items: { ingredient: milk, quantity: 1, unit: l } or { name: dish soap }
+extras: []

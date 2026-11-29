@@ -3,7 +3,7 @@ title: Dutch Baby
 description: One-pan oven pancake that puffs up tall and crisp at the edges with a custardy middle. Blender batter, about 30 minutes.
 category: Breakfast
 tags: [american, vegetarian, quick, oven-baked]
-status: reviewed
+status: cooked
 yield: { label: "4 portions (25 cm skillet)", amount: 4, unit: portions, scalable: false }
 time: { total: about 30 min, active: 10 min, cook: 16–18 min }
 cover: { src: dutch-baby/cover.webp, alt: "A puffed Dutch baby in a cast-iron skillet topped with strawberries, raspberries and icing sugar", credit: Natasha's Kitchen (video still), source: "https://www.youtube.com/watch?v=r9EVFue5emM" }

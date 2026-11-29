@@ -115,6 +115,7 @@ ingredients:
   - { id: instant-yeast, name: instant yeast, aisle: Dry goods, kcal: 325, norway: "Tørrgjær original (Idun) in the baking aisle. Fresh gjær (50 g, Idun, dairy fridge) also works: use about 3 times the weight of dry yeast" }
   - { id: jam, name: jam, aisle: "Tins & jars", kcal: 250, norway: "Syltetøy; Nora or Den Gamle Fabrikk" }
   - { id: jasmine-rice, name: jasmine rice, aisle: Dry goods, kcal: 360, staple: true, norway: "Jasminris (e.g. Tilda or store brand); big bags are cheaper at innvandrerbutikker" }
+  - { id: kalamata-olives, name: Kalamata olives, aisle: "Tins & jars", kcal: 230, norway: "Kalamata-oliven uten sten (ILIADA, 120 g or 370 g jar). Zeta Kalamataoliver still have the stones" }
   - { id: kefir, name: kefir, aisle: "Dairy & eggs", norway: "Kefir, in the dairy fridge" }
   - { id: ketchup, name: ketchup, aisle: "Oils & condiments", kcal: 112, density: 1.15 }
   - { id: kohlrabi, name: kohlrabi, aisle: Produce, kcal: 27, weights: { piece: 300 }, norway: "Knutekål. Careful: in western Norway kålrabi usually means swede (kålrot)" }
@@ -153,9 +154,10 @@ ingredients:
   - { id: peas, name: fresh peas, aisle: Produce, kcal: 81, norway: "Erter; frozen (e.g. Findus) when fresh aren't in season" }
   - { id: pecorino, name: pecorino romano, aisle: "Dairy & eggs", kcal: 387, norway: "Pecorino Romano at Meny and bigger shops; more parmesan works instead" }
   - { id: peeled-shrimp, name: peeled cooked shrimp, aisle: "Meat & fish", kcal: 70, norway: "Ferske reker to peel yourself, or håndpillede reker i lake in a jar" }
-  - { id: pepperoncini, name: pepperoncini, aisle: "Tins & jars", kcal: 27, norway: "Rarely sold; use pickled peperoni or jalapeños from a jar" }
+  - { id: pepperoncini, name: pepperoncini, aisle: "Tins & jars", kcal: 27, norway: "Not sold on Oda. Use pickled jalapeños (Old El Paso, 250 g jar) or, for no heat, sylteagurk" }
   - { id: pepperoni, name: pepperoni, aisle: "Meat & fish", kcal: 504, norway: "Pepperoni slices, cold cuts fridge" }
   - { id: petit-beurre, name: petit beurre biscuits, aisle: Dry goods, norway: "Marie biscuits or similar plain tea biscuits" }
+  - { id: pickled-jalapenos, name: pickled jalapeños, aisle: "Tins & jars", kcal: 30, norway: "Jalapeños in a jar (Old El Paso, 250 g), Mexican shelf" }
   - { id: plain-flour, name: plain flour, aisle: Dry goods, kcal: 364, density: 0.53, staple: true, norway: "Siktet hvetemel, the everyday flour (Norgesmøllene, Regal or store brand)" }
   - { id: plain-yoghurt, name: plain yoghurt, aisle: "Dairy & eggs", kcal: 61, density: 1.03, norway: "Yoghurt naturell (Tine) or gresk yoghurt" }
   - { id: plum-jam, name: plum jam, aisle: "Tins & jars", kcal: 250, norway: "Plommesyltetøy; Balkan pekmez (plum butter) from an innvandrerbutikk is closer to the original" }
@@ -174,6 +176,7 @@ ingredients:
   - { id: rosemary, name: fresh rosemary, aisle: Produce, kcal: 131, weights: { handful: 5 }, norway: "Rosmarin in a pot" }
   - { id: rum, name: rum, aisle: Drinks, kcal: 231, density: 0.94, norway: "Only sold at Vinmonopolet; in desserts leave it out or use a little vanilla instead" }
   - { id: salad-leaves, name: salad leaves, aisle: Produce, kcal: 17, norway: "Salatblanding or hjertesalat" }
+  - { id: salami, name: salami, aisle: "Meat & fish", kcal: 400, norway: "Genoa salami is not sold; Salami Milano (Taga, 80 g) is the closest. Grilstad Italiana or Gilde Siliana also work" }
   - { id: salmon, name: salmon, aisle: "Meat & fish", kcal: 208, norway: "Laks; laksefilet or loin without skin and bones" }
   - { id: salt, name: salt, aisle: "Herbs & spices", staple: true }
   - { id: sauerkraut, name: sauerkraut, aisle: "Tins & jars", kcal: 19 }
@@ -197,6 +200,7 @@ ingredients:
   - { id: sriracha, name: Sriracha, aisle: "Oils & condiments", kcal: 93, density: 1.1, norway: "Sriracha chilisaus, Asian shelf in most chains" }
   - { id: sugar, name: sugar, aisle: Dry goods, kcal: 387, density: 0.85, staple: true, norway: "Strøsukker (Dan Sukker or store brand)" }
   - { id: sumac, name: sumac, aisle: "Herbs & spices", norway: "Sumak (Sevan) in bigger shops or innvandrerbutikker" }
+  - { id: sun-dried-tomatoes, name: sun-dried tomatoes in oil, aisle: "Tins & jars", kcal: 210, norway: "Soltørkede tomater in oil: Zeta Classico (200 g) or REMA (280 g)" }
   - { id: sunflower-oil, name: sunflower oil, aisle: "Oils & condiments", kcal: 884, density: 0.92, norway: "Solsikkeolje; rapsolje works the same" }
   - { id: sweet-paprika, name: sweet paprika, aisle: "Herbs & spices", norway: "Paprikapulver (søt or mild), spice shelf; Hungarian paprika at innvandrerbutikker for paprikash" }
   - { id: sweetcorn, name: canned sweetcorn, aisle: "Tins & jars", kcal: 80, norway: "Mais in cans (e.g. Bonduelle)" }
