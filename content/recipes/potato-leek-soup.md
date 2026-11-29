@@ -16,7 +16,7 @@ groups:
       - { id: onion, ingredient: onion, name: onion, quantity: 0.5, unit: piece, prep: Chopped }
       - { id: butter, ingredient: butter, name: butter, quantity: 14, unit: g, spoon: 1 tablespoon }
       - { id: water, ingredient: water, name: water, quantity: 500, unit: ml }
-      - { id: stock-cube, ingredient: chicken-bouillon, name: chicken stock cube, quantity: 1, unit: piece }
+      - { id: stock-cube, ingredient: chicken-bouillon, name: chicken stock cube, quantity: 1, unit: piece, note: "Salty with the smoked salmon. For a bigger batch, start with about two-thirds of the cubes (2 for 6 portions) and add more only after tasting" }
       - { id: salt, ingredient: salt, name: salt, note: "To taste at the end, if needed at all. The book says 6 g, but with the stock cube and the smoked salmon that was too salty" }
       - { id: pepper, ingredient: white-pepper, name: white pepper, note: "3 grinds" }
       - { id: cream, ingredient: heavy-cream, name: cream, quantity: 100, unit: ml }
