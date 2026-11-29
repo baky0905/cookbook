@@ -37,7 +37,7 @@ meals: [Breakfast, Lunch, Dinner, Snack]
 # Recipe tags, by group. Reuse an existing tag before adding a new one (lowercase, hyphenated).
 tagGroups:
   - name: Cuisine
-    tags: [american, austrian, croatian, finnish, french, hungarian, indian, italian, mexican, middle-eastern, turkish]
+    tags: [american, austrian, croatian, finnish, french, hungarian, indian, italian, mexican, middle-eastern, swedish, turkish]
   - name: Main ingredient
     tags: [beef, pork, lamb, chicken, fish, seafood, sausage, cheese, potato, pasta, rice, grains, legumes, cabbage, squash, broccoli, cauliflower, mushrooms, apple, plum, lemon, walnut, coconut, chocolate]
   - name: Diet

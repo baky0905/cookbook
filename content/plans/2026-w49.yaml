@@ -5,8 +5,8 @@ notes: 'Two days per dish: cook once, eat leftovers the next day. Two adults and
 meals:
   - { date: '2026-11-30', meal: Dinner, recipe: potato-leek-soup, servings: 6, note: "3 portions a day, covering Tuesday too. Taste before salting, especially for the child. Make the salmon roses fresh each day, a smaller one for the child" }
   - { date: '2026-12-01', meal: Dinner, leftoversFrom: 2026-11-30-dinner }
-  - { date: '2026-12-02', meal: Dinner, recipe: ground-meat-bowl, servings: 6, note: "3 portions a day, covering Thursday too" }
+  - { date: '2026-12-02', meal: Dinner, recipe: quick-chicken-soup, servings: 6, note: "First time cooking it. 3 portions a day, covering Thursday too. The orzo soaks up broth overnight, so add a splash of water or stock when reheating" }
   - { date: '2026-12-03', meal: Dinner, leftoversFrom: 2026-12-02-dinner }
-  - { date: '2026-12-04', meal: Dinner, recipe: squash-patties, servings: 10, note: "Light end of the week: 10 fritters, 3 each for the adults, 2 for the child and 2 extra. Serve with Greek yoghurt and a big salad; add a fried egg or some feta to make it more filling" }
+  - { date: '2026-12-04', meal: Dinner, recipe: miso-salmon-sheet-pan, servings: 3, note: "First time cooking it. Use green beans or broccoli if the asparagus looks tired. Cook the child's piece to 60–63 °C. Serve with rice for a bigger meal" }
 # Extra shopping items: { ingredient: milk, quantity: 1, unit: l } or { name: dish soap }
 extras: []

@@ -14,6 +14,7 @@ ingredients:
   - { id: ammonium-bicarbonate, name: baker's ammonia, aisle: Dry goods, norway: "Hornsalt, in the baking aisle" }
   - { id: apple, name: apple, aisle: Produce, kcal: 52, weights: { piece: 180 }, norway: "Norwegian apples in autumn. For baking pick a firm, tart one such as Aroma or Granny Smith" }
   - { id: apple-cider-vinegar, name: apple cider vinegar, aisle: "Oils & condiments", kcal: 21, density: 1.01, norway: "Eplecidereddik, vinegar shelf" }
+  - { id: asparagus, name: green asparagus, aisle: Produce, kcal: 20, norway: "Grønn asparges; imported in winter. Green beans or broccoli work instead" }
   - { id: avocado, name: avocados, aisle: Produce, kcal: 160, weights: { piece: 170 }, norway: "Avokado; buy a few days ahead or pick ones marked moden" }
   - { id: avocado-oil, name: avocado oil, aisle: "Oils & condiments", kcal: 884, density: 0.92, norway: "Avokadoolje, oil shelf in bigger shops; rapsolje is a cheaper swap" }
   - { id: baking-chocolate, name: baking chocolate, aisle: Dry goods, kcal: 500 }
@@ -32,8 +33,11 @@ ingredients:
   - { id: brick-cheese, name: brick cheese, aisle: "Dairy & eggs", kcal: 371, norway: "Not sold; use a block of low-moisture mozzarella, or half mozzarella and half Norvegia" }
   - { id: brioche-buns, name: brioche buns, aisle: Bakery, kcal: 350, weights: { piece: 70 } }
   - { id: broccoli, name: broccoli, aisle: Produce, kcal: 34 }
+  - { id: broccolini, name: broccolini, aisle: Produce, kcal: 35, norway: "Brokkolini, about 200 g packs; or broccoli florets" }
   - { id: brown-sugar, name: brown sugar, aisle: Dry goods, kcal: 380, density: 0.9, norway: "Brunt sukker or farin (light brown), Dan Sukker" }
   - { id: butter, name: butter, aisle: "Dairy & eggs", kcal: 717, density: 0.91, norway: "Smør (Tine Meierismør is lightly salted)" }
+  - { id: buttermilk, name: buttermilk, aisle: "Dairy & eggs", kcal: 40, density: 1.03, norway: "Kulturmelk (Tine), next to the milk" }
+  - { id: butternut-squash, name: butternut squash, aisle: Produce, kcal: 45, weights: { piece: 1200 }, norway: "Butternut squash (butternutgresskar), sold most of the year" }
   - { id: cajun-spice, name: Cajun spice mix, aisle: "Herbs & spices", norway: "Cajun krydder, spice shelf (e.g. Santa Maria)" }
   - { id: cake-flour, name: cake flour, aisle: Dry goods, kcal: 362, density: 0.53, norway: "Not sold; use siktet hvetemel and swap 10% of the weight for potetmel" }
   - { id: calabrian-chillies, name: Calabrian chillies in oil, aisle: "Tins & jars", norway: "Hard to find; try Meny or an Italian deli. Swap: chilli flakes soaked in olive oil" }
@@ -53,6 +57,7 @@ ingredients:
   - { id: chicken-seasoning, name: chicken seasoning, aisle: "Herbs & spices", norway: "Kyllingkrydder, spice shelf (Hindu or Santa Maria)" }
   - { id: chicken-stock, name: chicken stock, aisle: "Tins & jars", kcal: 5, density: 1, norway: "Kyllingkraft in cartons or bottles (Jacobs Utvalgte, Maggi or Stange), or Touch of Taste kyllingfond concentrate" }
   - { id: chicken-thigh, name: chicken thigh fillets, aisle: "Meat & fish", kcal: 177, norway: "Kyllinglårfilet, boneless thigh (Prior, Solvinge or Den Stolte Hane)" }
+  - { id: chicken-thigh-bone-in, name: "chicken thighs, skin-on and bone-in", aisle: "Meat & fish", kcal: 210, weights: { piece: 150 }, norway: "Kyllinglår med skinn og bein (e.g. Prior kyllinglår)" }
   - { id: chilli-flakes, name: chilli flakes, aisle: "Herbs & spices", norway: "Chiliflak, spice shelf" }
   - { id: chilli-powder, name: chilli powder, aisle: "Herbs & spices", norway: "Chilipulver; for Indian dishes Kashmiri chilli from an innvandrerbutikk is milder and redder" }
   - { id: chives, name: fresh chives, aisle: Produce, kcal: 30, norway: "Gressløk; a pot keeps for weeks on the windowsill" }
@@ -60,7 +65,9 @@ ingredients:
   - { id: cinnamon, name: ground cinnamon, aisle: "Herbs & spices", norway: "Kanel (malt), spice shelf" }
   - { id: citric-acid, name: citric acid, aisle: Dry goods, kcal: 0, norway: "Sitronsyre, baking or preserving shelf" }
   - { id: clam-juice, name: clam juice, aisle: "Tins & jars", kcal: 2, density: 1, norway: "Not sold; use fiskekraft or the liquid from steaming the mussels" }
+  - { id: coconut-cream, name: coconut cream, aisle: "Tins & jars", kcal: 200, density: 1, norway: "Kokoskrem in cans or cartons (Santa Maria or Blue Dragon), Asian shelf" }
   - { id: cod, name: cod, aisle: "Meat & fish", kcal: 82, norway: "Torsk; fresh skrei from January to April is the best of the year" }
+  - { id: cooked-chicken, name: cooked chicken, aisle: "Meat & fish", kcal: 190, norway: "Meat picked from a grillet kylling (hot counter), or baked kyllinglårfilet" }
   - { id: cooked-chickpeas, name: cooked chickpeas, aisle: "Tins & jars", kcal: 164, norway: "Kikerter in cans or cartons (e.g. Eldorado), canned goods shelf" }
   - { id: cooked-green-lentils, name: cooked green lentils, aisle: "Tins & jars", kcal: 116, norway: "Canned grønne or brune linser; or dried, which cook in 20 to 25 minutes" }
   - { id: cooked-ham, name: cooked ham, aisle: "Meat & fish", kcal: 120, norway: "Kokt skinke in a tin or a thick piece from the deli counter, not thin sandwich slices" }
@@ -74,6 +81,7 @@ ingredients:
   - { id: crusty-bread, name: crusty bread, aisle: Bakery, kcal: 270, norway: "Steinovnsbakt or surdeigsbrød from the bakery counter" }
   - { id: cucumber, name: cucumber, aisle: Produce, kcal: 15, weights: { piece: 300 }, norway: "Agurk; Norwegian from spring to autumn" }
   - { id: cumin-seed, name: cumin seed, aisle: "Herbs & spices", norway: "Spisskummen (hel). Not karve, which is caraway" }
+  - { id: curry-powder, name: curry powder, aisle: "Herbs & spices", kcal: 325, norway: "Karri (Hindu or Santa Maria); the standard Norwegian kind is mild" }
   - { id: dark-syrup, name: dark syrup, aisle: Dry goods, kcal: 310, density: 1.4, norway: "Mørk sirup (Dan Sukker); in Finland tumma siirappi" }
   - { id: desiccated-coconut, name: desiccated coconut, aisle: Dry goods, kcal: 660 }
   - { id: dijon-mustard, name: Dijon mustard, aisle: "Oils & condiments", kcal: 150, density: 1.05, norway: "Dijonsennep (Maille or Idun)" }
@@ -87,7 +95,7 @@ ingredients:
   - { id: fennel, name: fennel, aisle: Produce, kcal: 31, weights: { piece: 250 }, norway: "Fennikel" }
   - { id: feta, name: feta, aisle: "Dairy & eggs", kcal: 264, norway: "Look for real Greek fetaost; salatost and kvitost are softer, milder cow's milk cheeses" }
   - { id: fish-sauce, name: fish sauce, aisle: "Oils & condiments", kcal: 35, density: 1.2, norway: "Fiskesaus, Asian shelf" }
-  - { id: fish-stock, name: fish stock, aisle: "Tins & jars", kcal: 5, density: 1 }
+  - { id: fish-stock, name: fish stock, aisle: "Tins & jars", kcal: 5, density: 1, norway: "Fiskekraft (Jacobs Utvalgte carton or Maggi klar fiskekraft)" }
   - { id: flaky-salt, name: flaky salt, aisle: "Herbs & spices", norway: "Flaksalt; Maldon is in most shops" }
   - { id: food-colouring, name: food colouring, aisle: Dry goods, kcal: 0 }
   - { id: fresh-chilli, name: fresh chilli, aisle: Produce, kcal: 40, weights: { piece: 15 }, norway: "Rød chili, fresh herbs and vegetables" }
@@ -126,6 +134,7 @@ ingredients:
   - { id: lemon-juice, name: lemon juice, aisle: Produce, kcal: 22, density: 1.03, norway: "Squeeze fresh sitroner; bottled sitronsaft is fine for mayonnaise" }
   - { id: lime, name: limes, aisle: Produce, kcal: 30, weights: { piece: 65 }, norway: "Lime" }
   - { id: lime-juice, name: lime juice, aisle: Produce, kcal: 25, density: 1.03, norway: "Squeeze fresh lime (about 30 ml per lime)" }
+  - { id: lingonberry-jam, name: lingonberry jam, aisle: "Tins & jars", kcal: 160, norway: "Tyttebærsyltetøy (Nora or Den Gamle Fabrikk)" }
   - { id: long-grain-rice, name: long-grain rice, aisle: Dry goods, kcal: 365, norway: "Langkornet ris or basmati (e.g. Ben's Original or Tilda)" }
   - { id: louisiana-hot-sauce, name: Louisiana-style hot sauce, aisle: "Oils & condiments", kcal: 10, density: 1.05, norway: "A thin cayenne-and-vinegar hot sauce from the hot-sauce shelf. Tabasco is much hotter and sharper; use about a third as much, topped up with water" }
   - { id: mayonnaise, name: mayonnaise, aisle: "Oils & condiments", kcal: 700, density: 0.95, norway: "Majones (Mills or Idun) in tubes or jars, not remulade" }
@@ -144,6 +153,7 @@ ingredients:
   - { id: olive-oil, name: olive oil, aisle: "Oils & condiments", kcal: 884, density: 0.91, norway: "Olivenolje; ekstra virgin for finishing and dressing, a cheaper mild one for frying" }
   - { id: onion, name: onions, aisle: Produce, kcal: 40, weights: { piece: 150 }, norway: "Gul løk" }
   - { id: onion-powder, name: onion powder, aisle: "Herbs & spices" }
+  - { id: orzo, name: orzo, aisle: Dry goods, kcal: 355, norway: "Risoni (Barilla, 500 g) is the same rice-shaped pasta" }
   - { id: pancetta, name: pancetta, aisle: "Meat & fish", kcal: 450, norway: "Pancetta (Felloni) in bigger shops; otherwise ternet bacon" }
   - { id: parmesan, name: parmesan, aisle: "Dairy & eggs", kcal: 392, norway: "Parmigiano Reggiano in a piece; the pre-grated shaker kind isn't the same" }
   - { id: parsley, name: fresh parsley, aisle: Produce, kcal: 36, weights: { handful: 15 }, norway: "Bladpersille (flat-leaf); kruspersille is the curly kind" }
@@ -165,6 +175,7 @@ ingredients:
   - { id: poolish, name: poolish (made earlier), aisle: Other, kcal: 0, shop: false }
   - { id: potato, name: potatoes, aisle: Produce, kcal: 77, weights: { piece: 170 }, norway: "Floury (melen) for mash and roasting: Kerr's Pink, Beate or Pimpernel. Firm (fast) for soups, slices and stews: Folva, Asterix or Innova. Bakepotet means large, not a type" }
   - { id: potato-starch, name: potato starch, aisle: Dry goods, kcal: 357, norway: "Potetmel (Idun or Møllerens), baking aisle" }
+  - { id: pumpkin-seeds, name: pumpkin seeds, aisle: Dry goods, kcal: 560, norway: "Gresskarkjerner, baking or nut shelf" }
   - { id: raisins, name: raisins, aisle: Dry goods, kcal: 299, norway: "Rosiner" }
   - { id: raw-sugar, name: raw sugar, aisle: Dry goods, kcal: 387, norway: "Råsukker (Dan Sukker)" }
   - { id: red-bell-pepper, name: red bell peppers, aisle: Produce, kcal: 31, weights: { piece: 150 }, norway: "Rød paprika. In Norwegian paprika means the vegetable; the spice is paprikapulver" }
@@ -172,6 +183,7 @@ ingredients:
   - { id: red-onion, name: red onions, aisle: Produce, kcal: 40, weights: { piece: 120 }, norway: "Rødløk" }
   - { id: red-wine, name: red wine, aisle: Drinks, kcal: 85, norway: "Only sold at Vinmonopolet. Swap: more stock with a little red wine vinegar" }
   - { id: red-wine-vinegar, name: red wine vinegar, aisle: "Oils & condiments", kcal: 19 }
+  - { id: rice-vinegar, name: rice vinegar, aisle: "Oils & condiments", kcal: 18, density: 1, norway: "Risvineddik (Blue Dragon or Santa Maria), Asian shelf" }
   - { id: rolled-oats, name: rolled oats, aisle: Dry goods, kcal: 379, staple: true, norway: "Store havregryn (Møllerens or AXA)" }
   - { id: rosemary, name: fresh rosemary, aisle: Produce, kcal: 131, weights: { handful: 5 }, norway: "Rosmarin in a pot" }
   - { id: rum, name: rum, aisle: Drinks, kcal: 231, density: 0.94, norway: "Only sold at Vinmonopolet; in desserts leave it out or use a little vanilla instead" }
@@ -189,11 +201,14 @@ ingredients:
   - { id: shrimp, name: shell-on shrimp, aisle: "Meat & fish", kcal: 70, norway: "Norwegian reker are sold cooked; for raw shell-on prawns buy frozen rå scampi with shell (e.g. Sea King)" }
   - { id: sirloin-steak, name: sirloin steak, aisle: "Meat & fish", kcal: 180 }
   - { id: smoked-bacon, name: smoked bacon, aisle: "Meat & fish", kcal: 450 }
+  - { id: smoked-oysters, name: smoked oysters, aisle: "Tins & jars", kcal: 200, norway: "Røkte østers på boks; hard to find (not on Oda). Leave them out" }
   - { id: smoked-paprika, name: smoked paprika, aisle: "Herbs & spices", norway: "Røkt paprikapulver, spice shelf" }
   - { id: smoked-salmon, name: smoked salmon, aisle: "Meat & fish", kcal: 117, norway: "Røkelaks, sliced packs in the fish fridge" }
+  - { id: soup-vegetables, name: "frozen onion, carrot and celery mix", aisle: Frozen, kcal: 30, norway: "Norsk grønnsaksbase, løk, gulrot og stangselleri (REMA, 500 g, frozen)" }
   - { id: sour-cream, name: sour cream, aisle: "Dairy & eggs", kcal: 193, norway: "Lettrømme (17%) is closest to Balkan kiselo vrhnje; seterrømme (35%) is richer and splits less when heated" }
   - { id: soy-sauce, name: soy sauce, aisle: "Oils & condiments", kcal: 53, density: 1.17, norway: "Soyasaus (e.g. Kikkoman), Asian shelf" }
   - { id: spaghetti, name: spaghetti, aisle: Dry goods, kcal: 371, norway: "Spaghetti; Italian brands (Barilla, Rummo) at most shops" }
+  - { id: spinach, name: spinach, aisle: Produce, kcal: 23, norway: "Babyspinat or spinat in bags" }
   - { id: spring-onion, name: spring onions, aisle: Produce, kcal: 32, weights: { piece: 15 }, norway: "Vårløk" }
   - { id: squash, name: squash, aisle: Produce, kcal: 30 }
   - { id: squid, name: squid, aisle: "Meat & fish", kcal: 92, norway: "Blekksprut; frozen whole or rings, or at a fish counter" }
@@ -203,6 +218,7 @@ ingredients:
   - { id: sun-dried-tomatoes, name: sun-dried tomatoes in oil, aisle: "Tins & jars", kcal: 210, norway: "Soltørkede tomater in oil: Zeta Classico (200 g) or REMA (280 g)" }
   - { id: sunflower-oil, name: sunflower oil, aisle: "Oils & condiments", kcal: 884, density: 0.92, norway: "Solsikkeolje; rapsolje works the same" }
   - { id: sweet-paprika, name: sweet paprika, aisle: "Herbs & spices", norway: "Paprikapulver (søt or mild), spice shelf; Hungarian paprika at innvandrerbutikker for paprikash" }
+  - { id: sweet-potato, name: sweet potatoes, aisle: Produce, kcal: 86, weights: { piece: 375 }, norway: "Søtpotet" }
   - { id: sweetcorn, name: canned sweetcorn, aisle: "Tins & jars", kcal: 80, norway: "Mais in cans (e.g. Bonduelle)" }
   - { id: tagliatelle, name: tagliatelle, aisle: Dry goods, kcal: 371, norway: "Eggtagliatelle, dried or fresh" }
   - { id: tahini, name: tahini, aisle: "Tins & jars", kcal: 595, norway: "Tahini or tahin sesampaste (Sevan, Helios or Sebahat)" }
@@ -225,6 +241,7 @@ ingredients:
   - { id: whipping-cream, name: whipping cream, aisle: "Dairy & eggs", kcal: 330, density: 1 }
   - { id: white-bread, name: white bread, aisle: Bakery, kcal: 265, norway: "Loff or a day-old fint brød" }
   - { id: white-chocolate, name: white chocolate, aisle: Dry goods, kcal: 539 }
+  - { id: white-miso, name: white miso, aisle: "Oils & condiments", kcal: 200, norway: "Lys miso paste (Saitaku, 300 g) on Oda, or an Asian grocery" }
   - { id: white-pepper, name: white pepper, aisle: "Herbs & spices", norway: "Hvit pepper (malt), spice shelf" }
   - { id: white-vinegar, name: white vinegar, aisle: "Oils & condiments", kcal: 18, density: 1, norway: "Eddik 7% klar (Idun). If you see eddiksyre (35%), never use it undiluted" }
   - { id: white-wine, name: white wine, aisle: Drinks, kcal: 82, norway: "Only sold at Vinmonopolet. Swap: more stock with a little white wine vinegar or lemon juice" }
