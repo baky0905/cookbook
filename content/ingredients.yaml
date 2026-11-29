@@ -204,7 +204,6 @@ ingredients:
   - { id: smoked-oysters, name: smoked oysters, aisle: "Tins & jars", kcal: 200, norway: "Røkte østers på boks; hard to find (not on Oda). Leave them out" }
   - { id: smoked-paprika, name: smoked paprika, aisle: "Herbs & spices", norway: "Røkt paprikapulver, spice shelf" }
   - { id: smoked-salmon, name: smoked salmon, aisle: "Meat & fish", kcal: 117, norway: "Røkelaks, sliced packs in the fish fridge" }
-  - { id: soup-vegetables, name: "frozen onion, carrot and celery mix", aisle: Frozen, kcal: 30, norway: "Norsk grønnsaksbase, løk, gulrot og stangselleri (REMA, 500 g, frozen)" }
   - { id: sour-cream, name: sour cream, aisle: "Dairy & eggs", kcal: 193, norway: "Lettrømme (17%) is closest to Balkan kiselo vrhnje; seterrømme (35%) is richer and splits less when heated" }
   - { id: soy-sauce, name: soy sauce, aisle: "Oils & condiments", kcal: 53, density: 1.17, norway: "Soyasaus (e.g. Kikkoman), Asian shelf" }
   - { id: spaghetti, name: spaghetti, aisle: Dry goods, kcal: 371, norway: "Spaghetti; Italian brands (Barilla, Rummo) at most shops" }
