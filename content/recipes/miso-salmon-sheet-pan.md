@@ -13,7 +13,7 @@ groups:
       - { id: sesame-oil, ingredient: sesame-oil, name: sesame oil, quantity: 25, unit: ml }
       - { id: rice-vinegar, ingredient: rice-vinegar, name: rice vinegar, quantity: 10, unit: ml }
       - { id: honey, ingredient: honey, name: honey, quantity: 50, unit: g }
-      - { id: miso, ingredient: white-miso, name: white (light) miso, quantity: 100, unit: g }
+      - { id: miso, ingredient: white-miso, name: white (light) miso paste, quantity: 100, unit: g, note: "Lys miso paste (Saitaku) on Oda, not instant miso soup packs. No miso? Use 50 g tahini plus an extra 15 ml soy sauce" }
   - name: Salmon and vegetables
     items:
       - { id: salmon, ingredient: salmon, name: salmon fillet, quantity: 1, unit: kg, prep: Cut into 6 portions of about 170 g }
