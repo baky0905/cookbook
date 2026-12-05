@@ -2,6 +2,7 @@
 title: Sheet pan chicken and potatoes with Greek vegetable bake
 description: "Crispy-skinned chicken thighs roasted with herby potatoes on one tray, and zucchini, tomatoes, olives and feta baked on a second."
 category: Mains
+status: cooked
 tags: [chicken, potato, oven-baked, weeknight]
 status: needs-review
 yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
@@ -11,9 +12,9 @@ groups:
     items:
       - { id: chicken, ingredient: chicken-thigh-bone-in, name: "chicken thighs, skin-on and bone-in", quantity: 6, unit: piece }
       - { id: potatoes, ingredient: potato, name: floury potatoes, quantity: 1, unit: kg, prep: Peeled and cut into chunks, note: "3 large; bakepotet or Kerr's Pink" }
-      - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 45, unit: ml }
-      - { id: salt, ingredient: salt, name: salt, quantity: 15, unit: g, note: "The original uses 20 g" }
-      - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 2, unit: g, spoon: 1 teaspoon }
+      - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 45, unit: g }
+      - { id: salt, ingredient: salt, name: salt, quantity: 12, unit: g, note: "The original uses 20 g" }
+      - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 1, unit: g, spoon: 0.5 teaspoon }
       - { id: garlic-powder, ingredient: garlic-powder, name: garlic powder, quantity: 5, unit: g, spoon: 1½ teaspoons }
       - { id: thyme, ingredient: dried-thyme, name: dried thyme, quantity: 2, unit: g, spoon: 1½ teaspoons }
       - { id: oregano, ingredient: dried-oregano, name: dried oregano, quantity: 2, unit: g, spoon: 1 teaspoon }
@@ -23,10 +24,10 @@ groups:
       - { id: onion, ingredient: onion, name: onion, quantity: 250, unit: g, prep: Roughly chopped, note: 1 medium }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 5, unit: clove, prep: Smashed }
       - { id: tomatoes, ingredient: whole-peeled-tomatoes, name: canned whole peeled tomatoes, quantity: 800, unit: g, prep: Chopped, note: 2 cans }
-      - { id: veg-oil, ingredient: olive-oil, name: olive oil, quantity: 20, unit: ml }
+      - { id: veg-oil, ingredient: olive-oil, name: olive oil, quantity: 20, unit: g }
       - { id: olives, ingredient: kalamata-olives, name: Kalamata olives, quantity: 100, unit: g, note: Pitted }
       - { id: veg-oregano, ingredient: dried-oregano, name: dried oregano, quantity: 2, unit: g, spoon: 1 teaspoon }
-      - { id: veg-pepper, ingredient: black-pepper, name: black pepper, quantity: 2, unit: g, spoon: 1 teaspoon }
+      - { id: veg-pepper, ingredient: black-pepper, name: black pepper, quantity: 1, unit: g, spoon: 0.5 teaspoon }
       - { id: veg-salt, ingredient: salt, name: salt, quantity: 5, unit: g, note: "The original uses 10 g; the olives and feta are salty" }
       - { id: feta, ingredient: feta, name: feta, quantity: 200, unit: g, prep: Crumbled }
 steps:
