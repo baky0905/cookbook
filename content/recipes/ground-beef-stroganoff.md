@@ -26,7 +26,7 @@ groups:
       - { id: cream, ingredient: heavy-cream, name: cream, quantity: 180, unit: ml }
       - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 60, unit: g, note: "Seterrømme splits less than lettrømme" }
       - { id: dijon, ingredient: dijon-mustard, name: Dijon mustard, quantity: 24, unit: g }
-      - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 4, unit: g, spoon: 1 1/2 teaspoons }
+      - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 4, unit: g, spoon: 1½ teaspoons }
   - name: Noodles
     items:
       - { id: noodles, ingredient: tagliatelle, name: dried egg noodles, quantity: 275, unit: g, note: "Egg tagliatelle or pappardelle, or our homemade egg pasta" }

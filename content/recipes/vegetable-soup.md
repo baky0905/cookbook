@@ -4,7 +4,7 @@ originalName: { name: "Vegetable Soup", lang: en }
 originalLanguage: en
 description: Chunky vegetable soup with tomatoes, potatoes, green beans, corn and peas in a herby broth.
 category: Soups & stews
-tags: [vegetarian, one-pot, make-ahead, vegetables]
+tags: [vegetarian, one-pot, make-ahead]
 status: needs-review
 yield: { label: 6 servings, amount: 6, unit: servings, scalable: true }
 time: { total: about 1 h 10 min, active: about 20 min, cook: about 1 h }
@@ -17,12 +17,12 @@ groups:
       - { id: celery, ingredient: celery, name: celery stalks, quantity: 1.5, unit: piece, prep: Chopped }
       - { id: garlic, ingredient: garlic, name: garlic cloves, quantity: 4.5, unit: clove, prep: Minced }
       - { id: tomatoes, ingredient: crushed-tomatoes, name: diced tomatoes, quantity: 0.75, unit: can, note: About 595 g from a 794 g can }
-      - { id: thyme, ingredient: dried-thyme, name: dried thyme, quantity: 0.75, unit: g, spoon: ¾ teaspoon, note: Or about 2¼ teaspoons fresh thyme }
+      - { id: thyme, ingredient: dried-thyme, name: dried thyme, quantity: 0.75, unit: g, spoon: ¾ teaspoon, note: Or use fresh thyme to taste }
       - { id: pepper, ingredient: black-pepper, name: ground black pepper, quantity: 1.1, unit: g, spoon: ½ teaspoon }
       - { id: stock, ingredient: vegetable-stock, name: low-sodium vegetable stock, quantity: 1.08, unit: l }
       - { id: potatoes, ingredient: potato, name: potatoes, quantity: 338, unit: g, prep: Diced }
-      - { id: green-beans, ingredient: green-beans, name: green beans, quantity: 195, unit: g, prep: Trimmed and chopped, note: Fresh or frozen }
-      - { id: corn, ingredient: sweetcorn, name: corn, quantity: 160, unit: g, note: Fresh, frozen or canned and drained }
+      - { id: green-beans, ingredient: green-beans, name: green beans, quantity: 195, unit: g, prep: Trimmed and chopped, note: "Fresh or frozen" }
+      - { id: corn, ingredient: sweetcorn, name: corn, quantity: 160, unit: g, note: "Fresh, frozen or canned and drained" }
       - { id: bay-leaves, ingredient: bay-leaf, name: bay leaves, quantity: 1.5, unit: piece }
       - { id: salt, ingredient: salt, name: salt, quantity: 3.75, unit: g, spoon: ¾ teaspoon, note: Add more to taste }
       - { id: peas, ingredient: peas, name: frozen peas, quantity: 150, unit: g }

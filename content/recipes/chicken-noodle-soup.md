@@ -4,7 +4,7 @@ originalName: { name: "Chicken Noodle Soup", lang: en }
 originalLanguage: en
 description: Classic chicken noodle soup with chicken breast, carrots, celery and egg noodles in a buttery chicken broth.
 category: Soups & stews
-tags: [chicken, one-pot, soup, weeknight]
+tags: [chicken, one-pot, weeknight]
 status: needs-review
 yield: { label: 3 servings, amount: 3, unit: servings, scalable: true }
 time: { total: about 45 min, active: 10 min, cook: about 35 min }
@@ -16,11 +16,11 @@ groups:
       - { id: carrots, ingredient: carrot, name: carrots, quantity: 1, unit: piece, prep: Peeled and chopped }
       - { id: celery, ingredient: celery, name: celery ribs, quantity: 1, unit: piece, prep: Chopped }
       - { id: garlic, ingredient: garlic, name: garlic cloves, quantity: 1.33, unit: clove, prep: Minced }
-      - { id: chicken, ingredient: chicken-breast, name: boneless, skinless chicken breast, quantity: 300, unit: g, note: Boneless, skinless chicken thighs also work }
+      - { id: chicken, ingredient: chicken-breast, name: "boneless, skinless chicken breast", quantity: 300, unit: g, note: "Boneless, skinless chicken thighs also work" }
       - { id: bay-leaves, ingredient: bay-leaf, name: bay leaf, quantity: 0.67, unit: piece }
       - { id: stock, ingredient: chicken-stock, name: chicken stock, quantity: 630, unit: ml, note: Low-sodium stock is easiest to season }
       - { id: pepper, ingredient: black-pepper, name: ground black pepper, quantity: 0.17, unit: g }
-      - { id: salt, ingredient: salt, name: salt, note: About ¼ teaspoon, or to taste }
+      - { id: salt, ingredient: salt, name: salt, note: "About 1 g, or to taste" }
       - { id: noodles, ingredient: tagliatelle, name: wide egg noodles, quantity: 30, unit: g, note: Scaled from the source; use another noodle shape if preferred }
   - name: To serve
     items:
