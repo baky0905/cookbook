@@ -7,6 +7,6 @@ meals:
   - { date: '2026-12-08', meal: Dinner, leftoversFrom: 2026-12-07-dinner }
   - { date: '2026-12-09', meal: Dinner, recipe: ground-beef-stroganoff, batches: 1 }
   - { date: '2026-12-10', meal: Dinner, leftoversFrom: 2026-12-09-dinner }
-  - { date: '2026-12-11', meal: Dinner, recipe: tagliatelle-ham-peas, batches: 1 }
+  - { date: '2026-12-11', meal: Dinner, recipe: vegetable-soup, servings: 6, note: "Add a drained can of white beans or chickpeas to make it more filling; serve leftovers Saturday" }
 # Extra shopping items: { ingredient: milk, quantity: 1, unit: l } or { name: dish soap }
 extras: []

@@ -105,6 +105,7 @@ ingredients:
   - { id: frozen-mixed-vegetables, name: frozen mixed vegetables, aisle: Frozen, kcal: 65, norway: "Frosne grønnsaksblandinger (e.g. Findus), freezer" }
   - { id: garam-masala, name: garam masala, aisle: "Herbs & spices", norway: "Garam masala, spice shelf; fresher and cheaper at innvandrerbutikker" }
   - { id: garlic, name: garlic, aisle: Produce, kcal: 149, weights: { clove: 5 }, norway: "Hvitløk; buy firm whole heads, not peeled garlic in jars" }
+  - { id: green-beans, name: green beans, aisle: Produce, kcal: 31, norway: "Grønne bønner; fresh or frozen" }
   - { id: garlic-powder, name: garlic powder, aisle: "Herbs & spices" }
   - { id: ginger, name: fresh ginger, aisle: Produce, kcal: 80, weights: { piece: 15 }, norway: "Ingefær; frozen fresh ginger grates easily" }
   - { id: grated-cheese, name: grated cheese, aisle: "Dairy & eggs", kcal: 380, norway: "Revet Norvegia, or Jarlsberg for more flavour" }
