@@ -4,33 +4,33 @@ description: "Weeknight stroganoff with oven-browned minced beef, mushrooms and 
 category: Mains
 tags: [american, beef, pasta, mushrooms, make-ahead]
 status: needs-review
-yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
+yield: { label: 5 portions, amount: 5, unit: portions, scalable: true }
 time: { total: about 1 h 15 min, active: about 30 min, cook: about 45 min }
 groups:
   - name: Beef
     items:
-      - { id: beef, ingredient: minced-beef, name: minced beef, quantity: 1, unit: kg, note: "Standard kjøttdeig (about 14% fat) matches the original" }
-      - { id: beef-salt, ingredient: salt, name: salt, quantity: 8, unit: g, note: "The original just says to season; the stock adds more salt" }
+      - { id: beef, ingredient: minced-beef, name: minced beef, quantity: 800, unit: g, note: "Two standard 400 g packs of kjøttdeig (about 14% fat) match the original" }
+      - { id: beef-salt, ingredient: salt, name: salt, quantity: 6, unit: g, note: "The original just says to season; the stock adds more salt" }
       - { id: beef-pepper, ingredient: black-pepper, name: black pepper, note: To season }
   - name: Sauce
     items:
-      - { id: oil, ingredient: neutral-oil, name: neutral oil, quantity: 45, unit: ml }
-      - { id: mushrooms, ingredient: mushrooms, name: mushrooms, quantity: 450, unit: g, prep: Sliced, note: "Sjampinjong; brown ones if you can get them" }
-      - { id: onion, ingredient: onion, name: onion, quantity: 125, unit: g, prep: Small dice }
-      - { id: garlic, ingredient: garlic, name: garlic, quantity: 4, unit: clove, prep: Minced, note: About 20 g }
-      - { id: tomato-paste, ingredient: tomato-paste, name: tomato paste, quantity: 25, unit: g }
-      - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 50, unit: g }
-      - { id: wine, ingredient: white-wine, name: dry white wine, quantity: 175, unit: ml, optional: true, note: "Or more stock with a few drops of white wine vinegar" }
-      - { id: worcestershire, ingredient: worcestershire-sauce, name: Worcestershire sauce, quantity: 40, unit: ml }
-      - { id: stock, ingredient: beef-stock, name: rich beef stock, quantity: 500, unit: ml, note: "The original uses 500 ml water with 50 g beef bouillon paste and 21 g gelatin" }
-      - { id: cream, ingredient: heavy-cream, name: cream, quantity: 225, unit: ml }
-      - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 75, unit: g, note: "Seterrømme splits less than lettrømme" }
-      - { id: dijon, ingredient: dijon-mustard, name: Dijon mustard, quantity: 30, unit: g }
-      - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 5, unit: g, spoon: 2 teaspoons }
+      - { id: oil, ingredient: neutral-oil, name: neutral oil, quantity: 36, unit: ml }
+      - { id: mushrooms, ingredient: mushrooms, name: mushrooms, quantity: 360, unit: g, prep: Sliced, note: "Sjampinjong; brown ones if you can get them" }
+      - { id: onion, ingredient: onion, name: onion, quantity: 100, unit: g, prep: Small dice }
+      - { id: garlic, ingredient: garlic, name: garlic, quantity: 3, unit: clove, prep: Minced, note: About 15 g }
+      - { id: tomato-paste, ingredient: tomato-paste, name: tomato paste, quantity: 20, unit: g }
+      - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 40, unit: g }
+      - { id: wine, ingredient: white-wine, name: dry white wine, quantity: 140, unit: ml, optional: true, note: "Or more stock with a few drops of white wine vinegar" }
+      - { id: worcestershire, ingredient: worcestershire-sauce, name: Worcestershire sauce, quantity: 32, unit: ml }
+      - { id: stock, ingredient: beef-stock, name: rich beef stock, quantity: 400, unit: ml, note: "The original uses 500 ml water with 50 g beef bouillon paste and 21 g gelatin" }
+      - { id: cream, ingredient: heavy-cream, name: cream, quantity: 180, unit: ml }
+      - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 60, unit: g, note: "Seterrømme splits less than lettrømme" }
+      - { id: dijon, ingredient: dijon-mustard, name: Dijon mustard, quantity: 24, unit: g }
+      - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 4, unit: g, spoon: 1 1/2 teaspoons }
   - name: Noodles
     items:
-      - { id: noodles, ingredient: tagliatelle, name: dried egg noodles, quantity: 340, unit: g, note: "Egg tagliatelle or pappardelle, or our homemade egg pasta" }
-      - { id: noodle-oil, ingredient: olive-oil, name: olive oil, quantity: 15, unit: ml }
+      - { id: noodles, ingredient: tagliatelle, name: dried egg noodles, quantity: 275, unit: g, note: "Egg tagliatelle or pappardelle, or our homemade egg pasta" }
+      - { id: noodle-oil, ingredient: olive-oil, name: olive oil, quantity: 12, unit: ml }
       - { id: noodle-salt, ingredient: salt, name: salt, note: For the pasta water }
   - name: To serve
     items:
@@ -51,7 +51,8 @@ sources:
 issues: []
 adaptations:
   - "Rich beef stock (oksekraft) instead of water with bouillon paste and gelatin, which are hard to find in Norway."
-  - "Gave the beef salt an amount (8 g, under 1% of the meat) because the original only says to season."
+  - "Scaled to 800 g of beef (two standard 400 g packs) for about 5 portions."
+  - "Gave the beef salt an amount (6 g, under 1% of the meat) because the original only says to season."
   - "Converted liquids from grams to millilitres."
 ---
 

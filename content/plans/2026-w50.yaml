@@ -1,0 +1,12 @@
+id: 2026-w50
+title: Week 50
+start: '2026-12-07'
+notes: 'Two days per dish: cook once, eat leftovers the next day. All new recipes from the books.'
+meals:
+  - { date: '2026-12-07', meal: Dinner, recipe: chicken-noodle-soup, servings: 6, note: "Cook noodles separately or hold them back; add to each serving so Tuesday's leftovers keep their texture" }
+  - { date: '2026-12-08', meal: Dinner, leftoversFrom: 2026-12-07-dinner }
+  - { date: '2026-12-09', meal: Dinner, recipe: ground-beef-stroganoff, batches: 1 }
+  - { date: '2026-12-10', meal: Dinner, leftoversFrom: 2026-12-09-dinner }
+  - { date: '2026-12-11', meal: Dinner, recipe: tagliatelle-ham-peas, batches: 1 }
+# Extra shopping items: { ingredient: milk, quantity: 1, unit: l } or { name: dish soap }
+extras: []
