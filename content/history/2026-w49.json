@@ -1,0 +1,553 @@
+{
+  "plan": {
+    "id": "2026-w49",
+    "title": "Week 49",
+    "start": "2026-11-30",
+    "notes": "Two days per dish: cook once, eat leftovers the next day. Two adults and a child, planned as 3 portions a day so there is a little extra if someone is hungry."
+  },
+  "takenAt": "2026-12-07T13:27:09.755Z",
+  "meals": [
+    {
+      "date": "2026-11-30",
+      "meal": "Dinner",
+      "title": "Leftovers from last week",
+      "note": null,
+      "leftoversFrom": null,
+      "servings": null,
+      "batches": null,
+      "factor": null,
+      "recipe": null
+    },
+    {
+      "date": "2026-12-01",
+      "meal": "Dinner",
+      "title": "Potato and leek soup with smoked salmon",
+      "note": "3 portions a day, covering Wednesday too. Use 2 stock cubes, not 3, and no salt; taste after blending and crumble in part of the third cube only if it is bland. Make the salmon roses fresh each day, a smaller one for the child",
+      "leftoversFrom": null,
+      "servings": 6,
+      "batches": null,
+      "factor": 3,
+      "recipe": {
+        "id": "potato-leek-soup",
+        "title": "Potato and leek soup with smoked salmon",
+        "category": "Soups & stews",
+        "tags": [
+          "potato",
+          "fish",
+          "quick"
+        ],
+        "status": "cooked",
+        "yield": "2 portions",
+        "kcalPerPortion": 487,
+        "version": "cf3d1baf3f"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "meal": "Dinner",
+      "title": null,
+      "note": null,
+      "leftoversFrom": "2026-12-01-dinner",
+      "servings": null,
+      "batches": null,
+      "factor": null,
+      "recipe": null
+    },
+    {
+      "date": "2026-12-03",
+      "meal": "Dinner",
+      "title": "Sheet pan chicken and potatoes with Greek vegetable bake",
+      "note": "First time cooking it. 3 portions a day, covering Friday too. Reheat the chicken in the oven so the skin crisps up again",
+      "leftoversFrom": null,
+      "servings": 6,
+      "batches": null,
+      "factor": 1,
+      "recipe": {
+        "id": "sheet-pan-chicken-vegetables",
+        "title": "Sheet pan chicken and potatoes with Greek vegetable bake",
+        "category": "Mains",
+        "tags": [
+          "chicken",
+          "potato",
+          "oven-baked",
+          "weeknight"
+        ],
+        "status": "needs-review",
+        "yield": "6 portions",
+        "kcalPerPortion": 729,
+        "version": "edcac9ed69"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "meal": "Dinner",
+      "title": null,
+      "note": null,
+      "leftoversFrom": "2026-12-03-dinner",
+      "servings": null,
+      "batches": null,
+      "factor": null,
+      "recipe": null
+    }
+  ],
+  "extras": [],
+  "warnings": [],
+  "shopping": [
+    {
+      "ingredient": "chives",
+      "name": "fresh chives",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gressløk; a pot keeps for weeks on the windowsill",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [
+        "½ pot"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "garlic",
+      "name": "garlic",
+      "quantity": 5,
+      "max": 5,
+      "unit": "clove",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Hvitløk; buy firm whole heads, not peeled garlic in jars",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 5,
+      "neededMax": 5,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "leek",
+      "name": "leeks",
+      "quantity": 450,
+      "max": 450,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Purre",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 450,
+      "neededMax": 450,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "onion",
+      "name": "onions",
+      "quantity": 1.5,
+      "max": 1.5,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gul løk",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 1.5,
+      "neededMax": 1.5,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "onion",
+      "name": "onions",
+      "quantity": 250,
+      "max": 250,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gul løk",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [
+        "1 medium"
+      ],
+      "have": 0,
+      "needed": 250,
+      "neededMax": 250,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "potato",
+      "name": "potatoes",
+      "quantity": 1600,
+      "max": 1600,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Floury (melen) for mash and roasting: Kerr's Pink, Beate or Pimpernel. Firm (fast) for soups, slices and stews: Folva, Asterix or Innova. Bakepotet means large, not a type",
+      "recipes": [
+        "Potato and leek soup with smoked salmon",
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [
+        "Mandelpoteter in the book. The soup is blended, so any potato works: floury ones like Kerr's Pink make it a little thicker and soften faster",
+        "3 large; bakepotet or Kerr's Pink"
+      ],
+      "have": 0,
+      "needed": 1600,
+      "neededMax": 1600,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "zucchini",
+      "name": "zucchini",
+      "quantity": 450,
+      "max": 450,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Called squash in Norway",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [
+        "3 medium"
+      ],
+      "have": 0,
+      "needed": 450,
+      "neededMax": 450,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "chicken-thigh-bone-in",
+      "name": "chicken thighs, skin-on and bone-in",
+      "quantity": 6,
+      "max": 6,
+      "unit": "piece",
+      "category": "Meat & fish",
+      "optional": false,
+      "staple": false,
+      "norway": "Kyllinglår med skinn og bein (e.g. Prior kyllinglår)",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 6,
+      "neededMax": 6,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "smoked-salmon",
+      "name": "smoked salmon",
+      "quantity": 600,
+      "max": 600,
+      "unit": "g",
+      "category": "Meat & fish",
+      "optional": false,
+      "staple": false,
+      "norway": "Røkelaks, sliced packs in the fish fridge",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 600,
+      "neededMax": 600,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "butter",
+      "name": "butter",
+      "quantity": 42,
+      "max": 42,
+      "unit": "g",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Smør (Tine Meierismør is lightly salted)",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 42,
+      "neededMax": 42,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "feta",
+      "name": "feta",
+      "quantity": 200,
+      "max": 200,
+      "unit": "g",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Look for real Greek fetaost; salatost and kvitost are softer, milder cow's milk cheeses",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 200,
+      "neededMax": 200,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "heavy-cream",
+      "name": "heavy cream",
+      "quantity": 300,
+      "max": 300,
+      "unit": "ml",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Kremfløte (Tine, 37% fat)",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 300,
+      "neededMax": 300,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "chicken-bouillon",
+      "name": "chicken stock cubes",
+      "quantity": 3,
+      "max": 3,
+      "unit": "piece",
+      "category": "Dry goods",
+      "optional": false,
+      "staple": false,
+      "norway": "Kyllingbuljong terninger (Toro, Maggi or Knorr)",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [
+        "Salty with the smoked salmon. For a bigger batch, start with about two-thirds of the cubes (2 for 6 portions) and add more only after tasting"
+      ],
+      "have": 0,
+      "needed": 3,
+      "neededMax": 3,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "whole-peeled-tomatoes",
+      "name": "canned whole tomatoes",
+      "quantity": 800,
+      "max": 800,
+      "unit": "g",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [
+        "2 cans"
+      ],
+      "have": 0,
+      "needed": 800,
+      "neededMax": 800,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "kalamata-olives",
+      "name": "Kalamata olives",
+      "quantity": 100,
+      "max": 100,
+      "unit": "g",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Kalamata-oliven uten sten (ILIADA, 120 g or 370 g jar). Zeta Kalamataoliver still have the stones",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [
+        "Pitted"
+      ],
+      "have": 0,
+      "needed": 100,
+      "neededMax": 100,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "olive-oil",
+      "name": "olive oil",
+      "quantity": 65,
+      "max": 65,
+      "unit": "g",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Olivenolje; ekstra virgin for finishing and dressing, a cheaper mild one for frying",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 65,
+      "neededMax": 65,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "black-pepper",
+      "name": "black pepper",
+      "quantity": 2,
+      "max": 2,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "norway": "Sort pepper; whole peppercorns in a grinder taste much better than ground",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "dried-oregano",
+      "name": "dried oregano",
+      "quantity": 4,
+      "max": 4,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Oregano (tørket), spice shelf",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 4,
+      "neededMax": 4,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "dried-thyme",
+      "name": "dried thyme",
+      "quantity": 2,
+      "max": 2,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Timian (tørket)",
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2,
+      "neededMax": 2,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "garlic-powder",
+      "name": "garlic powder",
+      "quantity": 5,
+      "max": 5,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 5,
+      "neededMax": 5,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "salt",
+      "name": "salt",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [
+        "To taste at the end, if needed at all. The book says 6 g, but with the stock cube and the smoked salmon that was too salty"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "salt",
+      "name": "salt",
+      "quantity": 17,
+      "max": 17,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "recipes": [
+        "Sheet pan chicken and potatoes with Greek vegetable bake"
+      ],
+      "notes": [
+        "The original uses 20 g",
+        "The original uses 10 g; the olives and feta are salty"
+      ],
+      "have": 0,
+      "needed": 17,
+      "neededMax": 17,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "white-pepper",
+      "name": "white pepper",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Hvit pepper (malt), spice shelf",
+      "recipes": [
+        "Potato and leek soup with smoked salmon"
+      ],
+      "notes": [
+        "3 grinds"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    }
+  ]
+}
