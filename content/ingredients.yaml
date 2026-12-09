@@ -87,6 +87,7 @@ ingredients:
   - { id: dijon-mustard, name: Dijon mustard, aisle: "Oils & condiments", kcal: 150, density: 1.05, norway: "Dijonsennep (Maille or Idun)" }
   - { id: dill, name: fresh dill, aisle: Produce, kcal: 43, norway: "Dill; Norwegian summer dill has the most flavour" }
   - { id: dried-basil, name: dried basil, aisle: "Herbs & spices", norway: "Basilikum (tørket), spice shelf" }
+  - { id: dried-pasta, name: dried pasta, aisle: Dry goods, kcal: 360 }
   - { id: dried-mediterranean-herbs, name: dried Mediterranean herbs, aisle: "Herbs & spices", norway: "Provencekrydder or italiensk urteblanding, spice shelf" }
   - { id: dried-oregano, name: dried oregano, aisle: "Herbs & spices", norway: "Oregano (tørket), spice shelf" }
   - { id: dried-rosemary, name: dried rosemary, aisle: "Herbs & spices", norway: "Rosmarin (tørket)" }
@@ -107,6 +108,7 @@ ingredients:
   - { id: garlic, name: garlic, aisle: Produce, kcal: 149, weights: { clove: 5 }, norway: "Hvitløk; buy firm whole heads, not peeled garlic in jars" }
   - { id: green-beans, name: green beans, aisle: Produce, kcal: 31, norway: "Grønne bønner; fresh or frozen" }
   - { id: garlic-powder, name: garlic powder, aisle: "Herbs & spices" }
+  - { id: gelatin-powder, name: powdered gelatin, aisle: Dry goods, norway: "Gelatinpulver, in the baking aisle" }
   - { id: ginger, name: fresh ginger, aisle: Produce, kcal: 80, weights: { piece: 15 }, norway: "Ingefær; frozen fresh ginger grates easily" }
   - { id: grated-cheese, name: grated cheese, aisle: "Dairy & eggs", kcal: 380, norway: "Revet Norvegia, or Jarlsberg for more flavour" }
   - { id: ground-almonds, name: ground almonds, aisle: Dry goods, kcal: 579 }
