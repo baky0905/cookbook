@@ -1,0 +1,873 @@
+{
+  "plan": {
+    "id": "2026-w50",
+    "title": "Week 50",
+    "start": "2026-12-07",
+    "notes": "Two days per dish: cook once, eat leftovers the next day. All new recipes from the books."
+  },
+  "takenAt": "2026-12-14T19:16:20.279Z",
+  "meals": [
+    {
+      "date": "2026-12-07",
+      "meal": "Dinner",
+      "title": "Chicken noodle soup",
+      "note": "Cook noodles separately or hold them back; add to each serving so Tuesday's leftovers keep their texture",
+      "leftoversFrom": null,
+      "servings": 6,
+      "batches": null,
+      "factor": 2,
+      "recipe": {
+        "id": "chicken-noodle-soup",
+        "title": "Chicken noodle soup",
+        "category": "Soups & stews",
+        "tags": [
+          "chicken",
+          "one-pot",
+          "weeknight"
+        ],
+        "status": "needs-review",
+        "yield": "3 servings",
+        "kcalPerPortion": 233,
+        "version": "5f3368d39d"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "meal": "Dinner",
+      "title": null,
+      "note": null,
+      "leftoversFrom": "2026-12-07-dinner",
+      "servings": null,
+      "batches": null,
+      "factor": null,
+      "recipe": null
+    },
+    {
+      "date": "2026-12-09",
+      "meal": "Dinner",
+      "title": "Creamy ground beef stroganoff",
+      "note": null,
+      "leftoversFrom": null,
+      "servings": null,
+      "batches": 1,
+      "factor": 1,
+      "recipe": {
+        "id": "ground-beef-stroganoff",
+        "title": "Creamy ground beef stroganoff",
+        "category": "Mains",
+        "tags": [
+          "american",
+          "beef",
+          "pasta",
+          "mushrooms",
+          "make-ahead"
+        ],
+        "status": "cooked",
+        "yield": "5 portions",
+        "kcalPerPortion": 902,
+        "version": "2f656bee39"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "meal": "Dinner",
+      "title": null,
+      "note": null,
+      "leftoversFrom": "2026-12-09-dinner",
+      "servings": null,
+      "batches": null,
+      "factor": null,
+      "recipe": null
+    },
+    {
+      "date": "2026-12-11",
+      "meal": "Dinner",
+      "title": "Vegetable soup",
+      "note": "Add a drained can of white beans or chickpeas to make it more filling; serve leftovers Saturday",
+      "leftoversFrom": null,
+      "servings": 6,
+      "batches": null,
+      "factor": 1,
+      "recipe": {
+        "id": "vegetable-soup",
+        "title": "Vegetable soup",
+        "category": "Soups & stews",
+        "tags": [
+          "vegetarian",
+          "one-pot",
+          "make-ahead"
+        ],
+        "status": "cooked",
+        "yield": "6 servings",
+        "kcalPerPortion": 176,
+        "version": "a1ad65bd33"
+      }
+    }
+  ],
+  "extras": [],
+  "warnings": [],
+  "shopping": [
+    {
+      "ingredient": "carrot",
+      "name": "carrots",
+      "quantity": 4,
+      "max": 4,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gulrøtter; Norwegian carrots are sweet and cheap from late summer through winter",
+      "recipes": [
+        "Chicken noodle soup",
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 4,
+      "neededMax": 4,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "celery",
+      "name": "celery",
+      "quantity": 4,
+      "max": 4,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Stangselleri",
+      "recipes": [
+        "Chicken noodle soup",
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 4,
+      "neededMax": 4,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "chives",
+      "name": "fresh chives",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Produce",
+      "optional": true,
+      "staple": false,
+      "norway": "Gressløk; a pot keeps for weeks on the windowsill",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "dill",
+      "name": "fresh dill",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Produce",
+      "optional": true,
+      "staple": false,
+      "norway": "Dill; Norwegian summer dill has the most flavour",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "parsley",
+      "name": "fresh parsley",
+      "quantity": 11,
+      "max": 11,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Bladpersille (flat-leaf); kruspersille is the curly kind",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 11,
+      "neededMax": 11,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "parsley",
+      "name": "fresh parsley",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Produce",
+      "optional": true,
+      "staple": false,
+      "norway": "Bladpersille (flat-leaf); kruspersille is the curly kind",
+      "recipes": [
+        "Chicken noodle soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "peas",
+      "name": "fresh peas",
+      "quantity": 150,
+      "max": 150,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Erter; frozen (e.g. Findus) when fresh aren't in season",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 150,
+      "neededMax": 150,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "garlic",
+      "name": "garlic",
+      "quantity": 10.16,
+      "max": 10.16,
+      "unit": "clove",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Hvitløk; buy firm whole heads, not peeled garlic in jars",
+      "recipes": [
+        "Chicken noodle soup",
+        "Creamy ground beef stroganoff",
+        "Vegetable soup"
+      ],
+      "notes": [
+        "About 15 g"
+      ],
+      "have": 0,
+      "needed": 10.16,
+      "neededMax": 10.16,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "mushrooms",
+      "name": "mushrooms",
+      "quantity": 240,
+      "max": 240,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [
+        "One 240 g pack of sjampinjong. Brown mushrooms work well."
+      ],
+      "have": 0,
+      "needed": 240,
+      "neededMax": 240,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "onion",
+      "name": "onions",
+      "quantity": 1.66,
+      "max": 1.66,
+      "unit": "piece",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gul løk",
+      "recipes": [
+        "Chicken noodle soup",
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 1.66,
+      "neededMax": 1.66,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "onion",
+      "name": "onions",
+      "quantity": 100,
+      "max": 100,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Gul løk",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 100,
+      "neededMax": 100,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "potato",
+      "name": "potatoes",
+      "quantity": 400,
+      "max": 400,
+      "unit": "g",
+      "category": "Produce",
+      "optional": false,
+      "staple": false,
+      "norway": "Floury (melen) for mash and roasting: Kerr's Pink, Beate or Pimpernel. Firm (fast) for soups, slices and stews: Folva, Asterix or Innova. Bakepotet means large, not a type",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 400,
+      "neededMax": 400,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "chicken-breast",
+      "name": "chicken breast",
+      "quantity": 600,
+      "max": 600,
+      "unit": "g",
+      "category": "Meat & fish",
+      "optional": false,
+      "staple": false,
+      "norway": "Kyllingbryst or kyllingfilet; skin-on breasts (med skinn) from Lerstang or Den Stolte Hane",
+      "recipes": [
+        "Chicken noodle soup"
+      ],
+      "notes": [
+        "Boneless, skinless chicken thighs also work"
+      ],
+      "have": 0,
+      "needed": 600,
+      "neededMax": 600,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "minced-beef",
+      "name": "minced beef",
+      "quantity": 800,
+      "max": 800,
+      "unit": "g",
+      "category": "Meat & fish",
+      "optional": false,
+      "staple": false,
+      "norway": "Kjøttdeig av storfe; standard kjøttdeig is about 14% fat, karbonadedeig is lean (about 5%)",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [
+        "Two standard 400 g packs of kjøttdeig (about 14% fat) match the original"
+      ],
+      "have": 0,
+      "needed": 800,
+      "neededMax": 800,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "butter",
+      "name": "butter",
+      "quantity": 38,
+      "max": 38,
+      "unit": "g",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Smør (Tine Meierismør is lightly salted)",
+      "recipes": [
+        "Chicken noodle soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 38,
+      "neededMax": 38,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "heavy-cream",
+      "name": "heavy cream",
+      "quantity": 180,
+      "max": 180,
+      "unit": "ml",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Kremfløte (Tine, 37% fat)",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 180,
+      "neededMax": 180,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "sour-cream",
+      "name": "sour cream",
+      "quantity": 60,
+      "max": 60,
+      "unit": "g",
+      "category": "Dairy & eggs",
+      "optional": false,
+      "staple": false,
+      "norway": "Lettrømme (17%) is closest to Balkan kiselo vrhnje; seterrømme (35%) is richer and splits less when heated",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [
+        "Seterrømme splits less than lettrømme"
+      ],
+      "have": 0,
+      "needed": 60,
+      "neededMax": 60,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "dried-pasta",
+      "name": "dried pasta",
+      "quantity": 275,
+      "max": 275,
+      "unit": "g",
+      "category": "Dry goods",
+      "optional": false,
+      "staple": false,
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [
+        "Use any shape, such as penne or fusilli. This is the total for the batch. Cook only what you need for each meal."
+      ],
+      "have": 0,
+      "needed": 275,
+      "neededMax": 275,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "plain-flour",
+      "name": "plain flour",
+      "quantity": 40,
+      "max": 40,
+      "unit": "g",
+      "category": "Dry goods",
+      "optional": false,
+      "staple": true,
+      "norway": "Siktet hvetemel, the everyday flour (Norgesmøllene, Regal or store brand)",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 40,
+      "neededMax": 40,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "gelatin-powder",
+      "name": "powdered gelatin",
+      "quantity": 12,
+      "max": 12,
+      "unit": "g",
+      "category": "Dry goods",
+      "optional": false,
+      "staple": false,
+      "norway": "Gelatinpulver, in the baking aisle",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 12,
+      "neededMax": 12,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "tagliatelle",
+      "name": "tagliatelle",
+      "quantity": 60,
+      "max": 60,
+      "unit": "g",
+      "category": "Dry goods",
+      "optional": false,
+      "staple": false,
+      "norway": "Eggtagliatelle, dried or fresh",
+      "recipes": [
+        "Chicken noodle soup"
+      ],
+      "notes": [
+        "Scaled from the source; use another noodle shape if preferred"
+      ],
+      "have": 0,
+      "needed": 60,
+      "neededMax": 60,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "beef-stock",
+      "name": "beef stock",
+      "quantity": 400,
+      "max": 400,
+      "unit": "ml",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Klar oksekraft (Maggi) in bottles, or Touch of Taste oksefond concentrate",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [
+        "The original uses 500 ml water with 50 g beef bouillon paste and 21 g gelatin"
+      ],
+      "have": 0,
+      "needed": 400,
+      "neededMax": 400,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "crushed-tomatoes",
+      "name": "canned crushed tomatoes",
+      "quantity": 1,
+      "max": 1,
+      "unit": "can",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Hakkede tomater; Mutti is the best for pizza sauce",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [
+        "Include the juices"
+      ],
+      "have": 0,
+      "needed": 1,
+      "neededMax": 1,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "sweetcorn",
+      "name": "canned sweetcorn",
+      "quantity": 160,
+      "max": 160,
+      "unit": "g",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Mais in cans (e.g. Bonduelle)",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [
+        "Fresh, frozen or canned and drained"
+      ],
+      "have": 0,
+      "needed": 160,
+      "neededMax": 160,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "chicken-stock",
+      "name": "chicken stock",
+      "quantity": 1260,
+      "max": 1260,
+      "unit": "ml",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Kyllingkraft in cartons or bottles (Jacobs Utvalgte, Maggi or Stange), or Touch of Taste kyllingfond concentrate",
+      "recipes": [
+        "Chicken noodle soup"
+      ],
+      "notes": [
+        "Low-sodium stock is easiest to season"
+      ],
+      "have": 0,
+      "needed": 1260,
+      "neededMax": 1260,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "tomato-paste",
+      "name": "tomato paste",
+      "quantity": 20,
+      "max": 20,
+      "unit": "g",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Tomatpuré (in tubes or tins)",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 20,
+      "neededMax": 20,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "vegetable-stock",
+      "name": "vegetable stock",
+      "quantity": 1100,
+      "max": 1100,
+      "unit": "ml",
+      "category": "Tins & jars",
+      "optional": false,
+      "staple": false,
+      "norway": "Grønnsakskraft, or grønnsaksbuljong (Maggi, Knorr or Toro) dissolved in water",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 1100,
+      "neededMax": 1100,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "dijon-mustard",
+      "name": "Dijon mustard",
+      "quantity": 24,
+      "max": 24,
+      "unit": "g",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Dijonsennep (Maille or Idun)",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 24,
+      "neededMax": 24,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "neutral-oil",
+      "name": "neutral oil",
+      "quantity": 36,
+      "max": 36,
+      "unit": "ml",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Rapsolje, the standard Norwegian cooking oil",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 36,
+      "neededMax": 36,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "olive-oil",
+      "name": "olive oil",
+      "quantity": 47,
+      "max": 47,
+      "unit": "ml",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Olivenolje; ekstra virgin for finishing and dressing, a cheaper mild one for frying",
+      "recipes": [
+        "Creamy ground beef stroganoff",
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 47,
+      "neededMax": 47,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "worcestershire-sauce",
+      "name": "Worcestershire sauce",
+      "quantity": 32,
+      "max": 32,
+      "unit": "ml",
+      "category": "Oils & condiments",
+      "optional": false,
+      "staple": false,
+      "norway": "Worcestershiresaus (Lea & Perrins)",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 32,
+      "neededMax": 32,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "bay-leaf",
+      "name": "bay leaf",
+      "quantity": 2.84,
+      "max": 2.84,
+      "unit": "piece",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Laurbærblad, dried, spice shelf",
+      "recipes": [
+        "Chicken noodle soup",
+        "Vegetable soup"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2.84,
+      "neededMax": 2.84,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "black-pepper",
+      "name": "black pepper",
+      "quantity": 2.34,
+      "max": 2.34,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "norway": "Sort pepper; whole peppercorns in a grinder taste much better than ground",
+      "recipes": [
+        "Chicken noodle soup",
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [],
+      "have": 0,
+      "needed": 2.34,
+      "neededMax": 2.34,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "black-pepper",
+      "name": "black pepper",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "norway": "Sort pepper; whole peppercorns in a grinder taste much better than ground",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [
+        "A small pinch to taste"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "dried-thyme",
+      "name": "dried thyme",
+      "quantity": 0.75,
+      "max": 0.75,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": false,
+      "norway": "Timian (tørket)",
+      "recipes": [
+        "Vegetable soup"
+      ],
+      "notes": [
+        "Or use fresh thyme to taste"
+      ],
+      "have": 0,
+      "needed": 0.75,
+      "neededMax": 0.75,
+      "usuallyStocked": false
+    },
+    {
+      "ingredient": "salt",
+      "name": "salt",
+      "quantity": null,
+      "max": null,
+      "unit": "",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "recipes": [
+        "Chicken noodle soup",
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [
+        "About 1 g, or to taste",
+        "For the pasta water"
+      ],
+      "have": 0,
+      "needed": null,
+      "neededMax": null,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "salt",
+      "name": "salt",
+      "quantity": 9.75,
+      "max": 9.75,
+      "unit": "g",
+      "category": "Herbs & spices",
+      "optional": false,
+      "staple": true,
+      "recipes": [
+        "Creamy ground beef stroganoff",
+        "Vegetable soup"
+      ],
+      "notes": [
+        "The original just says to season; the stock adds more salt",
+        "Add more to taste"
+      ],
+      "have": 0,
+      "needed": 9.75,
+      "neededMax": 9.75,
+      "usuallyStocked": true
+    },
+    {
+      "ingredient": "white-wine",
+      "name": "white wine",
+      "quantity": 140,
+      "max": 140,
+      "unit": "ml",
+      "category": "Drinks",
+      "optional": true,
+      "staple": false,
+      "norway": "Only sold at Vinmonopolet. Swap: more stock with a little white wine vinegar or lemon juice",
+      "recipes": [
+        "Creamy ground beef stroganoff"
+      ],
+      "notes": [
+        "Or more stock with a few drops of white wine vinegar"
+      ],
+      "have": 0,
+      "needed": 140,
+      "neededMax": 140,
+      "usuallyStocked": false
+    }
+  ]
+}
