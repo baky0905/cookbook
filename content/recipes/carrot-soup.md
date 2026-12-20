@@ -2,11 +2,11 @@
 title: Carrot soup with garlic croûtons
 description: "Smooth, mild carrot soup with coriander and cumin, topped with crisp garlic croûtons. The original is spicy with chilli powder; we leave it out."
 category: Soups & stews
-tags: [vegetarian]
+tags: []
 aliases: [spicy-carrot-soup]
 status: cooked
 yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
-time: { cook: about 50 min }
+time: { cook: about 30 min }
 cover: { src: carrot-soup/cover.webp, alt: "Orange carrot soup in a pale blue bowl with garlic croûtons, crushed coriander seeds and a sprig of fresh coriander", caption: "Photo from the book, a temporary reference until we cook it", credit: "Debra Mayhew, The Soup Bible" }
 groups:
   - name: Soup
@@ -17,8 +17,8 @@ groups:
       - { id: coriander-ground, ingredient: ground-coriander, name: ground coriander, quantity: 2, unit: g, spoon: 1 teaspoon }
       - { id: cumin, ingredient: ground-cumin, name: ground cumin, quantity: 2, unit: g, spoon: 1 teaspoon }
       - { id: paprika, ingredient: sweet-paprika, name: sweet paprika, quantity: 3, unit: g, spoon: 1 teaspoon, optional: true, note: "Replaces the chilli powder from the original: colour and warmth, no heat" }
-      - { id: stock, ingredient: vegetable-stock, name: vegetable stock, quantity: 900, unit: ml }
-      - { id: salt, ingredient: salt, name: salt, note: To taste }
+      - { id: stock, ingredient: chicken-stock, name: chicken stock, quantity: 1, unit: l }
+      - { id: salt, ingredient: salt, name: salt, quantity: 3, unit: g, spoon: ½ teaspoon }
       - { id: pepper, ingredient: black-pepper, name: ground black pepper, note: To taste }
       - { id: coriander, ingredient: coriander, name: fresh coriander sprigs, note: To garnish }
   - name: Garlic croûtons (or shop-bought)
@@ -29,7 +29,7 @@ groups:
 steps:
   - { id: soften, title: Soften the vegetables, duration: 5 min, text: "Heat the {{oil}} in a large pan, add the {{onion}} and {{carrots}} and cook gently for 5 minutes, stirring occasionally." }
   - { id: spices, title: Add the spices, duration: 1 min, text: "Add the {{coriander-ground}}, {{cumin}} and {{paprika}}, if using. Cook gently for 1 minute, still stirring." }
-  - { id: simmer, title: Simmer, duration: about 45 min, text: "Stir in the {{stock}} and bring to a boil. Cover and cook gently for about 45 minutes, until the carrots are tender." }
+  - { id: simmer, title: Simmer, duration: about 25 min, text: "Stir in the {{stock}} and bring to a boil. Reduce the heat, cover and simmer for about 25 minutes, until a fork slides easily into the thickest carrot slice." }
   - { id: croutons, title: Make the croûtons, duration: a few min, text: "Skip this step if using shop-bought croûtons. Meanwhile, heat the {{crouton-oil}} in a frying pan, add the {{garlic}} and cook gently for 30 seconds, stirring. Add the {{bread}} cubes, turn them in the oil and fry over medium heat for a few minutes, turning often, until crisp and golden all over. Drain on kitchen paper and keep warm." }
   - { id: blend, title: Blend and serve, text: "Purée the soup in a blender or food processor until smooth, then season with {{salt}} and {{pepper}}. Return it to the rinsed-out pan and reheat gently. Serve hot, sprinkled with the croûtons and garnished with {{coriander}} sprigs." }
 sources:
