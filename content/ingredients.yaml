@@ -104,6 +104,7 @@ ingredients:
   - { id: fresh-mozzarella, name: fresh mozzarella, aisle: "Dairy & eggs", kcal: 254, norway: "Mozzarella balls in water (e.g. Galbani); fior di latte or burrata at Meny" }
   - { id: fresh-yeast, name: fresh yeast, aisle: "Dairy & eggs", kcal: 105, weights: { package: 42 } }
   - { id: frozen-mixed-vegetables, name: frozen mixed vegetables, aisle: Frozen, kcal: 65, norway: "Frosne grønnsaksblandinger (e.g. Findus), freezer" }
+  - { id: frozen-peas, name: frozen peas, aisle: Frozen, kcal: 75, norway: "Look for erter in the freezer. Shelled fresh peas also work." }
   - { id: garam-masala, name: garam masala, aisle: "Herbs & spices", norway: "Garam masala, spice shelf; fresher and cheaper at innvandrerbutikker" }
   - { id: garlic, name: garlic, aisle: Produce, kcal: 149, weights: { clove: 5 }, norway: "Hvitløk; buy firm whole heads, not peeled garlic in jars" }
   - { id: green-beans, name: green beans, aisle: Produce, kcal: 31, norway: "Grønne bønner; fresh or frozen" }
@@ -170,6 +171,7 @@ ingredients:
   - { id: pepperoncini, name: pepperoncini, aisle: "Tins & jars", kcal: 27, norway: "Not sold on Oda. Use pickled jalapeños (Old El Paso, 250 g jar) or, for no heat, sylteagurk" }
   - { id: pepperoni, name: pepperoni, aisle: "Meat & fish", kcal: 504, norway: "Pepperoni slices, cold cuts fridge" }
   - { id: petit-beurre, name: petit beurre biscuits, aisle: Dry goods, norway: "Marie biscuits or similar plain tea biscuits" }
+  - { id: pickled-gherkins, name: pickled gherkins, aisle: "Tins & jars", kcal: 24, norway: "Hele sylteagurker are easy to dice. Check the drained weight on the jar. Sliced sylteagurker also work." }
   - { id: pickled-jalapenos, name: pickled jalapeños, aisle: "Tins & jars", kcal: 30, norway: "Jalapeños in a jar (Old El Paso, 250 g), Mexican shelf" }
   - { id: plain-flour, name: plain flour, aisle: Dry goods, kcal: 364, density: 0.53, staple: true, norway: "Siktet hvetemel, the everyday flour (Norgesmøllene, Regal or store brand)" }
   - { id: plain-yoghurt, name: plain yoghurt, aisle: "Dairy & eggs", kcal: 61, density: 1.03, norway: "Yoghurt naturell (Tine) or gresk yoghurt" }
