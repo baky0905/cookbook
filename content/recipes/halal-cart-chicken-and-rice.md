@@ -11,10 +11,11 @@ yield:
   unit: portions
   scalable: false
 cover: { src: halal-cart-chicken-and-rice/cover.webp, alt: "Plate of diced seared chicken and yellow rice with white sauce, next to lettuce and cherry tomatoes", caption: "A finished plate with white sauce over everything." }
-time: { total: about 1 h, active: 15 min, cook: 45 min, rest: "30–60 min marinating (optional)" }
+time: { prep: "20 min", cook: "45 min", total: "1 h 5 min", rest: "Optional 30–60 min marinade", note: "The total uses the quick method. For a longer marinade, add 30–60 min before starting the rice." }
 groups:
-  - name: Chicken
+  - name: Chicken and marinade
     items:
+      - { id: chicken, ingredient: chicken-thigh, name: boneless skinless chicken thighs, quantity: 600, unit: g }
       - { id: yoghurt, ingredient: plain-yoghurt, name: plain yoghurt, quantity: 25, unit: g, note: "Not Greek yoghurt" }
       - { id: lemon, ingredient: lemon-juice, name: fresh lemon juice, quantity: 15, unit: ml }
       - { id: olive-oil, ingredient: olive-oil, name: olive oil, quantity: 15, unit: ml }
@@ -25,8 +26,6 @@ groups:
       - { id: oregano, ingredient: dried-oregano, name: dried oregano, quantity: 2, unit: g, spoon: 2 teaspoons }
       - { id: onion-powder, ingredient: onion-powder, name: onion powder, quantity: 3, unit: g, spoon: 1¼ teaspoons }
       - { id: garlic-powder, ingredient: garlic-powder, name: garlic powder, quantity: 3, unit: g, spoon: 1 teaspoon }
-      - { id: chicken, ingredient: chicken-thigh, name: boneless skinless chicken thighs, quantity: 600, unit: g }
-      - { id: water, ingredient: water, name: water, quantity: 30, unit: ml, note: For the pan jus }
   - name: Yellow rice
     items:
       - { id: oil, ingredient: neutral-oil, name: neutral oil, quantity: 45, max: 60, unit: ml }
@@ -48,6 +47,9 @@ groups:
     items:
       - { id: sriracha, ingredient: sriracha, name: Sriracha, quantity: 120, unit: g }
       - { id: hot-sauce, ingredient: louisiana-hot-sauce, name: Louisiana-style hot sauce, quantity: 60, unit: g }
+  - name: Pan juices
+    items:
+      - { id: water, ingredient: water, name: water, quantity: 30, unit: ml, note: For the pan jus }
   - name: To serve
     items:
       - { id: lettuce, ingredient: iceberg-lettuce, name: head lettuce, quantity: null, prep: medium diced, note: "Iceberg, romaine or little gem. The source gives no amount" }

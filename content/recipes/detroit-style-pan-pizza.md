@@ -6,7 +6,7 @@ tags: [american, cheese, yeast-dough, overnight, oven-baked, vegetarian]
 status: needs-review
 yield: { label: 2 pizzas, amount: 2, unit: pizzas, scalable: false }
 cover: { src: detroit-style-pan-pizza/cover.webp, alt: "A square pan pizza with stripes of red sauce over cheese", caption: "An example of the dish, not from this recipe", credit: "Kurt Kaiser · CC0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Detroit_style_pizza_in_DC.jpg" }
-time: { rest: "2 h, plus 8–24 h in the fridge", cook: 13–19 min }
+time: { prep: "40 min", cook: "40–50 min", total: "12–28 h", rest: "2 h rising, 8–24 h chilled, then 1 h proofing", note: "Make the sauce during the last proof. Bake the two pizzas one at a time." }
 groups:
   - name: Dough
     items:
@@ -14,8 +14,10 @@ groups:
       - { id: yeast, ingredient: instant-yeast, name: instant yeast, quantity: 3, unit: g }
       - { id: salt, ingredient: salt, name: salt, quantity: 9, unit: g }
       - { id: flour, ingredient: bread-flour, name: bread flour, quantity: 365, unit: g }
+  - name: For the pans and sauce
+    items:
       - { id: oil, ingredient: olive-oil, name: olive oil, note: "Plenty, for the pans and the sauce" }
-  - name: Sauce
+  - name: Tomato sauce
     items:
       - { id: tomatoes, ingredient: crushed-tomatoes, name: canned crushed tomatoes, quantity: 800, unit: g }
       - { id: paste, ingredient: tomato-paste, name: tomato paste, quantity: 50, unit: g }

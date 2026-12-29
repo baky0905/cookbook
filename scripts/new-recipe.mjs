@@ -17,7 +17,7 @@ yield:
   amount: 4
   unit: portions
   scalable: false  # true if it scales without changing pans or times
-time: {}
+time: { prep: "", cook: "", total: "" }  # include waits in total; optional rest and note
 # nutrition: { kcalPerPortion: 520, source: HelloFresh }  # optional; otherwise estimated
 groups:
   - name: Ingredients

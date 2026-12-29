@@ -7,11 +7,10 @@ tags: [croatian, chicken, one-pot]
 status: needs-review
 yield: { label: 4 portions, amount: 4, unit: portions, scalable: false }
 cover: { src: ajngemahtec/cover.webp, alt: "A glass bowl of clear vegetable soup with carrots, peas and leek", caption: "An example of the dish, not from this recipe", credit: "Scott Teresi · CC BY-SA 2.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Simple_vegetable_soup_2009.jpg" }
-time: { total: about 1 h 15 min, cook: about 1 h }
+time: { prep: "25–35 min", cook: "1 h 5–10 min", total: "1 h 30–45 min", note: "Allow time to shell the peas. The estimate excludes the dumplings." }
 groups:
-  - name: Broth
+  - name: Vegetables to sauté
     items:
-      - { id: peas, ingredient: peas, name: shelled fresh peas, quantity: 500, unit: g, note: "About 1 kg in the pod. Keep about 10 of the best-looking pods" }
       - { id: onion, ingredient: onion, name: large onion, quantity: 1, unit: piece, prep: Chopped }
       - { id: oil, ingredient: sunflower-oil, name: sunflower oil, quantity: 45, unit: ml, note: Or canola oil }
       - { id: carrots, ingredient: carrot, name: medium carrots, quantity: 2, max: 3, unit: piece, prep: Chopped }
@@ -21,11 +20,14 @@ groups:
       - { id: kohlrabi, ingredient: kohlrabi, name: kohlrabi, quantity: 0.5, unit: piece, prep: Chopped }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 2, unit: clove, prep: Minced }
       - { id: celery-leaves, ingredient: celery, name: celery leaves, quantity: 1, unit: sprig }
+  - name: Chicken and broth
+    items:
       - { id: chicken, ingredient: chicken-pieces, name: chicken, quantity: 500, unit: g, prep: Cut into cubes, note: "Mix meaty cuts (breast, thigh) with flavourful ones (wings, neck)" }
+      - { id: peas, ingredient: peas, name: shelled fresh peas, quantity: 500, unit: g, note: "About 1 kg in the pod. Keep about 10 of the best-looking pods" }
       - { id: salt, ingredient: salt, name: salt, note: To taste }
       - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste }
       - { id: water, ingredient: water, name: water, quantity: 1.5, unit: l }
-  - name: To finish
+  - name: Fresh herbs
     items:
       - { id: dill, ingredient: dill, name: fresh dill, prep: Chopped }
       - { id: parsley, ingredient: parsley, name: fresh parsley leaves, prep: Chopped }

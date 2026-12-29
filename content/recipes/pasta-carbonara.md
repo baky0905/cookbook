@@ -6,19 +6,23 @@ tags: [italian, pasta, pork, quick, weeknight]
 status: needs-review
 yield: { label: 2 portions, amount: 2, unit: portions, scalable: true }
 cover: { src: pasta-carbonara/cover.webp, alt: "Spaghetti carbonara with bacon and black pepper on a dark plate", caption: "An example of the dish, not from this recipe", credit: "Javier Somoza · CC BY-SA 4.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg" }
-time: { total: 15 min }
+time: { prep: "10 min", cook: "15 min", total: "20 min", note: "Render the bacon while the spaghetti cooks." }
 groups:
-  - name: Ingredients
+  - name: Pasta and reserved cooking water
     items:
-      - { id: bacon, ingredient: thick-cut-bacon, name: very thick-cut bacon, quantity: 225, unit: g, prep: Diced into small batons }
-      - { id: oil, ingredient: olive-oil, name: olive oil, note: A little }
       - { id: spaghetti, ingredient: spaghetti, name: spaghetti, quantity: 340, unit: g }
+      - { id: salt, ingredient: salt, name: salt, note: For the pasta water }
+      - { id: water, ingredient: water, name: pasta water, quantity: 500, unit: ml, note: "300 ml to deglaze, then 100 ml into the eggs and 100 ml with the pasta" }
+  - name: For the pan
+    items:
+      - { id: oil, ingredient: olive-oil, name: olive oil, note: A little }
+      - { id: bacon, ingredient: thick-cut-bacon, name: very thick-cut bacon, quantity: 225, unit: g, prep: Diced into small batons }
+      - { id: pepper, ingredient: black-pepper, name: ground black pepper, quantity: 2, unit: g, note: Plus extra to serve }
+  - name: Egg and cheese mixture
+    items:
+      - { id: eggs, ingredient: egg, name: eggs, quantity: 4, unit: piece, note: "1 whole egg plus 3 yolks" }
       - { id: parmesan, ingredient: parmesan, name: aged parmesan, quantity: 50, unit: g, prep: Finely shredded, note: Plus extra to serve }
       - { id: pecorino, ingredient: pecorino, name: pecorino romano, quantity: 50, unit: g, prep: Finely shredded }
-      - { id: eggs, ingredient: egg, name: eggs, quantity: 4, unit: piece, note: "1 whole egg plus 3 yolks" }
-      - { id: pepper, ingredient: black-pepper, name: ground black pepper, quantity: 2, unit: g, note: Plus extra to serve }
-      - { id: water, ingredient: water, name: pasta water, quantity: 500, unit: ml, note: "300 ml to deglaze, then 100 ml into the eggs and 100 ml with the pasta" }
-      - { id: salt, ingredient: salt, name: salt, note: For the pasta water }
 steps:
   - { id: pasta, title: Cook the pasta, duration: about 8 min, text: "Bring water to a boil (a 30 cm sauté pan boils faster), salt it and add the spaghetti. Simmer on high until it still has a little crunch in the middle." }
   - { id: bacon, title: Render the bacon, duration: about 8 min, text: "Heat a large heavy pot over low heat. Add a little olive oil and the bacon and let it render and brown, stirring occasionally." }

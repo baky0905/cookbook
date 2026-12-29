@@ -7,7 +7,7 @@ tags: [finnish, fish, potato, one-pot, weeknight]
 status: cooked
 yield: { label: 4 portions, amount: 4, unit: portions, scalable: true }
 cover: { src: lohikeitto/cover.webp, alt: "A bowl of creamy salmon soup with dill", caption: "An example of the dish, not from this recipe", credit: "Marty B · CC BY-SA 2.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Salmon_soup_at_L%C3%B6yly,_Helsinki_(52890138067).jpg" }
-time: { total: about 1 hour, active: 25 min }
+time: { prep: "25 min", cook: "40 min", total: "1 h 5 min", note: "Salt the salmon first so it firms up while the broth cooks." }
 groups:
   - name: Salmon
     items:
@@ -19,7 +19,7 @@ groups:
       - { id: leeks, ingredient: leek, name: small leeks, quantity: 2, unit: piece, prep: "White and light green parts thinly sliced and rinsed well; keep the dark green tops, rinsed" }
       - { id: fennel, ingredient: fennel, name: fennel bulb, quantity: 100, unit: g, note: No more than this or it takes over, prep: "Thinly sliced; keep the stalks", optional: true }
       - { id: wine, ingredient: white-wine, name: dry white wine, quantity: 100, unit: ml, optional: true }
-  - name: Broth
+  - name: Broth and aromatics
     items:
       - { id: water, ingredient: water, name: water, quantity: 1.2, unit: l }
       - { id: fond, ingredient: chicken-stock, name: chicken fond (gel stock pot), quantity: 1, unit: package, scalable: false, note: "Never beef: it overpowers the salmon" }
@@ -27,6 +27,8 @@ groups:
       - { id: bay, ingredient: bay-leaf, name: bay leaf, quantity: 1, unit: piece, scalable: false }
       - { id: allspice, ingredient: allspice, name: ground allspice, quantity: 0.5, unit: g, spoon: ¼ teaspoon }
       - { id: fish-sauce, ingredient: fish-sauce, name: fish sauce, quantity: 3, max: 5, unit: ml, optional: true, note: "Adds a fish-stock depth without tasting fishy. Or use 2.5 ml Worcestershire sauce" }
+  - name: Vegetables to simmer
+    items:
       - { id: potatoes, ingredient: potato, name: firm potatoes, quantity: 450, unit: g, prep: In 2 cm cubes, note: "Folva, Asterix or Innova, so the cubes hold their shape (Yukon Gold outside Norway)" }
       - { id: carrots, ingredient: carrot, name: carrots, quantity: 180, unit: g, prep: Sliced 6 mm thick, note: About 3 small }
   - name: To finish

@@ -7,23 +7,25 @@ category: Soups & stews
 tags: [chicken, weeknight]
 status: needs-review
 yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
-time: { total: about 45 min, active: 10 min, cook: about 35 min }
+time: { prep: "15 min", cook: "40 min", total: "55 min", note: "Boil the noodles separately while the chicken cools." }
 groups:
-  - name: Soup
+  - name: Vegetables to soften
     items:
       - { id: butter, ingredient: butter, name: butter, quantity: 40, unit: g }
       - { id: onion, ingredient: onion, name: small onion, quantity: 1, unit: piece, prep: Diced }
       - { id: carrots, ingredient: carrot, name: carrots, quantity: 2, unit: piece, prep: Peeled and chopped }
       - { id: celery, ingredient: celery, name: celery ribs, quantity: 2, unit: piece, prep: Chopped }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 3, unit: clove, prep: Minced }
+  - name: Chicken and broth
+    items:
       - { id: chicken, ingredient: chicken-breast, name: "boneless, skinless chicken breast", quantity: 600, unit: g, note: "Boneless, skinless chicken thighs also work" }
       - { id: bay-leaves, ingredient: bay-leaf, name: bay leaf, quantity: 1, unit: piece }
       - { id: stock, ingredient: chicken-stock, name: chicken stock, quantity: 1.25, unit: l, note: Low-sodium stock is easiest to season }
       - { id: pepper, ingredient: black-pepper, name: ground black pepper, quantity: 2, unit: pinch }
       - { id: salt, ingredient: salt, name: salt, quantity: 2, unit: g, spoon: ⅓ teaspoon, note: Adjust to taste }
-      - { id: noodles, ingredient: tagliatelle, name: wide egg noodles, quantity: 60, unit: g, note: Use another noodle shape if preferred }
-  - name: To serve
+  - name: Noodles and garnish
     items:
+      - { id: noodles, ingredient: tagliatelle, name: wide egg noodles, quantity: 60, unit: g, note: Use another noodle shape if preferred }
       - { id: parsley, ingredient: parsley, name: fresh parsley, prep: Chopped, optional: true }
 steps:
   - { id: aromatics, title: Soften the vegetables, duration: about 8 min, text: "Melt the {{butter}} in a large soup pot over medium heat. Add the {{onion}}, {{carrots}}, {{celery}} and {{garlic}}. Cook, stirring often, until the onion starts to turn translucent." }

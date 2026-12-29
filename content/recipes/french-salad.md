@@ -7,7 +7,7 @@ category: Sides
 tags: [croatian, potato, vegetarian, make-ahead]
 status: draft
 yield: { label: 8 portions, amount: 8, unit: portions, scalable: true }
-time: { cook: about 20 min, rest: Cool the vegetables and chill the salad until set }
+time: { prep: "25 min", cook: "25 min", total: "2–3 h", rest: "30 min cooling and 40 min–1 h 40 min chilling", note: "Chill until the salad holds its shape." }
 groups:
   - name: Vegetables
     items:

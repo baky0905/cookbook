@@ -5,14 +5,18 @@ category: Sauces & dips
 tags: [chicken, quick]
 status: cooked
 yield: { label: about 550 ml, amount: 550, unit: ml, scalable: true }
-time: { total: 5 min, active: 5 min }
+time: { prep: "2 min", cook: "3 min", total: "5 min", note: "Start with the hot pan and juices from the chicken." }
 groups:
-  - name: Gravy
+  - name: To deglaze
     items:
       - { id: stock, ingredient: chicken-stock, name: chicken stock, quantity: 250, unit: ml, note: "A carton of Jacobs Utvalgte kyllingkraft" }
       - { id: water, ingredient: water, name: water, quantity: 250, unit: ml }
+  - name: Cornflour slurry
+    items:
       - { id: cornflour, ingredient: cornstarch, name: cornflour, quantity: 24, unit: g, note: Tested amount for a gravy that coats the mash }
       - { id: cold-water, ingredient: water, name: cold water, quantity: 60, unit: ml, note: For mixing the cornflour }
+  - name: To finish
+    items:
       - { id: butter, ingredient: butter, name: cold butter, quantity: 20, unit: g }
       - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste }
       - { id: salt, ingredient: salt, name: salt, note: "To taste, only at the end: the stock is already salty" }

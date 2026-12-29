@@ -7,17 +7,21 @@ category: Desserts & baking
 tags: [finnish, overnight, make-ahead]
 status: needs-review
 yield: { label: about 40 cookies, amount: 40, unit: cookies, scalable: true }
-time: { total: 1 h plus overnight chilling, cook: 6–8 min per sheet, rest: Overnight in the fridge }
+time: { prep: "35 min", cook: "18–24 min", total: "9–13 h", rest: "8–12 h overnight", note: "Assumes three sheets baked in turn, 6–8 min each." }
 groups:
-  - name: Dough
+  - name: Butter mixture
     items:
       - { id: butter, ingredient: butter, name: butter, quantity: 250, unit: g, prep: Softened }
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 200, unit: g }
       - { id: egg, ingredient: egg, name: egg, quantity: 1, unit: piece, prep: At room temperature }
       - { id: syrup, ingredient: dark-syrup, name: dark syrup, quantity: 100, unit: g, note: "Siirappi; mørk sirup in Norway" }
+  - name: Spices
+    items:
       - { id: cinnamon, ingredient: cinnamon, name: ground cinnamon, quantity: 3, unit: g, spoon: 1 teaspoon }
       - { id: ginger, ingredient: ground-ginger, name: ground ginger, quantity: 2, unit: g, spoon: 1 teaspoon }
       - { id: cloves, ingredient: ground-cloves, name: ground cloves, quantity: 2, unit: g, spoon: 1 teaspoon }
+  - name: Dry ingredients
+    items:
       - { id: soda, ingredient: baking-soda, name: baking soda, quantity: 10, unit: g, spoon: 2 teaspoons }
       - { id: starch, ingredient: potato-starch, name: potato starch, quantity: 200, unit: g }
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 300, unit: g, note: Plus a little for rolling }

@@ -5,7 +5,7 @@ category: Mains
 tags: [chicken, potato, oven-baked, weeknight]
 status: needs-review
 yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
-time: { total: about 1 h 5 min, active: 25 min, cook: 40 min }
+time: { prep: "25 min", cook: "40 min", total: "1 h 5 min", note: "Put the vegetable bake in 10 min after the chicken." }
 groups:
   - name: Chicken and potatoes
     items:

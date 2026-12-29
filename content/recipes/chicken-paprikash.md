@@ -7,9 +7,9 @@ tags: [croatian, chicken, pasta, one-pot]
 status: needs-review
 yield: { label: 4 portions, amount: 4, unit: portions, scalable: false }
 cover: { src: chicken-paprikash/cover.webp, alt: "A chicken leg in creamy paprika sauce with small dumplings", caption: "An example of the dish, not from this recipe", credit: "Kobako · CC BY-SA 2.5 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Paprikahuhn.jpg" }
-time: { total: about 50 min, cook: about 45 min }
+time: { prep: "10 min", cook: "50–55 min", total: "1 h–1 h 5 min" }
 groups:
-  - name: Paprikash
+  - name: Chicken and onion
     items:
       - { id: onion, ingredient: onion, name: large onion, quantity: 1, unit: piece, prep: Chopped }
       - { id: lard, ingredient: lard, name: lard, quantity: 14, unit: g, note: Or butter, spoon: "1 tablespoon" }
@@ -17,10 +17,12 @@ groups:
       - { id: salt, ingredient: salt, name: salt, note: To taste }
       - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste }
       - { id: water, ingredient: water, name: water, note: "A splash, plus more as needed; chicken stock also works" }
+  - name: Paprika sauce
+    items:
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 8, unit: g, spoon: "1 tablespoon" }
       - { id: paprika, ingredient: sweet-paprika, name: sweet paprika, quantity: 2, unit: g, spoon: "1 teaspoon" }
-      - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 30, unit: ml }
       - { id: bay, ingredient: bay-leaf, name: bay leaves, quantity: 2, max: 3, unit: piece, scalable: false }
+      - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 30, unit: ml }
   - name: To serve
     items:
       - { id: pasta, ingredient: fresh-egg-pasta, name: fresh egg pasta, quantity: 600, unit: g, note: "The book uses its homemade egg pasta (široki rezanci)" }

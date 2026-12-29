@@ -16,7 +16,7 @@ const recipes = await Promise.all(publishedRecipes().map(async recipe => ({
 const categories = recipeCategories.filter(c => recipes.some(r => r.data.category === c));
 const used = new Set(recipes.flatMap(r => r.data.tags));
 const tagGroups = vocabulary.map(({ name, tags }: { name: string; tags: string[] }) => ({ group: name, tags: tags.filter(t => used.has(t)).sort() })).filter(g => g.tags.length);
-const info = (r: any) => [r.time.total && `${r.time.total} total`, r.time.active && `${r.time.active} active`,
+const info = (r: any) => [r.time.total && `${r.time.total} total`, r.time.prep ? `${r.time.prep} prep` : r.time.active && `${r.time.active} active`,
   !/not recorded/.test(r.yield.label) && r.yield.label].filter(Boolean).join(' · ');
 ---
 <Base title="Recipes" active="recipes">

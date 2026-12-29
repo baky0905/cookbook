@@ -6,9 +6,9 @@ tags: [oven-baked, make-ahead]
 status: cooked
 yield: { label: about 4 portions, amount: 4, unit: portions, scalable: true }
 cover: { src: roasted-tomato-soup/roasted-vegetables.webp, alt: "Roasted tomatoes, peppers, red onion and garlic on a lined baking tray", caption: "The roasted vegetables from this batch, before blending." }
-time: { total: about 1 h 15 min, cook: about 1 h }
+time: { prep: "15 min", cook: "1 h–1 h 10 min", total: "1 h 15–25 min" }
 groups:
-  - name: Roasted vegetables
+  - name: Roasting tray
     items:
       - { id: cherry-tomatoes, ingredient: cherry-tomatoes, name: cherry tomatoes, quantity: 500, unit: g, prep: left whole }
       - { id: beef-tomatoes, ingredient: tomato, name: beef tomatoes, quantity: 1000, unit: g, prep: quartered }
@@ -20,11 +20,13 @@ groups:
       - { id: olive-oil, ingredient: olive-oil, name: olive oil, quantity: 25, unit: ml, note: Estimated }
       - { id: salt, ingredient: salt, name: salt for roasting, quantity: 2.5, unit: ml }
       - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: null }
-  - name: Soup
+  - name: Soup base
     items:
       - { id: onion, ingredient: onion, name: white onion, quantity: 1, unit: piece, prep: chopped }
       - { id: butter, ingredient: butter, name: butter, quantity: 30, unit: g }
       - { id: tomato-paste, ingredient: tomato-paste, name: tomato paste, quantity: 16, unit: g }
+  - name: To simmer
+    items:
       - { id: stock, ingredient: vegetable-stock, name: vegetable stock, quantity: 500, unit: ml }
       - { id: water, ingredient: water, name: water, quantity: 160, unit: ml }
       - { id: oregano, ingredient: dried-oregano, name: dried oregano, quantity: 3, unit: g, spoon: "1 tablespoon" }
@@ -32,8 +34,10 @@ groups:
       - { id: paprika, ingredient: smoked-paprika, name: smoked paprika, quantity: 2, unit: g, spoon: "1 teaspoon" }
       - { id: worcestershire, ingredient: worcestershire-sauce, name: Worcestershire sauce, quantity: 15, unit: ml }
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 2, unit: g, spoon: "½ teaspoon" }
-      - { id: finishing-salt, ingredient: salt, name: salt to finish, quantity: null, note: To taste }
+  - name: To finish
+    items:
       - { id: cream, ingredient: heavy-cream, name: heavy cream, quantity: 120, unit: ml, optional: true }
+      - { id: finishing-salt, ingredient: salt, name: salt to finish, quantity: null, note: To taste }
   - name: Optional flavour adjustments
     items:
       - { id: extra-sugar, ingredient: sugar, name: extra sugar, quantity: 1, max: 2, unit: g, optional: true, note: "Only if sour; additional to the 2 g already in the soup" }

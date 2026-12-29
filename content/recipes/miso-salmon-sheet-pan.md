@@ -5,7 +5,7 @@ category: Mains
 tags: [fish, oven-baked, quick, weeknight]
 status: needs-review
 yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
-time: { total: about 40 min, active: 20 min, cook: 15–20 min }
+time: { prep: "20 min", cook: "15–20 min", total: "35–40 min", note: "Add the salmon halfway through roasting the vegetables." }
 groups:
   - name: Miso glaze
     items:
@@ -14,9 +14,11 @@ groups:
       - { id: rice-vinegar, ingredient: rice-vinegar, name: rice vinegar, quantity: 10, unit: ml }
       - { id: honey, ingredient: honey, name: honey, quantity: 50, unit: g }
       - { id: miso, ingredient: white-miso, name: white (light) miso paste, quantity: 100, unit: g, note: "Lys miso paste (Saitaku) on Oda, not instant miso soup packs. No miso? Use 50 g tahini plus an extra 15 ml soy sauce" }
-  - name: Salmon and vegetables
+  - name: Fish
     items:
       - { id: salmon, ingredient: salmon, name: salmon fillet, quantity: 1, unit: kg, prep: Cut into 6 portions of about 170 g }
+  - name: Vegetable tray
+    items:
       - { id: corn, ingredient: sweetcorn, name: sweetcorn, quantity: 400, unit: g, note: "Frozen, or canned and drained" }
       - { id: asparagus, ingredient: asparagus, name: green asparagus, quantity: 450, unit: g, prep: Cut into 1 cm pieces, note: "Or green beans or broccoli in winter" }
       - { id: spring-onions, ingredient: spring-onion, name: spring onions, quantity: 125, unit: g, prep: Sliced }

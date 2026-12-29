@@ -5,7 +5,7 @@ category: Breakfast
 tags: [american, vegetarian, quick, oven-baked]
 status: cooked
 yield: { label: "4 portions (25 cm skillet)", amount: 4, unit: portions, scalable: false }
-time: { total: about 30 min, active: 10 min, cook: 16–18 min }
+time: { prep: "10 min", cook: "16–18 min", total: "30 min", note: "Heat the skillet while blending the batter." }
 cover: { src: dutch-baby/cover.webp, alt: "A puffed Dutch baby in a cast-iron skillet topped with strawberries, raspberries and icing sugar", credit: Natasha's Kitchen (video still), source: "https://www.youtube.com/watch?v=r9EVFue5emM" }
 groups:
   - name: Batter
@@ -17,9 +17,11 @@ groups:
       - { id: vanilla, ingredient: vanilla, name: vanilla extract, quantity: 5, unit: ml }
       - { id: salt, ingredient: salt, name: salt, quantity: 1, unit: pinch, scalable: false }
       - { id: nutmeg, ingredient: nutmeg, name: nutmeg, quantity: 1, unit: pinch, optional: true, scalable: false }
-  - name: Pan and topping
+  - name: For the skillet
     items:
       - { id: butter, ingredient: unsalted-butter, name: unsalted butter, quantity: 42, unit: g }
+  - name: To serve
+    items:
       - { id: icing-sugar, ingredient: icing-sugar, name: icing sugar, note: For dusting }
       - { id: berries, ingredient: mixed-berries, name: fresh berries, note: "Strawberries and raspberries, or any fruit" }
 steps:

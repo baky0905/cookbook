@@ -7,15 +7,17 @@ originalLanguage: hr
 status: needs-review
 yield: { label: About 300 ml, amount: 300, unit: ml, scalable: true }
 cover: { src: mayonnaise/cover.webp, alt: "Homemade mayonnaise in a glass jar", caption: "An example of the dish, not from this recipe", credit: "jules · CC BY 2.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg" }
-time: { total: 2 min }
+time: { prep: "2 min", cook: "0 min", total: "2 min" }
 groups:
-  - name: Ingredients
+  - name: Egg and seasonings
     items:
       - { id: egg, ingredient: egg, name: very fresh egg, quantity: 1, unit: piece, note: "Preferably free-range" }
       - { id: salt, ingredient: salt, name: salt, quantity: 2, unit: pinch }
       - { id: mustard, ingredient: dijon-mustard, name: Dijon mustard, quantity: 15, unit: g, spoon: "1 tablespoon" }
       - { id: lemon, ingredient: lemon-juice, name: lemon juice, quantity: 15, unit: ml }
       - { id: vinegar, ingredient: white-wine-vinegar, name: white wine vinegar, quantity: 15, unit: ml }
+  - name: Oils
+    items:
       - { id: oil, ingredient: sunflower-oil, name: sunflower oil, quantity: 200, unit: ml }
       - { id: sesame-oil, ingredient: sesame-oil, name: sesame oil, quantity: 50, unit: ml, note: Or more sunflower oil, optional: true }
 steps:

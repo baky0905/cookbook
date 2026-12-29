@@ -7,18 +7,22 @@ aliases: [roasted-potatos]
 status: needs-review
 yield: { label: about 6 portions, amount: 6, unit: portions, scalable: false }
 cover: { src: roasted-potatoes/cover.webp, alt: "Roasted potato chunks with rosemary and garlic on a tray", caption: "An example of the dish, not from this recipe", credit: "白洛嘉 · CC BY-SA 4.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Roasted_potatoes_with_rosemary_and_gralic_and_black_pepper.jpg" }
-time: { cook: about 1¼ h }
+time: { prep: "15 min", cook: "1 h 10–20 min", total: "1 h 25–35 min", note: "Infuse the fat while the potatoes boil." }
 groups:
-  - name: Ingredients
+  - name: To parboil
     items:
       - { id: water, ingredient: water, name: water, quantity: 2, unit: l }
       - { id: salt, ingredient: salt, name: kosher salt, quantity: 25, unit: g, note: "For the water, plus extra to season" }
       - { id: soda, ingredient: baking-soda, name: baking soda, quantity: 4, unit: g }
       - { id: potatoes, ingredient: potato, name: floury potatoes, quantity: 2, unit: kg, prep: "Peeled; cut into quarters, sixths or eighths depending on size", note: "Kerr's Pink gives the craggiest edges (russet or Yukon Gold outside Norway)" }
+  - name: Infused roasting fat
+    items:
       - { id: fat, ingredient: olive-oil, name: "extra virgin olive oil, duck, goose or beef fat", quantity: 75, unit: ml }
       - { id: rosemary, ingredient: rosemary, name: fresh rosemary leaves, quantity: 1, unit: handful, prep: Finely chopped, note: A small handful }
       - { id: garlic, ingredient: garlic, name: medium garlic cloves, quantity: 3, unit: clove, prep: Minced }
       - { id: pepper, ingredient: black-pepper, name: freshly ground black pepper, note: To taste }
+  - name: To finish
+    items:
       - { id: parsley, ingredient: parsley, name: fresh parsley leaves, quantity: 1, unit: handful, prep: Minced, note: A small handful }
 steps:
   - { id: boil, title: Parboil, duration: about 10 min, text: "Put the oven rack in the centre and preheat to 230 °C (200 °C fan). Bring the water to a boil in a large pot, add the 25 g salt, the baking soda and the potatoes and stir. Return to a boil, then simmer until a knife meets little resistance." }

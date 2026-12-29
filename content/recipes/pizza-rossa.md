@@ -5,7 +5,7 @@ category: Breads & doughs
 tags: [italian, yeast-dough, overnight, oven-baked, vegetarian]
 status: reviewed
 yield: { label: 1 sheet pizza, amount: 1, unit: pizzas, scalable: false }
-time: { rest: "45 min, 6–24 h in the fridge, then 90 min", cook: 14–18 min }
+time: { prep: "30 min", cook: "15–20 min", total: "9–27 h", rest: "45 min rising, 6–24 h chilled, then 90 min proofing", note: "Make the chilli oil while the dough proofs." }
 cover: { src: pizza-rossa/cover.webp, alt: "A long dimpled pizza rossa with charred spots, cooling on a wire rack", credit: Brian Lagerstrom (video still), source: "https://www.youtube.com/watch?v=QZksuLWRYOY" }
 groups:
   - name: Dough
@@ -16,16 +16,18 @@ groups:
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 7, unit: g }
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 375, unit: g, note: "All-purpose, about 11.7% protein" }
       - { id: salt, ingredient: salt, name: salt, quantity: 9, unit: g }
-  - name: Topping
+  - name: For shaping and dimpling
     items:
       - { id: dust-flour, ingredient: plain-flour, name: flour, note: For dusting }
       - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 60, unit: ml, note: Roughly }
-      - { id: tomatoes, ingredient: crushed-tomatoes, name: canned crushed tomatoes, quantity: 800, unit: g }
-      - { id: sauce-salt, ingredient: salt, name: salt, quantity: 7, unit: g }
   - name: Chilli oil
     items:
       - { id: chillies, ingredient: calabrian-chillies, name: Calabrian chillies, quantity: 15, unit: g, spoon: "1 tablespoon" }
       - { id: chilli-oil, ingredient: olive-oil, name: olive oil, quantity: 60, unit: ml, note: Roughly }
+  - name: Tomato topping
+    items:
+      - { id: tomatoes, ingredient: crushed-tomatoes, name: canned crushed tomatoes, quantity: 800, unit: g }
+      - { id: sauce-salt, ingredient: salt, name: salt, quantity: 7, unit: g }
 steps:
   - { id: start-yeast, title: Start the yeast, duration: 10 min, text: "Heat the {{water}} to 40 °C, measured with a thermometer. Stir in the {{yeast}} and {{sugar}} and leave until foamy. Look for bubbles on the surface before mixing the dough." }
   - { id: mix, title: Mix the dough, duration: 7 min, text: "Add the {{dough-oil}}, {{flour}} and {{salt}} to the yeast water in a stand mixer with a dough hook. Mix 3 minutes on low, then about 4 minutes on medium-high, until the dough pulls away from the side of the bowl. No mixer: pulse for 5 seconds in a food processor, or stir with a spoon and finish with a wet hand." }

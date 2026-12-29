@@ -5,9 +5,9 @@ category: Mains
 tags: [american, italian, pasta, pork, make-ahead]
 status: needs-review
 yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
-time: { total: about 1 h, active: about 30 min, cook: 11–12 min }
+time: { prep: "30 min", cook: "12 min", total: "55 min–1 h", rest: "10–15 min cooling", note: "Boil the water while making the dressing." }
 groups:
-  - name: Dressing
+  - name: Dressing base
     items:
       - { id: onion, ingredient: red-onion, name: red onion, quantity: 20, unit: g, prep: Chopped and rinsed }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 1, unit: clove, note: About 5 g }
@@ -15,6 +15,8 @@ groups:
       - { id: mustard, ingredient: wholegrain-mustard, name: grainy mustard, quantity: 25, unit: g }
       - { id: red-vinegar, ingredient: red-wine-vinegar, name: red wine vinegar, quantity: 25, unit: ml }
       - { id: dressing-vinegar, ingredient: white-vinegar, name: white distilled vinegar, quantity: 45, unit: ml, note: "The original is 5% vinegar. Norwegian eddik is 7%, so about 32 ml of it is the same" }
+  - name: Seasoning and oil for the dressing
+    items:
       - { id: oregano, ingredient: dried-oregano, name: dried oregano, quantity: 0.25, unit: g, spoon: "¼ teaspoon" }
       - { id: basil, ingredient: dried-basil, name: dried basil, quantity: 0.25, unit: g, spoon: "¼ teaspoon" }
       - { id: chilli, ingredient: chilli-flakes, name: chilli flakes, quantity: 0.5, unit: g, spoon: "¼ teaspoon", optional: true, note: Leave out for no heat }

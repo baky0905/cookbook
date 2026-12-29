@@ -6,20 +6,26 @@ tags: [american, beef, slow-cooked, oven-baked, one-pot]
 status: cooked
 yield: { label: about 6 portions, amount: 6, unit: portions, scalable: false }
 cover: { src: beef-pot-roast/cover.webp, alt: "Dark, braised pieces of beef with carrots, celery and shallots in rust-coloured liquid in a red enamelled Dutch oven", caption: "Out of the oven after 4 hours, succulent and ready to chill overnight." }
-time: { cook: 4–5 h, rest: 30 min }
+time: { prep: "20 min", cook: "4 h 30 min–5 h 30 min", total: "5 h 20 min–6 h 20 min", rest: "30 min after braising", note: "Chop the vegetables while the salted beef stands." }
 groups:
-  - name: Ingredients
+  - name: Season and sear
     items:
       - { id: beef, ingredient: beef-chuck-roast, name: beef chuck roast, quantity: 1.5, max: 2, unit: kg }
       - { id: salt, ingredient: salt, name: salt, quantity: 15, max: 20, unit: g, note: "1% of the meat's weight, plus a little for the vegetables" }
+      - { id: oil, ingredient: neutral-oil, name: neutral high-smoke-point oil, quantity: 30, unit: ml, note: "Canola, vegetable, soy or avocado" }
+  - name: Vegetable base
+    items:
+      - { id: butter, ingredient: unsalted-butter, name: unsalted butter, quantity: 50, unit: g }
       - { id: shallots, ingredient: shallot, name: shallots or onions, quantity: 225, unit: g, prep: Chunky diced, note: About 5 large }
       - { id: carrots, ingredient: carrot, name: carrots, quantity: 225, unit: g, prep: Cut into obliques, note: About 3 large }
       - { id: celery, ingredient: celery, name: celery, quantity: 225, unit: g, prep: In 3–5 cm pieces, note: 4–6 stalks }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 20, unit: g, prep: Minced, note: 4–5 cloves }
-      - { id: oil, ingredient: neutral-oil, name: neutral high-smoke-point oil, quantity: 30, unit: ml, note: "Canola, vegetable, soy or avocado" }
-      - { id: butter, ingredient: unsalted-butter, name: unsalted butter, quantity: 50, unit: g }
+  - name: Thicken the sauce
+    items:
       - { id: paste, ingredient: tomato-paste, name: tomato paste, quantity: 25, unit: g }
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 25, unit: g }
+  - name: Braising liquid and herbs
+    items:
       - { id: wine, ingredient: red-wine, name: red wine, quantity: 150, unit: g }
       - { id: worcestershire, ingredient: worcestershire-sauce, name: Worcestershire sauce, quantity: 25, unit: g }
       - { id: bouillon, ingredient: beef-bouillon, name: beef bouillon cube or paste, quantity: 1, unit: piece }

@@ -7,7 +7,7 @@ tags: [croatian, cheese, vegetarian, oven-baked]
 status: reviewed
 yield: { label: 10 filled pancakes, amount: 10, unit: pancakes, scalable: false }
 cover: { src: baked-cheese-palacinke/cover.webp, alt: "Folded cheese-filled pancakes dusted with icing sugar", caption: "An example of the dish, not from this recipe", credit: "Xocolatl · CC BY-SA 3.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Topfenpalatschinken.jpg" }
-time: { total: about 1 h 30 min, rest: 30 min, cook: about 20 min baking }
+time: { prep: "25 min", cook: "40–50 min", total: "1 h 35–45 min", rest: "30 min", note: "Allow 20–30 min to fry all ten pancakes and 20 min to bake them." }
 groups:
   - name: Batter
     items:
@@ -19,6 +19,8 @@ groups:
       - { id: eggs, ingredient: egg, name: eggs, quantity: 2, unit: piece, prep: Beaten }
       - { id: butter, ingredient: butter, name: butter, quantity: 14, unit: g, prep: Melted, spoon: "1 tablespoon" }
       - { id: rum, ingredient: rum, name: rum, quantity: 5, unit: ml }
+  - name: For the pan
+    items:
       - { id: oil, ingredient: sunflower-oil, name: sunflower oil, note: "A few drops per pancake, for frying" }
   - name: Cheese filling
     items:

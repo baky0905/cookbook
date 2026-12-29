@@ -6,10 +6,11 @@ tags: [chicken, rice, oven-baked]
 status: needs-review
 yield: { label: 4 portions, amount: 4, unit: portions, scalable: false }
 cover: { src: rice-chicken-vegetables/cover.webp, alt: "Rice with chicken and vegetables in a pan, with a plateful beside it", caption: "An example of the dish, not from this recipe", credit: "Len Rizzi (Photographer) · Public domain · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Chicken_and_rice_casserole.jpg" }
-time: { cook: about 45 min, rest: "30 min marinating (optional)" }
+time: { prep: "15 min", cook: "40–45 min", total: "1 h 25–30 min", rest: "30 min marinating", note: "Skip the marinade wait to serve in about 1 h. Brown the chicken while the rice bakes." }
 groups:
-  - name: Marinade
+  - name: Chicken and marinade
     items:
+      - { id: chicken, ingredient: chicken-drumsticks, name: chicken drumsticks, quantity: 2, max: 6, unit: piece, note: Depending on their size and the dish }
       - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 30, max: 45, unit: ml, note: Plus extra for frying }
       - { id: salt, ingredient: salt, name: salt, quantity: 12, unit: g }
       - { id: vegeta, ingredient: vegeta, name: Vegeta seasoning, quantity: 4, unit: g, optional: true, spoon: "1 teaspoon" }
@@ -18,13 +19,14 @@ groups:
       - { id: extras, ingredient: chicken-seasoning, name: "garlic powder, chicken seasoning or turmeric", note: If you like, optional: true }
   - name: Rice and vegetables
     items:
-      - { id: chicken, ingredient: chicken-drumsticks, name: chicken drumsticks, quantity: 2, max: 6, unit: piece, note: Depending on their size and the dish }
       - { id: rice, ingredient: long-grain-rice, name: long-grain rice, quantity: 200, unit: g }
-      - { id: water, ingredient: water, name: water, quantity: 500, unit: ml }
       - { id: potatoes, ingredient: potato, name: small potatoes, quantity: 3, unit: piece }
       - { id: vegetables, ingredient: frozen-mixed-vegetables, name: frozen mixed vegetables or peas, quantity: 150, unit: g }
       - { id: onion, ingredient: red-onion, name: small red onion, quantity: 1, unit: piece }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 2, max: 3, unit: clove }
+      - { id: water, ingredient: water, name: water, quantity: 500, unit: ml }
+  - name: To finish
+    items:
       - { id: cream, ingredient: cooking-cream, name: cooking cream, quantity: 200, unit: ml, optional: true }
 steps:
   - { id: marinate, title: Marinate the chicken, duration: 30 min, text: "Mix the salt, pepper, Vegeta, paprika, oil and any extra spices in a bowl. Rub the marinade well into each drumstick. Cover and refrigerate for at least 30 minutes (or use straight away if you're in a hurry)." }

@@ -6,22 +6,27 @@ tags: [french, vegetarian]
 status: needs-review
 yield: { label: about 300 ml, amount: 300, unit: ml, scalable: true }
 cover: { src: mustard-sauce/cover.webp, alt: "Fried fish and boiled potatoes in a creamy mustard sauce", caption: "An example of the dish, not from this recipe", credit: "Gerda Arendt · CC BY-SA 4.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Fried_fish_in_mustard_sauce,_Walsdorf.jpg" }
+time: { prep: "5 min", cook: "15 min", total: "30–40 min", rest: "10–20 min cooling the roux", note: "Heat the milk as the roux cools." }
 groups:
-  - name: Ingredients
+  - name: Roux
     items:
       - { id: butter, ingredient: butter, name: butter, quantity: 15, unit: g }
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 15, unit: g }
+  - name: Infused milk
+    items:
       - { id: milk, ingredient: milk, name: milk, quantity: 250, unit: ml }
       - { id: shallot, ingredient: shallot, name: small shallot, quantity: 1, unit: piece }
+      - { id: cloves, ingredient: whole-cloves, name: whole cloves, quantity: 2, unit: piece }
       - { id: bay, ingredient: bay-leaf, name: bay leaf, quantity: 1, unit: piece, scalable: false }
       - { id: thyme, ingredient: thyme, name: fresh thyme, quantity: 1, unit: sprig }
-      - { id: cloves, ingredient: whole-cloves, name: whole cloves, quantity: 2, unit: piece }
       - { id: salt, ingredient: salt, name: salt, note: To taste }
       - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste }
+  - name: To finish
+    items:
       - { id: cream, ingredient: cooking-cream, name: cream, quantity: 45, max: 60, unit: ml, note: Plus extra to adjust }
+      - { id: vinegar, ingredient: white-vinegar, name: white vinegar, quantity: 5, unit: ml }
       - { id: grain-mustard, ingredient: wholegrain-mustard, name: wholegrain mustard, quantity: 15, unit: g, spoon: "1 tablespoon" }
       - { id: dijon, ingredient: dijon-mustard, name: Dijon mustard, quantity: 15, unit: g, note: At the end, optional: true, spoon: "1 tablespoon" }
-      - { id: vinegar, ingredient: white-vinegar, name: white vinegar, quantity: 5, unit: ml }
 steps:
   - { id: roux, title: Make the roux, duration: 2 min, text: "Melt the butter in a pan, reduce the heat and stir in the flour to make a paste; cook for 2 minutes. Turn off the heat and let it cool completely (the fridge helps)." }
   - { id: infuse, title: Infuse the milk, text: "Halve the shallot and push a clove into each half. Put the milk in a pan with the shallot, thyme, bay leaf, salt and pepper and bring to a simmer over medium heat. Take off the heat and strain half the milk into the pan with the roux." }

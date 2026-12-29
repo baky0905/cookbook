@@ -6,9 +6,9 @@ tags: [middle-eastern, legumes, yeast-dough, overnight, food-processor, vegetari
 status: needs-review
 yield: { label: 6 pitas, amount: 6, unit: pitas, scalable: false }
 cover: { src: hummus-and-pita/cover.webp, alt: "A plate of hummus with olive oil, parsley and a sprinkle of spice", caption: "An example of the dish, not from this recipe", credit: "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Lebanese_Hummus.jpg" }
-time: { rest: 4–24 h cold ferment }
+time: { prep: "35 min", cook: "40–45 min", total: "5 h 15 min–25 h 20 min", rest: "4–24 h chilled", note: "Allow 3–4 min per pita. Roll the next one while the first bakes." }
 groups:
-  - name: Pita
+  - name: Pita dough
     items:
       - { id: water, ingredient: water, name: water, quantity: 280, unit: g, prep: Heated to 40 °C }
       - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 50, unit: g }
@@ -16,11 +16,13 @@ groups:
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 15, unit: g }
       - { id: flour, ingredient: bread-flour, name: bread flour, quantity: 450, unit: g, note: Plus extra for rolling }
       - { id: salt, ingredient: salt, name: salt, quantity: 10, unit: g }
-  - name: Hummus
+  - name: To soften the chickpeas
     items:
       - { id: chickpeas, ingredient: cooked-chickpeas, name: cooked chickpeas (drained weight), quantity: 600, unit: g }
       - { id: cooking-water, ingredient: water, name: water, quantity: 500, unit: g }
       - { id: soda, ingredient: baking-soda, name: baking soda, quantity: 4, unit: g }
+  - name: To blend into the hummus
+    items:
       - { id: tahini, ingredient: tahini, name: tahini, quantity: 150, unit: g }
       - { id: hummus-salt, ingredient: salt, name: salt, quantity: 10, unit: g }
       - { id: lemon, ingredient: lemon-juice, name: lemon juice, quantity: 30, unit: g }
@@ -28,6 +30,8 @@ groups:
       - { id: hummus-oil, ingredient: olive-oil, name: extra virgin olive oil, quantity: 25, unit: g, note: Plus extra to serve }
       - { id: ice, ingredient: ice, name: ice cubes, quantity: 50, unit: g }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 1.5, unit: g, note: "Optional: the smallest clove you can find", optional: true }
+  - name: To serve
+    items:
       - { id: sumac, ingredient: sumac, name: sumac and flaky salt, note: To serve, optional: true }
 steps:
   - { id: start-yeast, title: Start the yeast, duration: 10 min, text: "Heat the {{water}} to 40 °C, measured with a thermometer. Stir in the {{yeast}} and {{sugar}} and leave until foamy. No foam means the yeast is dead: start again with fresh yeast." }

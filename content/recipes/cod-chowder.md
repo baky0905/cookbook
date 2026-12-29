@@ -5,23 +5,27 @@ category: Soups & stews
 tags: [american, fish, potato, quick, weeknight]
 status: needs-review
 yield: { label: about 6 portions, amount: 6, unit: portions, scalable: true }
-time: { total: about 35 min, active: 15 min, cook: 20–25 min }
+time: { prep: "20 min", cook: "35–40 min", total: "55 min–1 h", note: "Allow another 30–35 min if making the optional crackers separately." }
 groups:
-  - name: Chowder
+  - name: Aromatics
     items:
       - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 25, unit: ml }
       - { id: onion, ingredient: onion, name: large onion, quantity: 275, unit: g, prep: Small–medium dice }
       - { id: fennel, ingredient: fennel, name: fennel, quantity: 150, unit: g, prep: Small dice, note: 1 medium bulb }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 5, unit: clove, prep: Minced }
-      - { id: potatoes, ingredient: potato, name: firm potatoes, quantity: 700, unit: g, prep: Medium dice, note: "Folva or Asterix; the original uses Yukon Gold" }
+      - { id: salt, ingredient: salt, name: salt, note: "A pinch at each stage, more to taste at the end" }
+  - name: Chowder base
+    items:
       - { id: stock, ingredient: chicken-stock, name: chicken stock, quantity: 900, unit: ml, note: Or vegetable stock }
       - { id: cream, ingredient: heavy-cream, name: cream, quantity: 125, unit: ml }
+      - { id: potatoes, ingredient: potato, name: firm potatoes, quantity: 700, unit: g, prep: Medium dice, note: "Folva or Asterix; the original uses Yukon Gold" }
       - { id: corn, ingredient: sweetcorn, name: sweetcorn, quantity: 200, unit: g, note: "Frozen, or canned and drained" }
       - { id: fish-stock, ingredient: fish-stock, name: fish stock, quantity: 240, unit: ml, note: "Replaces the bottled clam juice in the original, which isn't sold here" }
-      - { id: cod, ingredient: cod, name: "cod fillet, skinless and boneless", quantity: 325, unit: g, prep: Medium–large dice }
       - { id: water, ingredient: water, name: water, quantity: 200, unit: ml, optional: true, note: To thin }
+  - name: Seafood
+    items:
+      - { id: cod, ingredient: cod, name: "cod fillet, skinless and boneless", quantity: 325, unit: g, prep: Medium–large dice }
       - { id: oysters, ingredient: smoked-oysters, name: smoked oysters, quantity: 100, unit: g, prep: Rinsed and chopped, optional: true, note: "The original's secret ingredient; hard to find here, so leave them out" }
-      - { id: salt, ingredient: salt, name: salt, note: "A pinch at each stage, more to taste at the end" }
   - name: To serve
     items:
       - { id: chives, ingredient: chives, name: chives, prep: Minced }

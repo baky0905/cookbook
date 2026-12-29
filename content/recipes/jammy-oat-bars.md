@@ -6,7 +6,7 @@ tags: [american, oven-baked, make-ahead]
 status: reviewed
 yield: { label: 12 bars, amount: 12, unit: bars, scalable: false }
 cover: { src: jammy-oat-bars/cover.webp, alt: Stacked oat bars with a blueberry jam layer and crumbly oat topping, credit: Preppy Kitchen (video still), source: "https://www.youtube.com/watch?v=0ncd10YZeEs" }
-time: { total: about 3 h 30 min, active: 15 min, cook: 65 min, rest: "cool completely, then 2 h chilling" }
+time: { prep: "15 min", cook: "1 h 5 min", total: "4 h 5–20 min", rest: "45–60 min cooling and 2 h chilling" }
 groups:
   - name: Pan
     items:

@@ -7,7 +7,7 @@ aliases: [foccacia]
 status: needs-review
 yield: { label: One 28 × 33 cm pan, scalable: false }
 cover: { src: focaccia/cover.webp, alt: "A dimpled focaccia with rosemary and flaky salt", caption: "An example of the dish, not from this recipe", credit: "Parkerman & Christie from San Diego, USA · CC BY 2.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Rosemary_Focaccia.jpg" }
-time: { rest: "about 12 h in the fridge, plus 3–4 h", cook: 15–20 min }
+time: { prep: "30 min", cook: "15–20 min", total: "16–16½ h", rest: "1–1½ h for folds, 12 h chilled, then 2 h rising", note: "Start the night before. Have the garlic confit ready." }
 groups:
   - name: Dough
     items:

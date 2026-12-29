@@ -7,12 +7,14 @@ tags: [austrian, croatian, vegetarian, quick]
 status: reviewed
 yield: { label: "2 portions (28 cm pan)", amount: 2, unit: portions, scalable: false }
 cover: { src: kaiserschmarrn/cover.webp, alt: "Torn caramelised pancake pieces dusted with icing sugar, with stewed plums", caption: "An example of the dish, not from this recipe", credit: "Geolina163 · CC BY-SA 4.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Hofzuckerb%C3%A4cker_Demel_Kaiserschmarrn_2.jpg" }
-time: { total: about 25 min, rest: soak the raisins in rum beforehand }
+time: { prep: "10 min", cook: "10 min", total: "35–50 min", rest: "15–30 min soaking", note: "Allow longer if the raisins are still firm." }
 groups:
-  - name: Batter
+  - name: To soak
     items:
       - { id: raisins, ingredient: raisins, name: raisins, quantity: 18, unit: g }
       - { id: rum, ingredient: rum, name: rum, quantity: 30, unit: ml, note: For soaking the raisins }
+  - name: Batter
+    items:
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 80, unit: g }
       - { id: salt, ingredient: salt, name: salt, quantity: 1, unit: pinch, scalable: false }
       - { id: sugar, ingredient: sugar, name: granulated sugar, quantity: 12, unit: g, spoon: "1 tablespoon" }

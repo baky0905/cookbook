@@ -7,7 +7,7 @@ tags: [french, vegetarian, pan-fried]
 status: reviewed
 yield: { label: about 15 crêpes, amount: 15, unit: crêpes, scalable: false }
 cover: { src: palacinke/cover.webp, alt: "A tall stack of thin pancakes", caption: "An example of crêpes, not from this recipe", credit: "David Monniaux · CC BY-SA 3.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg" }
-time: { total: about 1 h 35 min, active: 35 min, rest: 1 h }
+time: { prep: "10 min", cook: "25 min", total: "1 h 35 min", rest: "1 h" }
 groups:
   - name: Batter
     items:

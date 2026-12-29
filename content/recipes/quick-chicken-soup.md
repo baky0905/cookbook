@@ -5,19 +5,25 @@ category: Soups & stews
 tags: [american, chicken, one-pot, quick, weeknight]
 status: needs-review
 yield: { label: 6 portions, amount: 6, unit: portions, scalable: true }
-time: { total: about 35 min, active: 20 min, cook: 20 min }
+time: { prep: "15 min", cook: "20–25 min", total: "35–40 min", note: "Start with cooked chicken." }
 groups:
-  - name: Soup
+  - name: Vegetables to soften
     items:
       - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 30, unit: ml }
       - { id: onion, ingredient: onion, name: onions, quantity: 300, unit: g, prep: Finely diced, note: About 2 }
       - { id: carrots, ingredient: carrot, name: carrots, quantity: 200, unit: g, prep: Finely diced, note: About 2 }
       - { id: celery, ingredient: celery, name: celery, quantity: 100, unit: g, prep: Finely diced, note: About 2 sticks }
+  - name: Seasoning
+    items:
       - { id: garlic-powder, ingredient: garlic-powder, name: garlic powder, quantity: 3, unit: g, spoon: 1 teaspoon }
       - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 2, unit: g, spoon: 1 teaspoon }
       - { id: oregano, ingredient: dried-oregano, name: dried oregano, quantity: 1, max: 2, unit: g, spoon: ½–1 teaspoon }
+  - name: Broth and pasta
+    items:
       - { id: stock, ingredient: chicken-stock, name: chicken stock, quantity: 1.8, unit: l, note: "The original also adds 75 g chicken bouillon paste; a good stock doesn't need it" }
       - { id: orzo, ingredient: orzo, name: orzo, quantity: 150, unit: g, note: Sold as risoni }
+  - name: To add near the end
+    items:
       - { id: greens, ingredient: spinach, name: spinach, quantity: 150, unit: g, prep: Roughly chopped, note: "The original uses Swiss chard; kale also works" }
       - { id: chicken, ingredient: cooked-chicken, name: cooked chicken, quantity: 450, unit: g, prep: Chopped, note: "From a grillet kylling, or see the notes for baked thighs" }
       - { id: turmeric, ingredient: turmeric, name: turmeric, quantity: 2, max: 3, unit: g, spoon: 1 teaspoon }

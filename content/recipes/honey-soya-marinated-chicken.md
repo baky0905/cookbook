@@ -6,23 +6,31 @@ tags: [chicken, potato, quick, weeknight, meal-kit]
 status: needs-review
 yield: { label: 4 portions, amount: 4, unit: portions, scalable: true }
 cover: { src: honey-soya-marinated-chicken/cover.webp, alt: "Sliced soy-glazed chicken on a plate with spring onion", caption: "An example of the dish, not from this recipe", credit: "Flickr.com user 'Blue Lotus' · CC BY 2.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Chicken_teriyaki.jpg" }
-time: { total: 35 min }
+time: { prep: "15 min", cook: "20–25 min", total: "35–40 min", rest: "15 min marinating during baking", note: "Prepare the chicken and salad while the fries bake." }
 groups:
-  - name: Ingredients
+  - name: Oven fries
+    items:
+      - { id: potatoes, ingredient: potato, name: potatoes, quantity: 1, unit: kg }
+  - name: Oil and seasoning for the meal
+    items:
+      - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 30, unit: ml, note: "For the marinade, plus a splash for the fries, frying and salad" }
+      - { id: salt, ingredient: salt, name: salt, note: To taste }
+      - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste }
+  - name: Chicken and marinade
     items:
       - { id: chicken, ingredient: chicken-thigh, name: chicken thigh fillets, quantity: 600, unit: g, prep: Cut into strips }
-      - { id: potatoes, ingredient: potato, name: potatoes, quantity: 1, unit: kg }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 2, unit: clove }
       - { id: soy, ingredient: soy-sauce, name: soy sauce, quantity: 50, unit: ml }
       - { id: honey, ingredient: honey, name: honey, quantity: 50, unit: g }
       - { id: sesame, ingredient: sesame-seeds, name: sesame seeds, quantity: 20, unit: g }
-      - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 30, unit: ml, note: "For the marinade, plus a splash for the fries, frying and salad" }
+  - name: Salad
+    items:
       - { id: salad, ingredient: salad-leaves, name: salad mix, quantity: 120, unit: g }
       - { id: tomatoes, ingredient: tomato, name: tomatoes, quantity: 4, unit: piece }
       - { id: peanuts, ingredient: peanuts, name: peanuts, quantity: 40, unit: g }
+  - name: To serve
+    items:
       - { id: aioli, ingredient: aioli, name: aioli, quantity: 80, unit: g }
-      - { id: salt, ingredient: salt, name: salt, note: To taste }
-      - { id: pepper, ingredient: black-pepper, name: black pepper, note: To taste }
 steps:
   - { id: fries, title: Bake the fries, duration: 20–25 min, text: "Heat the oven to 240 °C (220 °C fan). Cut the unpeeled potatoes into 1 cm fries and spread them on a tray lined with baking paper. Drizzle with olive oil, season with salt and pepper, mix and bake until golden." }
   - { id: marinade, title: Marinate the chicken, duration: about 15 min, text: "Press or finely chop the garlic. Mix it with the soy sauce, honey, sesame seeds and 30 ml olive oil, then mix the chicken into the marinade and leave it while the fries bake, about 15 minutes." }

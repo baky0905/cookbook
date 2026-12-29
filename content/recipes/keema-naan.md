@@ -6,12 +6,15 @@ tags: [indian, lamb, yeast-dough]
 status: needs-review
 yield: { label: Yield not recorded, scalable: false }
 cover: { src: keema-naan/cover.webp, alt: "Spiced minced meat in a bowl with naan bread in a basket", caption: "An example of the dish, not from this recipe", credit: "Kyu3a · CC BY-SA 4.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Keema_Curry_and_Naan_in_Aichi_Halal_Bazaar.jpg" }
+time: { prep: "40–50 min", cook: "30–40 min", total: "2–3 h", rest: "50–90 min for yeast and rising", note: "Rough estimate for a batch of stuffed naan. The saved method ends after starting the yeast." }
 groups:
-  - name: Naan
+  - name: Yeast starter
     items:
       - { id: yeast, ingredient: active-dry-yeast, name: active dry yeast, quantity: 7, unit: g }
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 4, unit: g, spoon: "1 teaspoon" }
       - { id: water, ingredient: water, name: water, quantity: 120, unit: ml, prep: Heated to 40 °C }
+  - name: Naan dough
+    items:
       - { id: egg, ingredient: egg, name: egg, quantity: 1, unit: piece }
       - { id: oil, ingredient: avocado-oil, name: avocado oil, quantity: 60, unit: ml }
       - { id: yoghurt, ingredient: plain-yoghurt, name: plain yoghurt, quantity: 60, unit: ml }
@@ -25,7 +28,7 @@ groups:
       - { id: chili, ingredient: chilli-powder, name: chilli powder, quantity: 4, unit: g, spoon: "1½ teaspoons" }
       - { id: garam, ingredient: garam-masala, name: garam masala, quantity: 3, unit: g, spoon: "1½ teaspoons" }
       - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 3, unit: g, spoon: "1½ teaspoons" }
-  - name: Lamb mix
+  - name: Lamb filling
     items:
       - { id: lamb, ingredient: minced-lamb, name: minced lamb, quantity: 500, unit: g }
       - { id: onion, ingredient: onion, name: large onion, quantity: 0.5, unit: piece, prep: Diced }

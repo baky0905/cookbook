@@ -5,7 +5,7 @@ category: Mains
 tags: [beef, rice, weeknight]
 status: cooked
 yield: { label: about 5 portions, amount: 5, unit: portions, scalable: true }
-time: { total: about 30 min }
+time: { prep: "15 min", cook: "25–35 min", total: "30–40 min", note: "Start the rice first. Cook the meat and make the salad during the rice cycle." }
 cover: { src: ground-meat-bowl/cover.webp, alt: "A bowl of yellow rice, browned minced meat, cucumber-tomato salad, feta and a dollop of yoghurt", credit: Ethan Chlebowski (video still), source: "https://www.youtube.com/watch?v=M3tYTsY4A84" }
 groups:
   - name: Yellow rice

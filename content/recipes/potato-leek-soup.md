@@ -8,13 +8,16 @@ tags: [potato, fish, quick]
 status: cooked
 yield: { label: 2 portions, amount: 2, unit: portions, scalable: true }
 cover: { src: potato-leek-soup/cover.webp, alt: "Pale blended potato and leek soup with a smoked salmon rose in the centre and scattered chives", caption: "Photo from the book, a temporary reference until we cook it", credit: "Bent Stiansen, Alene hjemme" }
+time: { prep: "10 min", cook: "20 min", total: "30 min" }
 groups:
-  - name: Soup
+  - name: Vegetable base
     items:
       - { id: potatoes, ingredient: potato, name: almond potatoes, quantity: 200, unit: g, prep: Peeled and thinly sliced, note: "Mandelpoteter in the book. The soup is blended, so any potato works: floury ones like Kerr's Pink make it a little thicker and soften faster" }
       - { id: leek, ingredient: leek, name: "leek, white part only", quantity: 150, unit: g, prep: Cleaned and sliced }
       - { id: onion, ingredient: onion, name: onion, quantity: 0.5, unit: piece, prep: Chopped }
       - { id: butter, ingredient: butter, name: butter, quantity: 14, unit: g, spoon: 1 tablespoon }
+  - name: Broth and seasoning
+    items:
       - { id: water, ingredient: water, name: water, quantity: 500, unit: ml }
       - { id: stock-cube, ingredient: chicken-bouillon, name: chicken stock cube, quantity: 1, unit: piece, note: "Salty with the smoked salmon. For a bigger batch, start with about two-thirds of the cubes (2 for 6 portions) and add more only after tasting" }
       - { id: salt, ingredient: salt, name: salt, note: "To taste at the end, if needed at all. The book says 6 g, but with the stock cube and the smoked salmon that was too salty" }

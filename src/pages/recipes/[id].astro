@@ -25,7 +25,7 @@ const steps = await Promise.all(r.steps.map(async step => ({
   photos: await Promise.all(step.images.map(async image => ({ ...image, ...(await picture(image.src, 440)) }))),
 })));
 const hasPhotos = steps.some(s => s.photos.length);
-const times = [['total', 'Total'], ['active', 'Active'], ['cook', 'Cook'], ['rest', 'Rest']].filter(([k]) => r.time[k]);
+
 const statusLabel = { draft: 'Draft', 'needs-review': 'Needs review', reviewed: 'Checked against source', cooked: 'Cooked & tested' }[r.status];
 const archive = r.legacyPath ? url(`archive/${r.legacyPath.replace(/\/$/, '')}.md`) : null;
 const hostname = (u: string) => new URL(u).hostname.replace(/^www\./, '');
@@ -54,6 +54,15 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
         {r.description && <p class="subtitle">{r.description}</p>}
       </div>
     </div>
+    <section class="timing" aria-label="Estimated time">
+      <dl>
+        <div><dt>Prep</dt><dd>{r.time.prep}</dd></div>
+        <div><dt>Cook</dt><dd>{r.time.cook}</dd></div>
+        <div><dt>Estimated total</dt><dd>{r.time.total}</dd></div>
+      </dl>
+      {r.time.rest && <p><strong>Rest or wait</strong> {r.time.rest}</p>}
+      {r.time.note && <p>{r.time.note}</p>}
+    </section>
     {cover && (
         <figure class="hero">
           <button class="cover" type="button" data-full={cover.full} data-caption={[r.cover!.caption || r.cover!.alt, r.cover!.credit && `Photo: ${r.cover!.credit}`].filter(Boolean).join(' · ')} aria-label={`Enlarge photo: ${r.cover!.alt}`}>
@@ -63,7 +72,7 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
         </figure>
     )}
     <div class="meta">
-      {times.map(([k, label]) => <span>{label} <strong>{r.time[k]}</strong></span>)}
+      {r.time.active && <span>Hands-on <strong>{r.time.active}</strong></span>}
       <span><strong id="yield-label">{r.yield.label}</strong></span>
       {kcal && <span title={kcal.title}><strong>{kcal.text}</strong></span>}
       <span class={`status ${r.status}`}>{statusLabel}</span>

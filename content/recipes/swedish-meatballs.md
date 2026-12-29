@@ -5,12 +5,14 @@ category: Mains
 tags: [swedish, beef, pork, potato, oven-baked, make-ahead]
 status: needs-review
 yield: { label: "6 portions (24 meatballs)", amount: 6, unit: portions, scalable: true }
-time: { total: about 1 h 15 min, active: about 35 min, cook: about 40 min }
+time: { prep: "35 min", cook: "40 min", total: "1 h 15 min", note: "Make the mash and gravy while the meatballs bake." }
 groups:
-  - name: Meatballs
+  - name: Onion to soften
     items:
       - { id: oil, ingredient: olive-oil, name: olive oil, quantity: 15, unit: ml }
       - { id: onion, ingredient: onion, name: onion, quantity: 150, unit: g, prep: Small dice }
+  - name: Meatball mixture
+    items:
       - { id: buttermilk, ingredient: buttermilk, name: buttermilk (kulturmelk), quantity: 200, unit: ml }
       - { id: egg, ingredient: egg, name: egg, quantity: 1, unit: piece }
       - { id: bread, ingredient: white-bread, name: soft white bread, quantity: 200, unit: g, prep: Cut into cubes }
@@ -21,6 +23,11 @@ groups:
       - { id: allspice, ingredient: allspice, name: ground allspice, quantity: 1, unit: g, spoon: ½ teaspoon }
       - { id: white-pepper, ingredient: white-pepper, name: ground white pepper, quantity: 3, unit: g, spoon: 1 teaspoon, note: Or black pepper }
       - { id: nutmeg, ingredient: nutmeg, name: ground nutmeg, quantity: 1, max: 2, unit: g, spoon: ½–1 teaspoon }
+  - name: Chunky mashed potatoes
+    items:
+      - { id: potatoes, ingredient: potato, name: floury potatoes, quantity: 1, unit: kg, prep: Peeled and roughly chopped, note: "Kerr's Pink or bakepotet" }
+      - { id: mash-butter, ingredient: unsalted-butter, name: unsalted butter, quantity: 60, unit: g, note: "The original uses 115 g" }
+      - { id: mash-salt, ingredient: salt, name: salt, note: To taste }
   - name: Gravy
     items:
       - { id: butter, ingredient: unsalted-butter, name: unsalted butter, quantity: 115, unit: g }
@@ -31,11 +38,6 @@ groups:
       - { id: worcestershire, ingredient: worcestershire-sauce, name: Worcestershire sauce, quantity: 25, unit: ml }
       - { id: cream, ingredient: heavy-cream, name: cream, quantity: 100, unit: ml }
       - { id: gravy-salt, ingredient: salt, name: salt, note: "To taste, only at the end: the stock is already salty" }
-  - name: Chunky mashed potatoes
-    items:
-      - { id: potatoes, ingredient: potato, name: floury potatoes, quantity: 1, unit: kg, prep: Peeled and roughly chopped, note: "Kerr's Pink or bakepotet" }
-      - { id: mash-butter, ingredient: unsalted-butter, name: unsalted butter, quantity: 60, unit: g, note: "The original uses 115 g" }
-      - { id: mash-salt, ingredient: salt, name: salt, note: To taste }
   - name: To serve
     items:
       - { id: lingonberry, ingredient: lingonberry-jam, name: lingonberry jam, quantity: 150, unit: g, note: "Replaces the homemade cranberry jelly in the original" }

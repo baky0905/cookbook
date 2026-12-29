@@ -5,7 +5,7 @@ category: Mains
 tags: [chicken, pan-fried, quick, weeknight]
 status: cooked
 yield: { label: 2 portions, amount: 2, unit: portions, scalable: true }
-time: { total: 30 min, active: 15 min, cook: 25 min }
+time: { prep: "5 min", cook: "20–25 min", total: "30–35 min", rest: "5 min" }
 groups:
   - name: Chicken
     items:

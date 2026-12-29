@@ -54,7 +54,7 @@ export const recipeSchema = z.object({
   status: z.enum(['draft', 'needs-review', 'reviewed', 'cooked']).default('draft'),
   // amount: what the original recipe makes, for scaling by portions. scalable: false warns that pan size or times may need adjusting.
   yield: z.object({ label: z.string().min(1), amount: opt(positive), unit: z.preprocess(v => v || 'portions', z.string()), scalable: z.boolean().default(false) }).strict(),
-  time: z.object({ total: opt(z.string()), active: opt(z.string()), cook: opt(z.string()), rest: opt(z.string()) }).strict().default({}),
+  time: z.object({ prep: opt(z.string()), note: opt(z.string()), total: opt(z.string()), active: opt(z.string()), cook: opt(z.string()), rest: opt(z.string()) }).strict().default({}),
   nutrition: opt(z.object({ kcalPerPortion: opt(positive), source: opt(z.string()) })),
   groups: z.array(z.object({ name: z.string(), items: z.array(ingredientSchema).min(1) }).strict()).min(1),
   steps: z.array(z.object({ id, title: z.preprocess(v => v ?? '', z.string()), text: z.string().min(1), duration: opt(z.string()), images: z.preprocess(v => v ?? [], z.array(photoSchema)) }).strict()).min(1),

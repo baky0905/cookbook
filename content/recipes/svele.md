@@ -5,16 +5,20 @@ category: Desserts & baking
 tags: [vegetarian, pan-fried]
 status: cooked
 yield: { label: 1 half batch, scalable: false }
-time: { rest: 5–10 min }
+time: { prep: "10 min", cook: "25–35 min", total: "40–55 min", rest: "5–10 min", note: "Assumes three pancakes at a time. Smaller pans need more batches." }
 groups:
-  - name: Batter
+  - name: Egg mixture
     items:
       - { id: eggs, ingredient: egg, name: eggs, quantity: 2, max: 2.5, unit: piece, note: "Beat a third egg and use half for 2½ eggs" }
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 90, unit: g }
+  - name: Dry ingredients
+    items:
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 250, unit: g }
       - { id: baking-soda, ingredient: baking-soda, name: baking soda, quantity: 2.5, unit: g }
       - { id: vanilla-sugar, ingredient: vanilla-sugar, name: vanilla sugar, quantity: 4, unit: g, note: Approximately }
       - { id: hornsalt, ingredient: ammonium-bicarbonate, name: baker's ammonia (hornsalt), quantity: 2, unit: g }
+  - name: To combine
+    items:
       - { id: kefir, ingredient: kefir, name: kefir, quantity: 500, unit: ml }
 steps:
   - { id: whisk, title: Whisk the eggs and sugar, text: "Crack the {{eggs}} into a large bowl. Add the {{sugar}} and whisk until the mixture is pale and fluffy." }

@@ -6,13 +6,13 @@ tags: [american, beef, pasta, mushrooms, make-ahead]
 status: cooked
 cover: { src: ground-beef-stroganoff/cover.webp, alt: "Creamy ground beef and mushroom stroganoff over pasta on a gray plate", caption: "Our December 9, 2026 dinner." }
 yield: { label: 5 portions, amount: 5, unit: portions, scalable: true }
-time: { total: about 1 h 15 min, active: about 30 min, cook: about 45 min }
+time: { prep: "25 min", cook: "45–50 min", total: "1 h 10–15 min", note: "Prepare the mushrooms while the beef cools. Boil the pasta while the sauce simmers." }
 groups:
   - name: Beef
     items:
       - { id: beef, ingredient: minced-beef, name: minced beef, quantity: 800, unit: g, note: "Two standard 400 g packs of kjøttdeig (about 14% fat) match the original" }
       - { id: beef-salt, ingredient: salt, name: salt, quantity: 6, unit: g, note: "The original just says to season; the stock adds more salt" }
-  - name: Sauce
+  - name: Mushroom base
     items:
       - { id: oil, ingredient: neutral-oil, name: neutral oil, quantity: 36, unit: ml }
       - { id: mushrooms, ingredient: mushrooms, name: mushrooms, quantity: 240, unit: g, prep: Sliced, note: "One 240 g pack of sjampinjong. Brown mushrooms work well." }
@@ -20,10 +20,14 @@ groups:
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 3, unit: clove, prep: Minced, note: About 15 g }
       - { id: tomato-paste, ingredient: tomato-paste, name: tomato paste, quantity: 20, unit: g }
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 40, unit: g }
+  - name: To deglaze and simmer
+    items:
       - { id: wine, ingredient: white-wine, name: dry white wine, quantity: 140, unit: ml, optional: true, note: "Or more stock with a few drops of white wine vinegar" }
       - { id: worcestershire, ingredient: worcestershire-sauce, name: Worcestershire sauce, quantity: 32, unit: ml }
       - { id: stock, ingredient: beef-stock, name: rich beef stock, quantity: 400, unit: ml, note: "The original uses 500 ml water with 50 g beef bouillon paste and 21 g gelatin" }
       - { id: gelatin, ingredient: gelatin-powder, name: powdered gelatin, quantity: 12, unit: g }
+  - name: Cream sauce
+    items:
       - { id: cream, ingredient: heavy-cream, name: cream, quantity: 180, unit: ml }
       - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 60, unit: g, note: "Seterrømme splits less than lettrømme" }
       - { id: dijon, ingredient: dijon-mustard, name: Dijon mustard, quantity: 24, unit: g }
@@ -33,7 +37,7 @@ groups:
       - { id: noodles, ingredient: dried-pasta, name: dried pasta, quantity: 275, unit: g, note: "Use any shape, such as penne or fusilli. This is the total for the batch. Cook only what you need for each meal." }
       - { id: noodle-oil, ingredient: olive-oil, name: olive oil, quantity: 12, unit: ml }
       - { id: noodle-salt, ingredient: salt, name: salt, note: For the pasta water }
-  - name: To serve
+  - name: Fresh herbs
     items:
       - { id: dill, ingredient: dill, name: fresh dill, prep: Chopped, optional: true }
       - { id: chives, ingredient: chives, name: fresh chives, prep: Chopped, optional: true }

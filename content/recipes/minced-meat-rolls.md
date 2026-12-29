@@ -7,7 +7,7 @@ aliases: [minced-meat-roles]
 status: needs-review
 yield: { label: 4–6 portions, scalable: false }
 cover: { src: minced-meat-rolls/cover.webp, alt: "Slices of pastry rolled around a minced meat filling", caption: "An example of the dish, not from this recipe", credit: "Geolina163 · CC BY-SA 4.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Heuriger_Zum_Renner_Rindsuppe_Fleischstrudel.jpg" }
-time: { total: 45 min }
+time: { prep: "20 min", cook: "25 min", total: "50 min", rest: "15 min", note: "Mix the filling while the dough rests." }
 groups:
   - name: Dough
     items:
@@ -25,6 +25,8 @@ groups:
       - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: 3, unit: g }
       - { id: egg, ingredient: egg, name: egg, quantity: 1, unit: piece }
       - { id: parsley, ingredient: parsley, name: fresh parsley, quantity: 20, unit: g, prep: Chopped }
+  - name: For the pan
+    items:
       - { id: water, ingredient: water, name: water, quantity: 50, unit: ml }
 steps:
   - { id: dough, title: Make the dough, duration: 15 min rest, text: "Mix the dough ingredients by hand. Cover with foil and rest for 15 minutes. Dust with a little flour so it doesn't stick, then roll it out as shown in the video." }

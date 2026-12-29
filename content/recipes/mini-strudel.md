@@ -7,7 +7,7 @@ aliases: [mini-strudle]
 status: needs-review
 yield: { label: About 60 mini strudels, amount: 60, unit: mini strudels, scalable: false }
 cover: { src: mini-strudel/cover.webp, alt: "A lattice-topped fruit strudel dusted with icing sugar", caption: "An example of the dish, not from this recipe", credit: "Ximeg · CC BY-SA 3.0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Apfelstrudel_close-up.JPG" }
-time: { cook: 15–18 min }
+time: { prep: "45 min", cook: "30–36 min", total: "1 h 35–40 min", rest: "20 min cooling", note: "Assumes two trays baked in turn. Allow 15–18 min per additional tray." }
 groups:
   - name: Pastry
     items:
@@ -16,9 +16,11 @@ groups:
       - { id: vanilla, ingredient: vanilla, name: ground vanilla or vanilla extract, quantity: 1, unit: pinch }
       - { id: flour, ingredient: cake-flour, name: cake flour, quantity: 550, unit: g, note: Plus a little for rolling }
       - { id: baking-powder, ingredient: baking-powder, name: baking powder, quantity: 8, unit: g, note: 1 sachet }
-  - name: Filling and topping
+  - name: Filling
     items:
       - { id: jam, ingredient: plum-jam, name: plum jam, quantity: 250, max: 300, unit: g }
+  - name: To dust after cooling
+    items:
       - { id: icing-sugar, ingredient: icing-sugar, name: icing sugar, note: For dusting }
 steps:
   - { id: cream, title: Cream the butter, text: "Beat the butter with the vanilla until creamy, then add the sour cream a little at a time." }

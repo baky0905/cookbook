@@ -7,7 +7,7 @@ tags: [croatian, cheese, yeast-dough, oven-baked, make-ahead, vegetarian]
 status: reviewed
 yield: { label: 32 rolls (8 portions), amount: 32, unit: rolls, scalable: false }
 cover: { src: kiflice/cover.webp, alt: "Two rows of golden crescent rolls on a cooling rack, one topped with sesame and one with caraway seeds" }
-time: { total: about 2 h 30 min, active: 30 min, rest: 1 h 20 min, cook: 18 min per tray }
+time: { prep: "45 min", cook: "36 min", total: "2 h 40 min–3 h", rest: "10 min for yeast, 65–80 min proofing and 15 min cooling", note: "Bake two trays in turn. Let the second tray proof while the first bakes." }
 groups:
   - name: To start the yeast
     items:

@@ -7,13 +7,15 @@ tags: [croatian, yeast-dough, oven-baked, vegetarian]
 status: reviewed
 yield: { label: 10 sticks (5 portions), amount: 10, unit: sticks, scalable: false }
 cover: { src: slanci/cover.webp, alt: "A pile of soft, pale breadsticks", caption: "An example of the dish, not from this recipe", credit: "SarKaLay · CC0 · Wikimedia Commons", source: "https://commons.wikimedia.org/wiki/File:Grissini_Sticks.jpg" }
-time: { total: about 2 h 5 min, active: 30 min, rest: 1 h 15 min, cook: 21 min }
+time: { prep: "35 min", cook: "21 min", total: "2 h 20 min", rest: "10 min for yeast and 1 h 15 min rising", note: "Mix the salt topping during the last rise." }
 groups:
-  - name: Dough
+  - name: Yeast starter
     items:
       - { id: milk, ingredient: milk, name: milk, quantity: 320, unit: ml, prep: Heated to 40 °C }
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 5, unit: g }
       - { id: yeast, ingredient: active-dry-yeast, name: dry yeast, quantity: 10, unit: g }
+  - name: Dough
+    items:
       - { id: flour, ingredient: bread-flour, name: bread (strong) flour, quantity: 650, unit: g }
       - { id: salt, ingredient: salt, name: salt, quantity: 10, unit: g }
       - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 100, unit: ml, note: Or Greek yoghurt }

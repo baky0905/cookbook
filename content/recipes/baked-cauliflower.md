@@ -11,8 +11,7 @@ yield:
   amount: 4
   unit: portions
   scalable: false
-time:
-  cook: 7–8 min boiling + 30 min baking
+time: { prep: "15 min", cook: "45 min", total: "1 h" }
 cover:
   src: baked-cauliflower/cover.webp
   alt: Golden baked cauliflower in a round glass baking dish on a stovetop.
@@ -22,12 +21,14 @@ groups:
     items:
       - { id: cauliflower, ingredient: cauliflower, name: cauliflower, quantity: 400, unit: g, prep: "divided into thumb-sized florets and washed", note: "The book describes this as one medium head; use the stated mass for shopping and scaling." }
       - { id: salt, ingredient: salt, name: salt, quantity: null, note: "To taste, for the cooking water and egg mixture", scalable: false }
-  - name: Topping and baking dish
+  - name: Egg mixture
     items:
-      - { id: cheddar, ingredient: cheddar, name: cheddar or another hard cheese, quantity: 50, unit: g, prep: grated, note: Use vegetarian cheese if needed. }
       - { id: eggs, ingredient: egg, name: eggs, quantity: 2, unit: piece }
       - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 200, unit: ml, note: Crème fraîche is an alternative. }
+  - name: For the baking dish
+    items:
       - { id: butter, ingredient: butter, name: butter, quantity: null, prep: softened, note: Enough to grease the baking dish. }
+      - { id: cheddar, ingredient: cheddar, name: cheddar or another hard cheese, quantity: 50, unit: g, prep: grated, note: Use vegetarian cheese if needed. }
       - { id: pepper, ingredient: black-pepper, name: black pepper, quantity: null, note: "To taste, for the top of the bake.", scalable: false }
 steps:
   - id: cook-cauliflower

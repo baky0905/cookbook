@@ -5,7 +5,7 @@ category: Breads & doughs
 tags: [italian, cheese, yeast-dough, overnight, oven-baked, vegetarian]
 status: reviewed
 yield: { label: 2 pizzas, amount: 2, unit: pizzas, scalable: false }
-time: { rest: "45 min, 6–24 h in the fridge, then 90 min", cook: 7–8 min per pizza }
+time: { prep: "40 min", cook: "30 min", total: "9 h 10 min–27 h 10 min", rest: "45 min rising, 6–24 h chilled, then 90 min proofing", note: "Make the sauce during the final proof. Bake the two pizzas in turn." }
 cover: { src: hand-stretched-pizza/cover.webp, alt: A round margherita-style pizza with fresh mozzarella and basil on a wire rack, credit: Brian Lagerstrom (video still), source: "https://www.youtube.com/watch?v=QZksuLWRYOY" }
 groups:
   - name: Dough
@@ -16,7 +16,7 @@ groups:
       - { id: sugar, ingredient: sugar, name: sugar, quantity: 7, unit: g }
       - { id: flour, ingredient: plain-flour, name: plain flour, quantity: 375, unit: g, note: "All-purpose, about 11.7% protein" }
       - { id: salt, ingredient: salt, name: salt, quantity: 9, unit: g }
-  - name: Sauce
+  - name: Tomato sauce
     items:
       - { id: tomatoes, ingredient: crushed-tomatoes, name: canned crushed tomatoes, quantity: 800, unit: g, note: Blend half and stir in the other half }
       - { id: paste, ingredient: tomato-paste, name: tomato paste, quantity: 25, unit: g }
@@ -26,10 +26,12 @@ groups:
       - { id: sauce-basil, ingredient: dried-basil, name: dried basil, quantity: 0.25, unit: g, spoon: "¼ teaspoon" }
       - { id: sauce-oil, ingredient: olive-oil, name: olive oil, quantity: 10, unit: g }
       - { id: garlic, ingredient: garlic, name: garlic, quantity: 1, unit: clove, prep: Minced }
-  - name: Shaping and topping
+  - name: For shaping and sliding
     items:
       - { id: dust-flour, ingredient: plain-flour, name: flour, note: For dusting }
       - { id: semolina, ingredient: semolina, name: semolina, note: For the peel }
+  - name: Toppings
+    items:
       - { id: mozzarella, ingredient: mozzarella, name: full-fat mozzarella, prep: Shredded }
       - { id: basil, ingredient: basil, name: fresh basil leaves }
       - { id: fresh-mozzarella, ingredient: fresh-mozzarella, name: whole-milk fresh mozzarella, prep: Torn }

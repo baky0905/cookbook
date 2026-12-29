@@ -68,7 +68,10 @@ export function GET() {
           { name: 'body', label: 'Personal notes', widget: 'markdown', ...opt },
           { name: 'yield', label: 'Yield', widget: 'object', fields: [str('label', 'Label', { hint: 'e.g. 4 portions' }), num('amount', 'Exact amount (for scaling by portions)'),
             str('unit', 'Unit', { ...opt, hint: 'portions, loaves…' }), bool('scalable', 'Scales without adjusting pans or times', false)] },
-          { name: 'time', label: 'Time', widget: 'object', ...opt, collapsed: true, fields: [str('total', 'Total', opt), str('active', 'Active', opt), str('cook', 'Cook', opt), str('rest', 'Rest', opt)] },
+          { name: 'time', label: 'Estimated time', widget: 'object', fields: [
+            str('prep', 'Prep'), str('cook', 'Cook (0 min for no-cook recipes)'), str('total', 'Total including waits, counting overlapping steps once'),
+            str('rest', 'Rest, rise or chill', opt), str('note', 'Timing note', opt), str('active', 'Hands-on time including cooking', opt),
+          ] },
           { name: 'nutrition', label: 'Calories', widget: 'object', ...opt, collapsed: true, fields: [num('kcalPerPortion', 'kcal per portion'), str('source', 'Source', opt)] },
           { name: 'groups', label: 'Ingredients', widget: 'list', summary: '{{fields.name}}', fields: [
             str('name', 'Group', { default: 'Ingredients' }),
