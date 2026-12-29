@@ -16,15 +16,15 @@ groups:
       - { id: water, ingredient: water, name: water, quantity: 375, unit: ml, prep: Heated to 40 °C }
   - name: Shaping
     items:
-      - { id: dusting, ingredient: plain-flour, name: flour, quantity: 12, unit: g, note: "For dusting: 8 g under, 4 g on top" }
+      - { id: dusting, ingredient: plain-flour, name: flour, quantity: 12, unit: g, note: "For dusting: two-thirds under, one-third on top" }
 steps:
   - { id: start-yeast, title: Start the yeast, duration: 10 min, text: "Heat the {{water}} to 40 °C, measured with a thermometer. Stir in the {{yeast}} and leave until bubbles appear (without sugar the foam is light). No foam means the yeast is dead: start again with fresh yeast." }
-  - { id: mix, title: Mix the dough, text: "Mix the flour and salt in a large bowl. Add the yeast water and stir with the handle of a wooden spoon until all the flour is incorporated. The dough should be wet and sloppy: not kneadable, but not runny like cake batter. Adjust with a little water or flour if needed (video at 17 seconds)." }
+  - { id: mix, uses: [flour, salt], title: Mix the dough, text: "Mix the flour and salt in a large bowl. Add the yeast water and stir with the handle of a wooden spoon until all the flour is incorporated. The dough should be wet and sloppy: not kneadable, but not runny like cake batter. Adjust with a little water or flour if needed (video at 17 seconds)." }
   - { id: rise, title: Rise, duration: 2–3 h, text: "Cover and leave on the counter until doubled, wobbly like jelly and bubbly on top (video at 24 seconds). If it isn't rising after 1 hour, move it to the oven at 30 °C (use the proof setting or the oven light, and check with the thermometer)." }
   - { id: chill, title: Refrigerate (optional), text: "For more flavour, refrigerate the dough for up to 3 days at this stage, or bake straight away." }
   - { id: warm, title: Take the chill off (if refrigerated), duration: 45–60 min, text: Leave refrigerated dough on the counter while the oven preheats; cold dough doesn't rise as well. }
   - { id: preheat, title: Preheat, duration: 30 min, text: "Put a Dutch oven of 26 cm or larger, with its lid, in the oven and preheat to 230 °C (220 °C fan). No Dutch oven? See the notes." }
-  - { id: shape, title: Shape, text: "Dust the work surface with 8 g flour, scrape the dough out and dust the top with 4 g flour. With a dough scraper, fold the sides inwards (about 6 folds) into a roughly round shape; this is about deflating the bubbles, not neatness." }
+  - { id: shape, uses: [dusting], title: Shape, text: "Use two-thirds of the dusting flour on the work surface. Scrape the dough out and dust the top with the rest. With a dough scraper, fold the sides inwards (about 6 folds) into a roughly round shape; this is about deflating the bubbles, not neatness." }
   - { id: paper, title: Transfer to paper, text: "Slide a large sheet of baking paper (not wax paper) next to the dough and flip the dough onto it, seam side down. Push it into the middle and reshape roughly; lopsided means more crunchy ridges." }
   - { id: bake, title: Bake, duration: 42 min, text: "Take the hot Dutch oven out, lower the dough in using the paper and put the lid on. Bake 30 minutes covered, then about 12 minutes uncovered, until deep golden and crisp." }
   - { id: cool, title: Cool, duration: 10 min, text: Cool on a rack before slicing. }

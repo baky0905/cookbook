@@ -29,13 +29,13 @@ groups:
     items:
       - { id: cream, ingredient: cooking-cream, name: cooking cream, quantity: 200, unit: ml, optional: true }
 steps:
-  - { id: marinate, title: Marinate the chicken, duration: 30 min, text: "Mix the salt, pepper, Vegeta, paprika, oil and any extra spices in a bowl. Rub the marinade well into each drumstick. Cover and refrigerate for at least 30 minutes (or use straight away if you're in a hurry)." }
-  - { id: dish, title: Prepare the rice, text: "Heat the oven to 200 °C (top and bottom heat). Rinse and drain the rice and put it in a medium ovenproof dish of about 33 × 23 cm (double everything for a large oven tray)." }
-  - { id: vegetables, title: Add the vegetables, text: "Peel the onion and potatoes. Cut the potatoes into cubes and the onion into small cubes, and chop the garlic finely. Add them with the frozen vegetables to the rice." }
-  - { id: bake, title: Bake the rice, duration: about 20 min, text: "Add the water, season a little more and mix. Bake until the water has reduced by half." }
+  - { id: marinate, uses: [chicken, oil, salt, vegeta, paprika, pepper], title: Marinate the chicken, duration: 30 min, text: "Mix the salt, pepper, Vegeta, paprika, oil and any extra spices in a bowl. Rub the marinade well into each drumstick. Cover and refrigerate for at least 30 minutes (or use straight away if you're in a hurry)." }
+  - { id: dish, uses: [rice], title: Prepare the rice, text: "Heat the oven to 200 °C (top and bottom heat). Rinse and drain the rice and put it in a medium ovenproof dish of about 33 × 23 cm (double everything for a large oven tray)." }
+  - { id: vegetables, uses: [onion, potatoes, garlic, vegetables], title: Add the vegetables, text: "Peel the onion and potatoes. Cut the potatoes into cubes and the onion into small cubes, and chop the garlic finely. Add them with the frozen vegetables to the rice." }
+  - { id: bake, uses: [water], title: Bake the rice, duration: about 20 min, text: "Add the water, season a little more and mix. Bake until the water has reduced by half." }
   - { id: brown, title: Brown the chicken, duration: 10–14 min, text: "Meanwhile, heat oil in a large pan and fry the drumsticks over medium heat for 5–7 minutes per side to colour them; they don't need to be cooked through. Arrange them on top of the rice when it has absorbed most of the water." }
   - { id: finish, title: Bake together, duration: 15–20 min, text: "Bake until all the water has evaporated. Check that the potatoes are soft and the chicken is cooked through." }
-  - { id: cream, title: Add cream (optional), duration: 5 min, text: "For extra-creamy rice, pour cream over everything and bake 5 minutes more. Serve with a green salad and white bread." }
+  - { id: cream, uses: [cream], title: Add cream (optional), duration: 5 min, text: "For extra-creamy rice, pour cream over everything and bake 5 minutes more. Serve with a green salad and white bread." }
 sources:
   - { title: Hanuma kocht, url: "https://www.hanumakocht.at/2015/02/13/saftiger-gem%C3%BCsereis-mit-gebratenen-h%C3%BChnchenschenkeln-pirjan-sa-piletinom/" }
   - { title: Saved video, url: "https://www.youtube.com/watch?v=5mGl0hCjoJY" }

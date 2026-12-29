@@ -35,12 +35,12 @@ groups:
       - { id: sumac, ingredient: sumac, name: sumac and flaky salt, note: To serve, optional: true }
 steps:
   - { id: start-yeast, title: Start the yeast, duration: 10 min, text: "Heat the {{water}} to 40 °C, measured with a thermometer. Stir in the {{yeast}} and {{sugar}} and leave until foamy. No foam means the yeast is dead: start again with fresh yeast." }
-  - { id: knead, title: Mix the pita dough, duration: about 6 min, text: "Put the yeast water and the rest of the pita ingredients in a stand mixer with the dough hook. Mix on low for 2 minutes until it comes together, then on high for about 4 minutes, without overdeveloping. It's ready when smooth and a tugged piece doesn't tear." }
+  - { id: knead, uses: [oil, flour, salt], title: Mix the pita dough, duration: about 6 min, text: "Put the yeast water and the rest of the pita ingredients in a stand mixer with the dough hook. Mix on low for 2 minutes until it comes together, then on high for about 4 minutes, without overdeveloping. It's ready when smooth and a tugged piece doesn't tear." }
   - { id: divide, title: Divide and cold-ferment, duration: 4–24 h, text: "Divide into 6 pieces of about 130 g and round each into a ball (video at 1:02). Put them on a lightly oiled tray, wrap tightly and refrigerate." }
   - { id: roll, title: Roll out, text: "On a lightly floured surface, press a ball into a 10 cm circle, then roll it to about 3 mm thick and 23 cm across, keeping everything well dusted." }
   - { id: bake, title: Bake, duration: 3–4 min each, text: "Brush off excess flour and slide the pita onto a pizza steel or stone preheated to 220 °C, flipping halfway. Roll the next one while it bakes. Keep the baked pitas covered in a towel-lined basket." }
-  - { id: chickpeas, title: Cook the chickpeas, duration: 15 min, text: "Cook the chickpeas in the water with the baking soda until soft but not falling apart. Drain off as much liquid as possible." }
-  - { id: blend, title: Blend the hummus, duration: about 4 min, text: "Process the chickpeas with the tahini, salt, lemon juice, citric acid (and garlic, if using) for 3 minutes. Stream in the olive oil with the motor running, then add ice cubes one at a time until smooth and creamy. Adjust with lemon juice, salt or oil." }
+  - { id: chickpeas, uses: [chickpeas, cooking-water, soda], title: Cook the chickpeas, duration: 15 min, text: "Cook the chickpeas in the water with the baking soda until soft but not falling apart. Drain off as much liquid as possible." }
+  - { id: blend, uses: [tahini, hummus-salt, lemon, citric, garlic, hummus-oil, ice], title: Blend the hummus, duration: about 4 min, text: "Process the chickpeas with the tahini, salt, lemon juice, citric acid (and garlic, if using) for 3 minutes. Stream in the olive oil with the motor running, then add ice cubes one at a time until smooth and creamy. Adjust with lemon juice, salt or oil." }
   - { id: serve, title: Serve, text: "Serve the hummus with olive oil, a sprinkle of sumac and flaky salt, and the warm pitas." }
 sources:
   - { title: Saved video, url: "https://www.youtube.com/watch?v=1fiFBTW6vSc" }

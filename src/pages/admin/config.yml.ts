@@ -84,7 +84,7 @@ export function GET() {
           ] },
           { name: 'steps', label: 'Method', widget: 'list', summary: '{{fields.title}}', fields: [
             str('id', 'ID', { pattern: idPattern }), str('title', 'Step title', opt), { name: 'text', label: 'Instructions', widget: 'text' },
-            str('duration', 'Duration', opt), { name: 'images', label: 'Step photos', widget: 'list', ...opt, fields: photo('x', '').fields },
+            strings('uses', 'Ingredient IDs to show with this step'), str('duration', 'Duration', opt), { name: 'images', label: 'Step photos', widget: 'list', ...opt, fields: photo('x', '').fields },
           ] },
           { name: 'sources', label: 'Sources', widget: 'list', ...opt, fields: [str('title', 'Title'), str('url', 'URL', opt), str('accessed', 'Accessed', opt), str('timestamp', 'Video timestamp', opt)] },
           strings('issues', 'Open questions'), strings('adaptations', 'Changes and conversions'),

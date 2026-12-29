@@ -57,7 +57,7 @@ export const recipeSchema = z.object({
   time: z.object({ prep: opt(z.string()), note: opt(z.string()), total: opt(z.string()), active: opt(z.string()), cook: opt(z.string()), rest: opt(z.string()) }).strict().default({}),
   nutrition: opt(z.object({ kcalPerPortion: opt(positive), source: opt(z.string()) })),
   groups: z.array(z.object({ name: z.string(), items: z.array(ingredientSchema).min(1) }).strict()).min(1),
-  steps: z.array(z.object({ id, title: z.preprocess(v => v ?? '', z.string()), text: z.string().min(1), duration: opt(z.string()), images: z.preprocess(v => v ?? [], z.array(photoSchema)) }).strict()).min(1),
+  steps: z.array(z.object({ id, uses: opt(z.array(id)), title: z.preprocess(v => v ?? '', z.string()), text: z.string().min(1), duration: opt(z.string()), images: z.preprocess(v => v ?? [], z.array(photoSchema)) }).strict()).min(1),
   cover: opt(photoSchema),
   sources: z.array(z.object({ title: z.string(), url: opt(z.string().url()), accessed: opt(z.string()), timestamp: opt(z.string()) }).strict()).default([]),
   issues: z.array(z.string()).default([]), adaptations: z.array(z.string()).default([]),
@@ -67,8 +67,11 @@ export const recipeSchema = z.object({
   for (const [kind, values] of [['ingredient', items.map(x => x.id)], ['step', r.steps.map(x => x.id)]]) {
     if (new Set(values).size !== values.length) ctx.addIssue({ code: 'custom', message: `Duplicate ${kind} ID` });
   }
-  for (const step of r.steps) for (const match of step.text.matchAll(/\{\{([a-z0-9-]+)\}\}/g)) {
-    if (!items.some(i => i.id === match[1])) ctx.addIssue({ code: 'custom', message: `Unknown ingredient reference ${match[1]}` });
+  for (const step of r.steps) {
+    const inline = [...step.text.matchAll(/\{\{([a-z0-9-]+)\}\}/g)].map(match => match[1]);
+    for (const ref of [...inline, ...(step.uses || [])]) {
+      if (!items.some(i => i.id === ref)) ctx.addIssue({ code: 'custom', message: `Unknown ingredient reference ${ref}` });
+    }
   }
 });
 

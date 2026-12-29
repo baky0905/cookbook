@@ -41,8 +41,8 @@ groups:
       - { id: parmesan, ingredient: parmesan, name: parmesan, prep: Grated, note: To taste }
 steps:
   - { id: meat, title: Roast the meat, duration: 15–20 min, text: "Heat the oven to 230 °C. Spread the {{beef}} and {{pork}} in a thin layer on a rimmed baking tray. Use two trays if needed. Roast for 15–20 minutes, until well browned and cooked through. Take the meat out and lower the oven to 150 °C." }
-  - { id: chop, title: Chop the vegetables, text: "While the meat roasts, roughly chop the onion, carrots, celery and fennel. Pulse them with the garlic in a food processor until finely chopped. Stop before they turn into a paste." }
-  - { id: pancetta, title: Brown the pancetta, text: "Heat the {{oil}} in a heavy ovenproof pot with a lid over medium heat. Add the chopped pancetta and cook until the fat renders and the edges start to brown." }
+  - { id: chop, uses: [onion, carrots, celery, fennel, garlic], title: Chop the vegetables, text: "While the meat roasts, roughly chop the onion, carrots, celery and fennel. Pulse them with the garlic in a food processor until finely chopped. Stop before they turn into a paste." }
+  - { id: pancetta, uses: [pancetta], title: Brown the pancetta, text: "Heat the {{oil}} in a heavy ovenproof pot with a lid over medium heat. Add the chopped pancetta and cook until the fat renders and the edges start to brown." }
   - { id: sweat, title: Soften the vegetables, duration: 4–5 min, text: "Stir in the chopped vegetables and garlic with {{veg-salt}}. Cook, stirring often, until the vegetables release their liquid and start to colour." }
   - { id: sauce, title: Fry the tomato paste and reduce the wine, duration: 1 min for the paste, text: "Stir in the {{paste}} and fry for 1 minute. Pour in the {{wine}} and scrape up the browned bits from the bottom of the pot. Simmer until the wine has reduced by at least half." }
   - { id: combine, title: Add the tomatoes and roasted meat, text: "Add the {{tomatoes}} and bring to a simmer. Stir in the {{milk}}. Break the roasted meat into fine crumbs with a spatula and add it to the pot with the {{stock}}. Bring back to a simmer and stir in {{stock-salt}}." }

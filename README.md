@@ -7,11 +7,15 @@ Personal recipes, weekly plans and shopping lists, published as a static site on
 | Task | Where | How |
 |---|---|---|
 | Add a recipe | PC, with the AI assistant | "Add this recipe: [link / photos / notes]". It uses the `recipe-import` skill and creates a draft. |
-| Plan the week, extra shopping items | Phone or tablet, family editor | Cookbook → Family editor → choose a prepared week |
+| Plan the week, extra shopping items | Phone or tablet, family editor | Cookbook → More tools → Family editor → choose a prepared week |
 | Add photos, notes, change status | Phone or PC, editor | `/cookbook/admin/` → Recipes |
 | Cook, shop | Phone | The site: recipe pages, Shopping, Reference |
 
-Every saved change goes to GitHub, which checks the content and republishes the site in about two minutes.
+Changes saved in the editor go to GitHub for validation and publishing. Favourites, personal ratings, cooking history, timers and checklists stay in this browser. The homepage uses recent meals, favourites and highly rated recipes for the first row. Each dish appears once. Choose a category to see its full collection.
+
+Time filters use the upper end of each estimate. The ingredient filter works even with an empty pantry. When a published pantry has stock, the pantry filter shows recipes with at least one matching ingredient. Check quantities before cooking.
+
+For steps, reference a measured ingredient directly with `{{flour}}` or list ingredient IDs in `uses: [flour, salt]` to show their amounts above the instructions. Both follow the serving controls.
 
 ## Content
 
@@ -61,6 +65,7 @@ npm ci
 npm run dev                      # http://127.0.0.1:4321/cookbook/ (editor: /cookbook/admin/)
 npm test                         # scaling, shopping, calories, history and schema checks
 npm run build                    # validate, then build dist/
+node scripts/check-cookbook-ui.mjs  # check the build with Playwright Chromium
 npm run recipe:fetch -- <url>    # recipe data from a site or YouTube, for the import skill
 npm run recipe:new -- <id> "Title"
 npm run week:new [-- 2026-10-19] # start next week's plan; archives only finished weeks

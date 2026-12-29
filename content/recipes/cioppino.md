@@ -38,16 +38,17 @@ groups:
       - { id: parsley, ingredient: parsley, name: fresh parsley, prep: Chopped }
       - { id: bread, ingredient: crusty-bread, name: crusty bread, note: "Plenty, for dipping" }
 steps:
-  - { id: broth, title: Make the shrimp broth, duration: 15 min, text: "Put the shrimp shells, stock and clam juice in a medium pot. Bring to a simmer and keep simmering over medium-low heat." }
-  - { id: sweat, title: Sweat the vegetables, duration: 4–5 min, text: "Heat a large heavy pot over medium heat. Add a very generous amount of olive oil (it should almost coat the bottom), then the onion, fennel, garlic and a large pinch of salt. Stir and sweat." }
+  - { id: broth, uses: [shrimp, stock, clam-juice], title: Make the shrimp broth, duration: 15 min, text: "Put the shrimp shells, stock and clam juice in a medium pot. Bring to a simmer and keep simmering over medium-low heat." }
+  - { id: sweat, uses: [onion, fennel, garlic], title: Sweat the vegetables, duration: 4–5 min, text: "Heat a large heavy pot over medium heat. Add a very generous amount of olive oil (it should almost coat the bottom), then the onion, fennel, garlic and a large pinch of salt. Stir and sweat." }
   - id: base
+    uses: [chile, wine, tomatoes, sugar]
     title: Build the base
     duration: 3–4 min
     text: |-
       Add a pinch of chilli flakes and let them infuse the oil for about a minute, then add the wine. Simmer for 2–3 minutes until the wine has mostly evaporated.
       Strain in all the shrimp broth (discard the shells); you should be adding about 1.2 l. Top up with stock or water if needed. Stir in the puréed tomatoes, bring to a boil over medium-high heat and simmer for about 15 minutes, until reduced by 15–20%.
       Taste and season with salt, and a pinch of sugar if needed to balance the acidity.
-  - { id: poach, title: Poach the seafood, duration: 3–4 min, text: "Reduce the heat to low. Add the cod, shrimp and squid, gently spreading them out so they are submerged, then nestle in the mussels. Bring to a simmer, cover and poach." }
+  - { id: poach, uses: [cod, squid, mussels], title: Poach the seafood, duration: 3–4 min, text: "Reduce the heat to low. Add the cod, shrimp and squid, gently spreading them out so they are submerged, then nestle in the mussels. Bring to a simmer, cover and poach." }
   - id: finish
     title: Finish and serve
     text: |-

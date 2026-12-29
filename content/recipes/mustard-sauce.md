@@ -28,9 +28,10 @@ groups:
       - { id: grain-mustard, ingredient: wholegrain-mustard, name: wholegrain mustard, quantity: 15, unit: g, spoon: "1 tablespoon" }
       - { id: dijon, ingredient: dijon-mustard, name: Dijon mustard, quantity: 15, unit: g, note: At the end, optional: true, spoon: "1 tablespoon" }
 steps:
-  - { id: roux, title: Make the roux, duration: 2 min, text: "Melt the butter in a pan, reduce the heat and stir in the flour to make a paste; cook for 2 minutes. Turn off the heat and let it cool completely (the fridge helps)." }
-  - { id: infuse, title: Infuse the milk, text: "Halve the shallot and push a clove into each half. Put the milk in a pan with the shallot, thyme, bay leaf, salt and pepper and bring to a simmer over medium heat. Take off the heat and strain half the milk into the pan with the roux." }
+  - { id: roux, uses: [butter, flour], title: Make the roux, duration: 2 min, text: "Melt the butter in a pan, reduce the heat and stir in the flour to make a paste; cook for 2 minutes. Turn off the heat and let it cool completely (the fridge helps)." }
+  - { id: infuse, uses: [milk, shallot, cloves, bay, thyme], title: Infuse the milk, text: "Halve the shallot and push a clove into each half. Put the milk in a pan with the shallot, thyme, bay leaf, salt and pepper and bring to a simmer over medium heat. Take off the heat and strain half the milk into the pan with the roux." }
   - id: thicken
+    uses: [cream, vinegar, grain-mustard, dijon]
     title: Thicken and finish
     duration: 1–2 min after boiling
     text: |-

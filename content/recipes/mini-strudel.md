@@ -23,10 +23,10 @@ groups:
     items:
       - { id: icing-sugar, ingredient: icing-sugar, name: icing sugar, note: For dusting }
 steps:
-  - { id: cream, title: Cream the butter, text: "Beat the butter with the vanilla until creamy, then add the sour cream a little at a time." }
-  - { id: dough, title: Make the dough, text: "Mix part of the flour with the baking powder and add it to the butter mixture, then gradually work in the rest of the flour. When the dough is compact and no longer sticks to the bowl, start shaping straight away." }
+  - { id: cream, uses: [butter, vanilla, sour-cream], title: Cream the butter, text: "Beat the butter with the vanilla until creamy, then add the sour cream a little at a time." }
+  - { id: dough, uses: [flour, baking-powder], title: Make the dough, text: "Mix part of the flour with the baking powder and add it to the butter mixture, then gradually work in the rest of the flour. When the dough is compact and no longer sticks to the bowl, start shaping straight away." }
   - { id: roll, title: Roll and cut, text: "Roll the dough out on a lightly floured surface to 3 mm thick in a rectangle or square. Trim the edges straight and cut into 6 cm wide strips." }
-  - { id: fill, title: Fill, text: "Put the jam in a piping bag, snip a small opening and pipe a line down the middle of each strip (as in the video)." }
+  - { id: fill, uses: [jam], title: Fill, text: "Put the jam in a piping bag, snip a small opening and pipe a line down the middle of each strip (as in the video)." }
   - { id: fold, title: Fold, text: "Fold both long sides over the filling and pinch together. Trim excess dough with scissors and press each strudel a little flatter. Place on a baking sheet lined with baking paper. Repeat with the remaining strips, re-rolling the offcuts." }
   - { id: cut, title: Cut, text: Cut into pieces about 5–6 cm long with a pastry knife. }
   - { id: bake, title: Bake, duration: 15–18 min, text: "Bake in a preheated oven at 180 °C. They should stay pale." }

@@ -38,11 +38,11 @@ groups:
       - { id: sour-cream, ingredient: sour-cream, name: sour cream, quantity: 150, unit: ml }
       - { id: chips, ingredient: tortilla-chips, name: tortilla chips, quantity: 150, unit: g }
 steps:
-  - { id: prep, title: Prepare, text: "Finely chop the onions. Deseed the bell pepper and cut it into 2 cm pieces. Cut the lime into wedges. Drain the corn. Rinse the lentils in a sieve under cold water." }
-  - { id: fry, title: Fry the base, duration: 3 min, text: "Heat the olive oil in a large frying pan over medium heat and fry the onion for 2 minutes. Add the bell pepper, both spice mixes, the stock powder and the tomato purée and cook for 1 minute." }
-  - { id: simmer, title: Simmer the lentils, duration: 5–6 min, text: "Lower to medium-low heat. Stir in the corn, lentils, 10 ml lime juice, the water and the salt. Simmer, then season with a pinch of pepper." }
-  - { id: salsa, title: Make the salsa, text: "Put the diced tomatoes in a bowl. Coarsely chop the coriander. Add a squeeze of lime juice, the sugar and half the coriander to the tomatoes, season with salt and pepper and stir well." }
-  - { id: serve, title: Serve, text: "Spoon the stew into deep plates. Top with mozzarella, the salsa and the remaining coriander, and add a few dollops of sour cream. Serve the tortilla chips on the side." }
+  - { id: prep, uses: [onions, pepper-red, lime], title: Prepare, text: "Finely chop the onions. Deseed the bell pepper and cut it into 2 cm pieces. Cut the lime into wedges. Drain the corn. Rinse the lentils in a sieve under cold water." }
+  - { id: fry, uses: [oil, tex-mex, cajun, stock, puree], title: Fry the base, duration: 3 min, text: "Heat the olive oil in a large frying pan over medium heat and fry the onion for 2 minutes. Add the bell pepper, both spice mixes, the stock powder and the tomato purée and cook for 1 minute." }
+  - { id: simmer, uses: [corn, lentils, water, salt], title: Simmer the lentils, duration: 5–6 min, text: "Lower to medium-low heat. Stir in the corn, lentils, 10 ml lime juice, the water and the salt. Simmer, then season with a pinch of pepper." }
+  - { id: salsa, uses: [tomatoes, sugar, coriander], title: Make the salsa, text: "Put the diced tomatoes in a bowl. Coarsely chop the coriander. Add a squeeze of lime juice, the sugar and half the coriander to the tomatoes, season with salt and pepper and stir well." }
+  - { id: serve, uses: [mozzarella, sour-cream, chips], title: Serve, text: "Spoon the stew into deep plates. Top with mozzarella, the salsa and the remaining coriander, and add a few dollops of sour cream. Serve the tortilla chips on the side." }
 sources:
   - { title: HelloFresh Norway, url: "https://www.hellofresh.no/recipes/meksikansk-linsegryte-62224145fe157f240467d865" }
 issues: []

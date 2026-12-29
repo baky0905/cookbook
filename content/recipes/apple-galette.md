@@ -31,13 +31,13 @@ groups:
       - { id: finish-butter, ingredient: butter, name: butter, note: 3–4 thin slices }
       - { id: flaky-salt, ingredient: flaky-salt, name: flaky salt, quantity: 1, unit: pinch }
 steps:
-  - { id: crust, title: Make the crust, text: "Pulse the flour, sugar and salt in a food processor to combine. Add the cold butter and pulse until pebbly. Stream in the ice-cold water while pulsing, no more than 12–15 pulses so the dough isn't overworked." }
+  - { id: crust, uses: [flour, sugar, salt, butter, water], title: Make the crust, text: "Pulse the flour, sugar and salt in a food processor to combine. Add the cold butter and pulse until pebbly. Stream in the ice-cold water while pulsing, no more than 12–15 pulses so the dough isn't overworked." }
   - { id: chill, title: Chill, duration: at least 1 h, text: "Tip the dough onto cling film, squeeze it together, wrap and flatten into a thick disc. Refrigerate, then leave at room temperature for about 15 minutes before rolling." }
   - { id: preheat, title: Preheat, text: Preheat the oven to 190 °C. }
-  - { id: filling, title: Make the filling, text: Gently toss the apples with the rest of the filling ingredients and leave them to sit while you roll out the dough. }
+  - { id: filling, uses: [apples, filling-sugar, cornstarch, filling-salt, cinnamon, nutmeg, lemon], title: Make the filling, text: Gently toss the apples with the rest of the filling ingredients and leave them to sit while you roll out the dough. }
   - { id: roll, title: Roll out, text: "Flour the dough and work surface and roll, pressing downwards, into a flat 30 cm circle. Move it onto baking paper and keep rolling to 33–35 cm." }
   - { id: fill, title: Fill and pleat, text: "Lay the apples on the dough and pleat the crust over them (video at 6:45), or simply pile them in the centre." }
-  - { id: bake, title: Finish and bake, duration: 40–50 min, text: "Brush the exposed crust with egg wash and sprinkle it with raw sugar. Drizzle a little of the cinnamon and cornflour juices from the apple bowl over the fruit, add a pinch of flaky salt and the butter slices. Slide the galette, on its paper, onto a baking sheet and bake at 190 °C, rotating halfway." }
+  - { id: bake, uses: [egg, flaky-salt], title: Finish and bake, duration: 40–50 min, text: "Brush the exposed crust with egg wash and sprinkle it with raw sugar. Drizzle a little of the cinnamon and cornflour juices from the apple bowl over the fruit, add a pinch of flaky salt and the butter slices. Slide the galette, on its paper, onto a baking sheet and bake at 190 °C, rotating halfway." }
 sources:
   - { title: Saved video, url: "https://www.youtube.com/watch?v=sSkjBodTzGU" }
 adaptations:

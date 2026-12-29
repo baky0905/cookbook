@@ -21,7 +21,7 @@ groups:
       - { id: oil, ingredient: sunflower-oil, name: sunflower oil, quantity: 200, unit: ml }
       - { id: sesame-oil, ingredient: sesame-oil, name: sesame oil, quantity: 50, unit: ml, note: Or more sunflower oil, optional: true }
 steps:
-  - { id: jar, title: Fill the jar, text: "Crack the egg into a tall, narrow container. Add the salt, mustard, lemon juice, vinegar and oil." }
+  - { id: jar, uses: [egg, salt, mustard, lemon, vinegar, oil, sesame-oil], title: Fill the jar, text: "Crack the egg into a tall, narrow container. Add the salt, mustard, lemon juice, vinegar and oil." }
   - { id: blend, title: Blend, duration: about 1½ min, text: "Push a stick blender to the bottom and switch it on. Blend only at the bottom at first; when the mixture turns white and starts to thicken, slowly lift the blender upwards." }
   - { id: store, title: Store, text: Transfer to a jar and keep in the fridge for up to seven days. }
 sources:

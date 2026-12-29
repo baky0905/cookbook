@@ -1,0 +1,32 @@
+---
+const { id, title } = Astro.props;
+---
+<button class="heart" type="button" hidden data-favourite={id} aria-pressed="false" aria-label={`Favourite ${title}`}>
+  <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true">
+    <path d="M12 21 3.8 13C-2 6.5 6.5-1 12 5.9 17.5-1 26 6.5 20.2 13Z"/>
+  </svg>
+</button>
+<script>
+  import {favourite, saveLocal} from '../lib/personal';
+  function refreshHearts() {
+    document.querySelectorAll<HTMLButtonElement>('[data-favourite]').forEach(button => {
+      button.hidden = false;
+      button.setAttribute('aria-pressed', String(favourite(button.dataset.favourite!)));
+      button.title = favourite(button.dataset.favourite!) ? 'Remove from favourites' : 'Add to favourites';
+    });
+  }
+  document.addEventListener('click', event => {
+    const button = (event.target as Element).closest<HTMLButtonElement>('[data-favourite]');
+    if (!button) return;
+    const id = button.dataset.favourite!;
+    if (!saveLocal('favourite:' + id, favourite(id) ? 'no' : 'yes')) {
+      alert('Allow site storage to save favourites on this device.');
+      return;
+    }
+    document.dispatchEvent(new Event('favouriteschanged'));
+    refreshHearts();
+  });
+  refreshHearts();
+  window.addEventListener('pageshow', refreshHearts);
+  window.addEventListener('storage', refreshHearts);
+</script>

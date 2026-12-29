@@ -20,3 +20,11 @@ test('clock format', () => {
   assert.equal(clock(65), '1:05');
   assert.equal(clock(3725), '1:02:05');
 });
+
+import { maxMinutes } from '../src/lib/format.mjs';
+test('recipe filters use the full duration including the high end of ranges', () => {
+  for (const [label, minutes] of Object.entries({
+    '25–32 min': 32, '1 h 5–10 min': 70, '1 h': 60, '55 min–1 h': 60, '1 h–1 h 5 min': 65,
+    '9 h 10 min–27 h 15 min': 1635, '16–16½ h': 990, 'about 45 min': 45, 'overnight': null, '': null
+  })) assert.equal(maxMinutes(label), minutes, label);
+});

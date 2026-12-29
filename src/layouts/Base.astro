@@ -1,5 +1,8 @@
 ---
+import '@fontsource-variable/lora';
+import '@fontsource-variable/source-sans-3';
 import '../styles/global.css';
+import '../styles/kitchen.css';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { url } from '../lib/urls.mjs';
 import { publishedRecipes } from '../lib/content.mjs';
@@ -27,19 +30,19 @@ const nav = [
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header><div class="top"><a class="brand" href={url()}><span aria-hidden="true">c.</span>cookbook</a><div class="top-end"><small>Your recipes. Ready to cook.</small><button class="theme" type="button" id="theme" hidden>Theme</button></div></div></header>
+  <header><div class="top"><a class="brand" href={url()}><span aria-hidden="true">c.</span>cookbook</a><div class="top-end"><small>Your recipes. Ready to cook.</small><button class="theme" type="button" id="theme" hidden>Theme</button><button id="menu" type="button" hidden aria-expanded="false" aria-controls="navigation">☰ Menu</button></div></div></header>
   <div class="layout">
-    <aside>
+    <aside id="navigation">
       <div class="eyebrow">At your table</div>
       <nav class="nav" aria-label="Cookbook">
         {nav.map(([key, label, path, count]) => (
           <a href={url(path)} class={active === key ? 'active' : undefined} aria-current={active === key ? 'page' : undefined}>{label} {count && <span>{count}</span>}</a>
         ))}
       </nav>
-      <div class="actions">
+      <details class="tools"><summary>More tools</summary><div class="actions">
         <a class="btn" href={url('edit/')}>Family editor</a>
         <a class="btn" href="https://github.com/baky0905/cookbook" target="_blank" rel="noopener noreferrer" aria-label="GitHub source (opens in a new tab)">GitHub source ↗</a>
-      </div>
+      </div></details>
       <p class="side-note">Choose meals together.<br>Make room for something delicious.</p>
     </aside>
     <main id="main">
@@ -48,6 +51,19 @@ const nav = [
     </main>
   </div>
   <script>
+    const menu = document.getElementById('menu')!;
+    menu.hidden = false;
+    const toggleMenu = (open: boolean) => {
+      menu.setAttribute('aria-expanded', String(open));
+      menu.textContent = open ? '✕ Close' : '☰ Menu';
+    };
+    menu.addEventListener('click', () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        toggleMenu(false);
+        menu.focus();
+      }
+    });
     // Theme: follow the device, or a choice saved on this device.
     const button = document.getElementById('theme')!;
     const modes = ['auto', 'light', 'dark'] as const;

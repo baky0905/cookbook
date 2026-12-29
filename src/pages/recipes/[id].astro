@@ -1,5 +1,6 @@
 ---
 import crypto from 'node:crypto';
+import Favourite from '../../components/Favourite.astro';
 import Base from '../../layouts/Base.astro';
 import { publishedRecipes, readCatalog } from '../../lib/content.mjs';
 import { estimateCalories } from '../../lib/nutrition.mjs';
@@ -16,10 +17,11 @@ const { recipe } = Astro.props;
 const r = recipe.data;
 const items = r.groups.flatMap(g => g.items);
 // Progress is stored per device; changing ingredients or steps invalidates it.
-const version = crypto.createHash('sha256').update(JSON.stringify([r.groups, r.steps])).digest('hex').slice(0, 10);
+const version = crypto.createHash('sha256').update(JSON.stringify([r.groups, r.steps.map(({uses, ...step}) => step)])).digest('hex').slice(0, 10);
 const cover = r.cover ? await picture(r.cover.src, 1200) : null;
 const steps = await Promise.all(r.steps.map(async step => ({
   ...step,
+  measured: (step.uses ?? []).map(id => items.find(i => i.id === id)),
   html: stepHtml(step.text, items),
   seconds: step.duration ? timerSeconds(step.duration) : null,
   photos: await Promise.all(step.images.map(async image => ({ ...image, ...(await picture(image.src, 440)) }))),
@@ -46,57 +48,73 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
 ---
 <Base title={r.title} active="recipes" description={r.description || `${r.title} recipe`} crumbs={[{ label: r.category, href: `?category=${encodeURIComponent(r.category)}` }, { label: r.title }]}>
   <article id="recipe" data-recipe={recipe.id} data-version={version} data-yield={r.yield.amount} data-yield-unit={r.yield.unit} data-step={portionStep} data-cat={categorySlug(r.category)} data-status={r.status}>
-    <div class="title-row">
+    <div class:list={["intro", { illustrated: cover }]}>
       <div>
-        <a class="cat-label" href={url(`?category=${encodeURIComponent(r.category)}`)}>{r.category}</a>
-        <h1>{r.title}</h1>
-        {r.originalName && <p class="original-name" lang={r.originalName.lang}>{r.originalName.name}</p>}
-        {r.description && <p class="subtitle">{r.description}</p>}
+        <div class="title-row">
+          <div>
+            <a class="cat-label" href={url(`?category=${encodeURIComponent(r.category)}`)}>{r.category}</a>
+            <h1>{r.title}</h1>
+            {r.originalName && r.originalName.name.toLowerCase() !== r.title.toLowerCase() && <p class="original-name" lang={r.originalName.lang}>{r.originalName.name}</p>}
+            {r.description && <p class="subtitle">{r.description}</p>}
+          </div>
+          <Favourite id={recipe.id} title={r.title} />
+        </div>
+        <section class="timing" aria-label="Estimated time">
+          <dl>
+            <div><dt>Prep</dt><dd>{r.time.prep}</dd></div>
+            <div><dt>Cook</dt><dd>{r.time.cook}</dd></div>
+            <div><dt>Estimated total</dt><dd>{r.time.total}</dd></div>
+          </dl>
+          {r.time.rest && <p><strong>Rest or wait</strong> {r.time.rest}</p>}
+          {r.time.note && <p>{r.time.note}</p>}
+        </section>
+        <div class="actions portions" hidden data-js>
+          <div class="servings" role="group" aria-label={r.yield.amount ? 'Portions' : 'Batch size'}>
+            <button type="button" data-step="-1" aria-label={r.yield.amount ? 'Fewer' : 'Smaller batch'}>−</button>
+            <output id="servings" aria-live="polite">{r.yield.amount ? `${r.yield.amount} ${r.yield.unit}` : 'Original batch'}</output>
+            <button type="button" data-step="1" aria-label={r.yield.amount ? 'More' : 'Larger batch'}>+</button>
+          </div>
+          <button class="reset scale-reset" type="button" id="scale-reset" hidden>Back to original</button>
+        </div>
+
+        <div class="actions start">
+          <button class="btn primary" type="button" id="cook" aria-pressed="false" hidden data-js>Start cooking</button>
+          <a class="btn" href={url('family/')}>+ Meal plan</a>
+          <span class="awake" id="awake" hidden>Screen stays on</span>
+        </div>
       </div>
-    </div>
-    <section class="timing" aria-label="Estimated time">
-      <dl>
-        <div><dt>Prep</dt><dd>{r.time.prep}</dd></div>
-        <div><dt>Cook</dt><dd>{r.time.cook}</dd></div>
-        <div><dt>Estimated total</dt><dd>{r.time.total}</dd></div>
-      </dl>
-      {r.time.rest && <p><strong>Rest or wait</strong> {r.time.rest}</p>}
-      {r.time.note && <p>{r.time.note}</p>}
-    </section>
-    {cover && (
+      {cover && (
         <figure class="hero">
           <button class="cover" type="button" data-full={cover.full} data-caption={[r.cover!.caption || r.cover!.alt, r.cover!.credit && `Photo: ${r.cover!.credit}`].filter(Boolean).join(' · ')} aria-label={`Enlarge photo: ${r.cover!.alt}`}>
             <img src={cover.src} width={cover.width} height={cover.height} alt={r.cover!.alt}>
           </button>
           {(r.cover!.caption || r.cover!.credit) && <figcaption>{r.cover!.caption && <>{r.cover!.caption}{r.cover!.credit && ' · '}</>}{r.cover!.credit && <>Photo: {r.cover!.source ? <a href={r.cover!.source} rel="noopener">{r.cover!.credit}</a> : r.cover!.credit}</>}</figcaption>}
         </figure>
-    )}
+      )}
+    </div>
     <div class="meta">
       {r.time.active && <span>Hands-on <strong>{r.time.active}</strong></span>}
       <span><strong id="yield-label">{r.yield.label}</strong></span>
       {kcal && <span title={kcal.title}><strong>{kcal.text}</strong></span>}
       <span class={`status ${r.status}`}>{statusLabel}</span>
-    </div>
-    {r.tags.length > 0 && <nav class="tags" aria-label="Tags">{r.tags.map(t => <a href={url(`?tag=${encodeURIComponent(t)}`)}>{t}</a>)}</nav>}
-
-    <p><a class="btn" href={url('family/')}>Plan a meal with this recipe</a></p>
-    <div class="actions" hidden data-js>
-      <button class="btn primary" type="button" id="cook" aria-pressed="false">Cooking view</button>
-      <span class="awake" id="awake" hidden>☀ Screen stays on</span>
-      <button class="btn" type="button" id="print">Print recipe</button>
-      {hasPhotos && <label class="toggle"><input type="checkbox" id="print-photos"> Include step photos when printing</label>}
-      <div class="servings" role="group" aria-label={r.yield.amount ? 'Portions' : 'Batch size'}>
-        <button type="button" data-step="-1" aria-label={r.yield.amount ? 'Fewer' : 'Smaller batch'}>−</button>
-        <output id="servings" aria-live="polite">{r.yield.amount ? `${r.yield.amount} ${r.yield.unit}` : 'Original batch'}</output>
-        <button type="button" data-step="1" aria-label={r.yield.amount ? 'More' : 'Larger batch'}>+</button>
+      <div class="actions print-tools" hidden data-js>
+        <button class="btn" type="button" id="print">Print recipe</button>
+        {hasPhotos && <label class="toggle"><input type="checkbox" id="print-photos"> Include step photos when printing</label>}
       </div>
-      <button class="reset scale-reset" type="button" id="scale-reset" hidden>Back to original</button>
     </div>
-
+    <nav class="recipe-links" aria-label="Jump to">
+      <a href="#ingredients">Ingredients</a><a href="#method">Method</a>
+      {recipe.body && <a href="#notes">Notes</a>}
+    </nav>
     <div class="recipe">
       <section class="ingredients" id="ingredients" aria-labelledby="ingredients-title">
         <h2 id="ingredients-title">Ingredients</h2>
         <p class="caption">Tick off as you prepare <a class="jump" href="#method">Method ↓</a></p>
+        <div class="prep-progress" hidden data-js>
+          <progress id="prep-bar" max={items.length} value="0" aria-label="Ingredients ready"></progress>
+          <span id="prep-count"></span>
+        </div>
+        {items.some(i => norway.get(i.ingredient)) && <button type="button" class="chip" id="tips" aria-pressed="false" hidden data-js>Buying tips for Norway</button>}
         <p class="caption scale-note" id="scale-note" hidden>Scaled from the original ({r.yield.label}).{!r.yield.scalable && ' Pan size and baking or cooking times may need adjusting.'}</p>
         {r.groups.map(group => (
           <>
@@ -120,17 +138,24 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
       <section id="method" aria-labelledby="method-title">
         <h2 id="method-title">Method</h2>
         <p class="caption">Everything in the order you need it <a class="jump" href="#ingredients">Ingredients ↑</a></p>
+        <div class="method-tools" hidden data-js>
+          <button type="button" class="chip" id="focus-step" aria-pressed="false">One step at a time</button>
+          <span id="method-count"></span>
+        </div>
         <ol class="steps">
-          {steps.map(step => (
-            <li id={step.id}>
+          {steps.map((step, index) => (
+            <li id={`step-${step.id}`} data-number={index+1}>
               <div class="step-head">
                 <div>
                   {(step.title || step.duration) && <h3>{step.title}{step.duration && (step.seconds
                     ? <button class="time timer" type="button" data-timer={step.id} data-seconds={step.seconds} data-label={step.duration} aria-label={`Start a timer: ${step.duration}`}>{step.duration}</button>
                     : <span class="time">{step.duration}</span>)}</h3>}
+                  {step.measured.length > 0 && <ul class="step-amounts" aria-label="Ingredients for this step">
+                    {step.measured.map(i => <li><b class="qty" set:html={`<span${quantityAttrs(i)}>${amount(i)}</span>`} /> {i.name}{i.optional && ' (optional)'}</li>)}
+                  </ul>}
                   <div class="step-text" set:html={step.html} />
                 </div>
-                <input class="step-check" type="checkbox" data-check={`s:${step.id}`} aria-label={`Mark step done`}>
+                <input class="step-check" type="checkbox" data-check={`s:${step.id}`} aria-label={`Mark step ${index + 1} done`}>
               </div>
               {step.photos.length > 0 && (
                 <ul class="photos">
@@ -147,6 +172,11 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
             </li>
           ))}
         </ol>
+        <div class="pager" hidden>
+          <button class="btn" id="previous-step">Previous</button>
+          <span id="position" aria-live="polite"></span>
+          <button class="btn primary" id="next-step">Next</button>
+        </div>
         <p class="dobar-tek" id="dobar-tek" role="status" hidden>Dobar tek! <span>Enjoy your meal.</span></p>
         <div class="cooked-log" hidden data-js>
           <button class="btn" type="button" id="cooked">✓ I cooked this</button>
@@ -158,6 +188,25 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
       </section>
     </div>
 
+    <section class="rating" aria-label="Your rating on this device" hidden data-js>
+      <strong>Your rating</strong>
+      {[1,2,3,4,5].map(n => <button data-rating={n} aria-label={`Rate ${n} out of 5`} aria-pressed="false">☆</button>)}
+      <button class="reset" id="clear-rating" hidden>Clear</button>
+    </section>
+    {r.tags.length > 0 && <nav class="tags" aria-label="Tags">{r.tags.map(t => <a href={url(`?tag=${encodeURIComponent(t)}`)}>{t}</a>)}</nav>}
+
+    <nav class="dock" hidden aria-label="Cooking controls">
+      <button id="jump-prep">Ingredients <strong id="ready"></strong></button>
+      <button id="jump-steps">Method <strong id="done"></strong></button>
+      {steps.some(s => s.seconds) && <button id="open-timers">Timers <strong id="countdown"></strong></button>}
+      <button id="exit-cook">Exit</button>
+    </nav>
+    <dialog id="timers" aria-label="Step timers">
+      <form method="dialog"><h2>Timers</h2><button class="btn">Close</button></form>
+      {steps.map((step, n) => step.seconds && <button class="timer-link" data-index={n}>
+        <span>{n+1}. {step.title}</span><strong>{step.duration}</strong>
+      </button>)}
+    </dialog>
     {r.sources.length > 0 && (
       <div class="source">
         {r.sources.map(source => source.url
@@ -165,7 +214,7 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
           : <span>{source.title}</span>)}
       </div>
     )}
-    {recipe.body && <section class="notes"><h2>Notes</h2><div class="prose" set:html={markdown(recipe.body)} /></section>}
+    {recipe.body && <section id="notes" class="notes"><h2>Notes</h2><div class="prose" set:html={markdown(recipe.body)} /></section>}
     {(r.adaptations.length > 0 || archive) && (
       <details>
         <summary>Provenance</summary>
@@ -185,6 +234,7 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
 
 <script>
   import { formatAmount, clock } from '../../lib/format.mjs';
+  import { setupCooking } from '../../lib/cooking';
   const article = document.getElementById('recipe')!;
   const key = `cookbook:recipe:${article.dataset.recipe}:${article.dataset.version}`;
   const store = {
@@ -227,7 +277,8 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
   function apply(f: number, save = true) {
     factor = f;
     const scaled = f !== 1;
-    output.textContent = base ? `${+(base * f).toFixed(2)} ${unit}` : scaled ? `×${f} batch` : 'Original batch';
+    output.textContent = base ? `${+(base * f).toFixed(2)} ${unit}` : scaled ? `×${f} batch` :
+      yieldLabel === 'Yield not recorded' ? 'Original batch' : yieldLabel;
     yieldLabelEl.textContent = scaled ? `${base ? `${+(base * f).toFixed(2)} ${unit}` : `×${f}`} (scaled from ${yieldLabel})` : yieldLabel;
     document.getElementById('scale-note')!.hidden = !scaled;
     document.getElementById('scale-reset')!.hidden = !scaled;
@@ -260,10 +311,12 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
     } catch { awake.hidden = true; }
   };
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && document.body.classList.contains('cooking')) keepAwake(true); });
+  const controls = setupCooking(article, boxes, () => setCooking(false));
   const setCooking = (on: boolean) => {
     document.body.classList.toggle('cooking', on);
     cook.setAttribute('aria-pressed', String(on));
-    cook.textContent = on ? 'Exit cooking view' : 'Cooking view';
+    cook.textContent = on ? 'Exit cooking view' : 'Start cooking';
+    controls.mode(on);
     keepAwake(on);
   };
   cook.addEventListener('click', () => setCooking(!document.body.classList.contains('cooking')));
@@ -307,6 +360,7 @@ const portionStep = r.yield.amount ? (r.yield.amount <= 12 ? 1 : r.yield.amount 
         b.classList.remove('running'); b.textContent = '✓ Time!'; b.setAttribute('aria-label', 'Timer done. Dismiss');
       }
     }
+    controls.timers(timerButtons);
     document.title = ringing ? `⏰ ${pageTitle}` : pageTitle;
   };
   timerButtons.forEach(b => b.addEventListener('click', () => {

@@ -81,3 +81,10 @@ test('an unknown key fails, catching text split by an unquoted comma', () => {
   const r = base(); r.steps[0] = { id: 'mix', text: 'Serve with bread', 'as they would in Finland.': null };
   assert.equal(recipeSchema.safeParse(r).success, false);
 });
+test('step ingredient lists accept known ingredient IDs and reject typos', () => {
+  const r = base();
+  r.steps[0].uses = ['flour'];
+  assert.deepEqual(issues(r), []);
+  r.steps[0].uses.push('sugar');
+  assert.ok(issues(r).includes('Unknown ingredient reference sugar'));
+});

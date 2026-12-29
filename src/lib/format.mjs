@@ -24,3 +24,16 @@ export const clock = seconds => {
   const s = Math.max(0, Math.ceil(seconds)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = String(s % 60).padStart(2, '0');
   return h ? `${h}:${String(m).padStart(2, '0')}:${r}` : `${m}:${r}`;
 };
+
+// Use the longer estimate so a 30–40 minute recipe stays out of a 30 minute search.
+export function maxMinutes(value = '') {
+  const s = value.trim().replace(/^about /i, '').replace(/(\d)½/g, '$1.5');
+  const [low, high, extra] = s.split(/\s*[–-]\s*/);
+  if (extra !== undefined) return null;
+  const end = high ?? low;
+  const match = /^(?:(\d+(?:\.5)?)\s*h)?\s*(?:(\d+)\s*min)?$/.exec(end);
+  if (!match || !end) return null;
+  // In "1 h 10–20 min", both endpoints share the hour.
+  const hours = match[1] ?? low.match(/^(\d+)\s*h\s*\d+$/)?.[1] ?? 0;
+  return Number(hours) * 60 + Number(match[2] ?? 0);
+}

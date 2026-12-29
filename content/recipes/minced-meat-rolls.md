@@ -29,9 +29,9 @@ groups:
     items:
       - { id: water, ingredient: water, name: water, quantity: 50, unit: ml }
 steps:
-  - { id: dough, title: Make the dough, duration: 15 min rest, text: "Mix the dough ingredients by hand. Cover with foil and rest for 15 minutes. Dust with a little flour so it doesn't stick, then roll it out as shown in the video." }
-  - { id: filling, title: Fill and roll, text: "Mix all the filling ingredients. Spread the filling over the dough, roll it up and cut it into slices." }
-  - { id: cook, title: Cook, duration: about 25 min, text: "Heat oil in a pan and add the rolls. When they have a little colour, add the water, cover the pan and cook on low heat for 20 minutes." }
+  - { id: dough, uses: [flour, baking-powder, salt, milk, oil, cream-cheese], title: Make the dough, duration: 15 min rest, text: "Mix the dough ingredients by hand. Cover with foil and rest for 15 minutes. Dust with a little flour so it doesn't stick, then roll it out as shown in the video." }
+  - { id: filling, uses: [meat, cheese, onion, pepper, egg, parsley], title: Fill and roll, text: "Mix all the filling ingredients. Spread the filling over the dough, roll it up and cut it into slices." }
+  - { id: cook, uses: [water], title: Cook, duration: about 25 min, text: "Heat oil in a pan and add the rolls. When they have a little colour, add the water, cover the pan and cook on low heat for 20 minutes." }
   - { id: serve, title: Serve, text: Garnish and serve. }
 sources:
   - { title: Saved video, url: "https://www.youtube.com/watch?v=fI2ygmdpvgA" }

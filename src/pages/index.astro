@@ -1,9 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
-import { publishedRecipes } from '../lib/content.mjs';
+import Favourite from '../components/Favourite.astro';
+import DishArt from '../components/DishArt.astro';
+import { publishedRecipes, readPantry, readCatalog } from '../lib/content.mjs';
 import { picture } from '../lib/media.mjs';
 import { url } from '../lib/urls.mjs';
-import { categorySlug } from '../lib/format.mjs';
+import { categorySlug, maxMinutes } from '../lib/format.mjs';
 import { recipeCategories, tagGroups as vocabulary } from '../lib/schema.mjs';
 
 const recipes = await Promise.all(publishedRecipes().map(async recipe => ({
@@ -16,20 +18,41 @@ const recipes = await Promise.all(publishedRecipes().map(async recipe => ({
 const categories = recipeCategories.filter(c => recipes.some(r => r.data.category === c));
 const used = new Set(recipes.flatMap(r => r.data.tags));
 const tagGroups = vocabulary.map(({ name, tags }: { name: string; tags: string[] }) => ({ group: name, tags: tags.filter(t => used.has(t)).sort() })).filter(g => g.tags.length);
-const info = (r: any) => [r.time.total && `${r.time.total} total`, r.time.prep ? `${r.time.prep} prep` : r.time.active && `${r.time.active} active`,
-  !/not recorded/.test(r.yield.label) && r.yield.label].filter(Boolean).join(' · ');
+const pantry = new Set(readPantry().items.filter(i => i.stocked || i.quantity).map(i => i.ingredient));
+const usedIngredients = new Set(recipes.flatMap(r => r.data.groups.flatMap(g => g.items.map(item => item.ingredient))));
+const ingredients = readCatalog().filter(item => usedIngredients.has(item.id) && item.shop !== false).sort((a,b) => a.name.localeCompare(b.name));
 ---
 <Base title="Recipes" active="recipes">
-  <h1>Recipes</h1>
-  <p class="subtitle">Search by title, ingredient or tag.</p>
-  <form class="search" role="search" action="" onsubmit="return false">
-    <label class="visually-hidden" for="q">Search recipes</label>
-    <input type="search" id="q" name="q" placeholder="Search: salmon, bread, garlic…" autocomplete="off">
-    <div class="filters" hidden data-js aria-label="Category">
-      <button type="button" class="chip" data-category="" aria-pressed="true">All</button>
-      {categories.map(c => <button type="button" class="chip" data-category={c} aria-pressed="false">{c}</button>)}
+  <div class="browse-title">
+    <h1>Recipes</h1>
+    <button class="btn" type="button" id="surprise" hidden data-js>Surprise me ↗</button>
+  </div>
+  <div class="finder" role="search">
+    <input type="search" id="q" name="q" aria-label="Search recipes" placeholder="Search recipes, ingredients or tags…" autocomplete="off">
+    <select id="category" aria-label="Category" hidden data-js>
+      <option value="">All categories</option>
+      {categories.map(c => <option>{c}</option>)}
+    </select>
+    <button class="btn" type="button" hidden data-js id="filters" aria-expanded="false" aria-controls="more-filters">Filters</button>
+  </div>
+  <div class="filters quick" hidden data-js>
+    <button class="chip" data-limit="30">≤ 30 min</button>
+    <button class="chip" data-limit="60">≤ 1 hour</button>
+    <button class="chip" data-flag="tested">Tested</button>
+    <button class="chip" data-flag="saved">♥ Favourites</button>
+    <button class="chip" data-flag="recent">Recently cooked</button>
+  </div>
+  <div id="more-filters" hidden>
+    <div class="filter-options">
+      <label>Prep time <select id="prep"><option value="">Any</option><option value="10">≤ 10 min</option><option value="15">≤ 15 min</option><option value="30">≤ 30 min</option></select></label>
+      <label>Use an ingredient <select id="ingredient"><option value="">Any</option>
+        {ingredients.map(i => <option value={i.id}>{i.name}</option>)}
+      </select></label>
+      <button class="chip mobile-recent" data-flag="recent">Recently cooked</button>
+      {pantry.size > 0 && <button class="chip" data-flag="pantry">Matches my pantry</button>}
     </div>
-    <details class="tag-filter" hidden data-js>
+    <p class="caption">Time filters use the longer estimate. Favourites, ratings and cooking history are saved on this device.</p>
+    <details class="tag-filter">
       <summary>Filter by tag</summary>
       {tagGroups.map(({ group, tags }) => (
         <div class="tag-group">
@@ -40,11 +63,16 @@ const info = (r: any) => [r.time.total && `${r.time.total} total`, r.time.prep ?
         </div>
       ))}
     </details>
-  </form>
+  </div>
   <div class="count-row">
     <p class="count" aria-live="polite" id="count">{recipes.length} recipes</p>
-    <button class="btn" type="button" id="surprise" hidden data-js>🎲 What should I cook?</button>
+    <button class="reset" id="clear" hidden>Clear filters</button>
+    <button class="btn" id="view" hidden data-js>List view</button>
   </div>
+  <section class="picks" hidden>
+    <h2>For you</h2>
+    <ul class="results cards"></ul>
+  </section>
   {/* One section per category, in course order, so the page reads as groups while scrolling. */}
   {categories.map(c => {
     const group = recipes.filter(r => r.data.category === c);
@@ -53,16 +81,28 @@ const info = (r: any) => [r.time.total && `${r.time.total} total`, r.time.prep ?
         <h2 class="cat-heading" id={`cat-${categorySlug(c)}`}>{c} <span class="cat-count">{group.length}</span></h2>
         <ul class="results cards">
           {group.map(r => (
-            <li data-search={r.search} data-category={r.data.category} data-tags={r.data.tags.join('|')} data-cat={categorySlug(r.data.category)}>
+            <li data-id={r.id} data-total={maxMinutes(r.data.time.total)} data-prep={maxMinutes(r.data.time.prep)}
+              data-tested={String(r.data.status === 'cooked')} data-ingredients={r.data.groups.flatMap(g => g.items.map(i => i.ingredient)).join('|')}
+              data-pantry={new Set(r.data.groups.flatMap(g => g.items.map(i => i.ingredient)).filter(id => pantry.has(id))).size}
+              data-search={r.search} data-category={r.data.category} data-tags={r.data.tags.join('|')} data-cat={categorySlug(r.data.category)}>
               <a href={url(`recipes/${r.id}/`)}>
                 {r.thumb
                   ? <img class="card-img" src={r.thumb.src} width={r.thumb.width} height={r.thumb.height} alt="" loading="lazy" decoding="async">
-                  : <span class="card-img placeholder" aria-hidden="true">{r.data.title[0]}</span>}
-                {r.data.status === 'cooked'
-                  ? <span class="badge tested">✓ Tested</span>
-                  : <span class="badge untested">Untested</span>}
-                <span class="card-body"><span class="name">{r.data.title}{r.data.originalName && <span class="original-name" lang={r.data.originalName.lang}>{r.data.originalName.name}</span>}</span>{info(r.data) && <span class="info">{info(r.data)}</span>}</span>
+                  : <DishArt category={r.data.category} />}
+                <span class="card-body">
+                  <span class="name">{r.data.title}</span>
+                  {r.data.originalName && r.data.originalName.name.toLowerCase() !== r.data.title.toLowerCase() &&
+                    <span class="original-name" lang={r.data.originalName.lang}>{r.data.originalName.name}</span>}
+                  <span class="info"><strong>{r.data.time.total} total</strong> · {r.data.time.prep} prep</span>
+                  <span class="card-foot">
+                    <span>{!/not recorded/.test(r.data.yield.label) && r.data.yield.label}</span>
+                    <span class="stars"></span>
+                  </span>
+                  <span class="match-note"></span>
+                </span>
               </a>
+              <span class="badge">{r.data.status === 'cooked' ? '✓ Tested' : 'Untested'}</span>
+              <Favourite id={r.id} title={r.data.title} />
             </li>
           ))}
         </ul>
@@ -73,52 +113,5 @@ const info = (r: any) => [r.time.total && `${r.time.total} total`, r.time.prep ?
 </Base>
 
 <script>
-  const input = document.getElementById('q') as HTMLInputElement;
-  const rows = [...document.querySelectorAll<HTMLElement>('.results li')];
-  const params = new URLSearchParams(location.search);
-  let category = params.get('category') || '';
-  const tags = new Set(params.getAll('tag'));
-  input.value = params.get('q') || '';
-  if (tags.size) (document.querySelector('.tag-filter') as HTMLDetailsElement).open = true;
-  document.querySelectorAll<HTMLElement>('[data-js]').forEach(el => (el.hidden = false));
-
-  function apply() {
-    // Accents are ignored, so “palacinke” finds Palačinke.
-    const words = input.value.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd').split(/\s+/).filter(Boolean);
-    let shown = 0;
-    for (const row of rows) {
-      const rowTags = row.dataset.tags!.split('|');
-      const match = words.every(w => row.dataset.search!.includes(w))
-        && (!category || row.dataset.category === category)
-        && [...tags].every(t => rowTags.includes(t));
-      row.hidden = !match;
-      if (match) shown++;
-    }
-    // Hide a category section when nothing in it matches; keep its count in step with the filter.
-    document.querySelectorAll<HTMLElement>('.cat-section').forEach(section => {
-      const visible = section.querySelectorAll('li:not([hidden])').length;
-      section.hidden = visible === 0;
-      section.querySelector('.cat-count')!.textContent = String(visible);
-    });
-    document.getElementById('count')!.textContent = `${shown} ${shown === 1 ? 'recipe' : 'recipes'}`;
-    document.getElementById('empty')!.hidden = shown > 0;
-    document.querySelectorAll<HTMLElement>('[data-category]').forEach(b => b.tagName === 'BUTTON' && b.setAttribute('aria-pressed', String(b.dataset.category === category)));
-    document.querySelectorAll<HTMLElement>('button[data-tag]').forEach(b => b.setAttribute('aria-pressed', String(tags.has(b.dataset.tag!))));
-    const next = new URLSearchParams();
-    if (input.value) next.set('q', input.value);
-    if (category) next.set('category', category);
-    tags.forEach(t => next.append('tag', t));
-    history.replaceState(null, '', next.size ? `?${next}` : location.pathname);
-  }
-  input.addEventListener('input', apply);
-  document.querySelectorAll<HTMLButtonElement>('button[data-category]').forEach(b => b.addEventListener('click', () => { category = b.dataset.category!; apply(); }));
-  document.querySelectorAll<HTMLButtonElement>('button[data-tag]').forEach(b => b.addEventListener('click', () => { tags.has(b.dataset.tag!) ? tags.delete(b.dataset.tag!) : tags.add(b.dataset.tag!); apply(); }));
-  apply();
-
-  // A random pick from the recipes currently shown.
-  document.getElementById('surprise')!.addEventListener('click', () => {
-    const shown = rows.filter(r => !r.hidden);
-    const pick = shown[Math.floor(Math.random() * shown.length)];
-    if (pick) location.href = pick.querySelector('a')!.href;
-  });
+  import '../lib/discovery';
 </script>

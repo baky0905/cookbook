@@ -15,6 +15,8 @@
     "recipe:fetch": "node scripts/fetch-recipe.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/lora": "^6.0.1",
+    "@fontsource-variable/source-sans-3": "^6.0.1",
     "astro": "7.3.8",
     "marked": "18.1.0",
     "yaml": "2.9.1",

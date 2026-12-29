@@ -1,0 +1,15 @@
+---
+const { category } = Astro.props;
+---
+<span class="card-img dish-art" aria-hidden="true">
+  <svg viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="60" cy="74" rx="45" ry="4" fill="currentColor" opacity=".12" stroke="none"/>
+    {category === 'Breads & doughs' ? (
+      <path d="M20 61C9 36 44 24 72 27Q108 30 101 59C96 76 32 80 20 61Z M37 34Q49 38 49 50 M55 29Q69 34 69 46 M73 28Q87 34 87 43 M24 60Q58 68 97 57"/>
+    ) : category === 'Desserts & baking' ? (
+      <path d="M22 45 78 26Q101 30 99 46L95 71 22 66Z M22 45 99 46 M22 56 97 58 M67 37a7 7 0 1 1 .1 0M68 23q0-9 9-10"/>
+    ) : (
+      <path d="M18 44Q22 65 48 71H72Q98 65 102 44Z M22 51H98 M46 72H74 M43 34C54 24 36 24 46 14 M60 34C71 24 53 24 63 14 M77 34C88 24 70 24 80 14 M37 58l4 4 4-4m10 0 4 4 4-4m10 0 4 4 4-4"/>
+    )}
+  </svg>
+</span>
